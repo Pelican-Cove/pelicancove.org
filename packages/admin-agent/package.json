@@ -10,10 +10,12 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "1.22.0",
     "@pelicancove/eslint-config": "workspace:*",
-    "@anthropic-ai/sdk": "1.22.0"
+    "zod": "4.6.7"
   },
   "exports": {
+    "./contracts": { "types": "./dist/contracts/content.d.ts", "import": "./dist/contracts/content.js" },
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"

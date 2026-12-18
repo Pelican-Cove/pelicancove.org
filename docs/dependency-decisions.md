@@ -10,6 +10,12 @@ GHSA-7589-6fvf-x4pw. Remove when Prisma pins patched effect; repeat audit and ga
 Lifecycle allowlist: `esbuild`, `@prisma/engines`. Prisma package lifecycle stays blocked;
 generation runs explicitly. No shared registry, external shared hooks, or CI workflows.
 
+Task 4: added `zod` `4.6.7`, latest stable public npm version queried 2026-12-17.
+Strict discriminated content/block and mod schemas plus JSON Schema tool definitions require
+runtime validation. Exact pin; no other external dependencies or lifecycle permissions added.
+DB consumes type-only contracts through agent `./contracts` subpath, never provider runtime.
+Task 4 audit and full gates must remain clean before delivery.
+
 Documentation reviewed:
 - https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7
 - https://vitest.dev/config/ (5.1.2)
