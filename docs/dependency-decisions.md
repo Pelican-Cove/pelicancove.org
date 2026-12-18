@@ -33,3 +33,17 @@ mock; unit tests never use real API. Runtime rejects test-auth/provider mock fla
 Postgres scaffold test uses unique disposable container/database, SELECT 1, always removes it.
 No domain migration/seed exists before Task 2; browser scaffold needs no database.
 Standalone server runner copies static output and serves actual built standalone artifact.
+## Task 5 public shell
+
+No new external packages or version changes. Web now uses existing DB/contracts/UI workspace
+packages; UI consumes type-only block contracts. Public rendering validates persisted snapshots.
+Fonts: system-ui/-apple-system/Segoe UI sans-serif; Georgia/Times New Roman serif headings.
+No Adobe Fonts, font downloads, or new font license obligations.
+
+WCAG relative-luminance contrast (sRGB, rounded): original blue #4576A1 on white 4.82:1;
+original orange #F7951D on white 2.26:1 (fails normal text, accents only).
+Text blue #305A7D on #FFFDF8 7.16:1 and footer #EDF2F6 6.46:1.
+Button white on dark orange #9A4C00 6.16:1. Body #243746 on #FFFDF8 12.08:1.
+All normal text pairs exceed AA 4.5:1. Original brand orange retained for decorative borders.
+Media dimensions optional until migration supplies measured assets; never invent dimensions.
+Original geometric SVG is test fixture only, not substituted source photography.
