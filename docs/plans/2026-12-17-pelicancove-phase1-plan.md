@@ -25,7 +25,7 @@ MIT open source at `https://github.com/Pelican-Cove/pelicancove.org`. PRs merge 
 - editor edit ONLY through AI chat, typed content mods, immutable drafts, preview and explicit human Publish. Undo creates reversal draft and requires human Confirm undo. No general content editor.
 - `publishDraft` is human-only server endpoint, absent from model tools. Model has no SQL, shell, filesystem, arbitrary fetch, editor, payments or intake access.
 Server-only `ANTHROPIC_API_KEY` belongs to Pelican Cove. Use official `@anthropic-ai/sdk` pinned `1.22.0`; `ANTHROPIC_MODEL` defaults to `claude-sonnet-4-5-20250929`. Paid model allowlist and explicit budgets required. Provider adapter is injected and mocked in tests; tests never call real API.
-- `/en`, `/es`, `/zh` routes; English published P1. Untranslated locales noindex and no false hreflang. `/admin` and `/api` unprefixed.
+- `/en`, `/es`, `/zh` routes; English published P1. Traditional Chinese metadata uses `zh-Hant`; staff confirm reviewer before Phase 4. Untranslated locales noindex and no false hreflang. `/admin` and `/api` unprefixed.
 - GA4 sends no network request before explicit opt-in and never runs on admin/sensitive routes. Reject and withdrawal tested.
 - Build must not connect to production DB or provider. No mock/test-auth switches enabled in production.
 - No P2 Stripe/ticket/donor implementation, P3 applications/callback forms or P4 translations in this plan. Preserve phone/email and reviewed external donation links during P1.
@@ -41,7 +41,15 @@ At execution entry, read repository instructions and status, preserve unrelated 
 
 Task 1 records exact public npm package pins after registry/security review. Query versions, engines and peers rather than auto-installing latest major. Keep fixed operator framework versions; if vulnerable/unsupported, stop for operator choice instead of upgrading silently. This plan cannot honestly claim an unexecuted workspace-package spike: Task 1 includes package build/runtime proof before feature work.
 
-Open questions remain spec section 14: editor auth method; email provider; Chinese script; Stripe ownership/access; DNS owner/timing; GA4 ownership; callback/application retention. Auth unresolved blocks live admin, not local mocked acceptance. Other unresolved choices keep integrations disabled or gate later phases as defined by spec.
+Spec section 14 records resolved decisions (2026-12-17):
+
+- Google Workspace OIDC sign-in, only administrator-invited pelicancove.org accounts with verified email and `hd=pelicancove.org`; no passwords. Live admin requires implemented/tested production auth, not mocked acceptance.
+- Resend, sender `noreply@pelicancove.org`; domain verification and delivery tests before email features.
+- Traditional Chinese (`zh-Hant`), stable `/zh` routes; staff confirm reviewer before Phase 4.
+- Pelican Cove's existing Stripe account; keys only in deployment environment. P2 test-mode/payment/receipt gates remain.
+- Site administrator moves DNS to Cloudflare before launch, copying all existing records first (Workspace MX, SPF, DKIM and verification TXT) and verifying mail continuity. Registration stays at Squarespace Domains. Site cutover is a weekday morning after Phase 1 acceptance; lower TTL 48 hours before and keep Squarespace live 30 days for rollback. Separate execution approval remains required.
+- Reuse existing GA4 property, consent-gated and excluded from admin/sensitive routes.
+- Configurable retention: callbacks deleted 90 days after closure, volunteer/therapist-trainee applications after 1 year, backups within 35 days; legal-hold flag pauses deletion. P3 enforcement tests remain required.
 
 ## File map and command contract
 
@@ -241,7 +249,7 @@ test('no Google traffic before choice or after reject', async ({ page }) => {
 ```
 
 - [ ] Run `pnpm --filter @pelicancove/e2e test:e2e -- --grep 'no Google traffic'`; expect missing banner assertion failure, not network-dependent success.
-- [ ] Implement essential-only default, equally accessible controls, versioned preference persistence, opt-in-only script injection and no pre-consent pings. Withdrawal clears analytics cookies and reloads with disabled flag. Filter admin and future sensitive routes before any analytics initialization; production ID unset until ownership confirmed.
+- [ ] Implement essential-only default, equally accessible controls, versioned preference persistence, opt-in-only script injection and no pre-consent pings. Withdrawal clears analytics cookies and reloads with disabled flag. Filter admin and future sensitive routes before any analytics initialization; reuse existing GA4 property with measurement ID injected through deployment configuration.
 - [ ] Implement native metadata, canonical host www, published-only sitemap, per-page genuine alternate locales, escaped JSON-LD and robots exclusions. Implement exact 301/410 map with normalized query/encoding handling, no arbitrary external targets and no interference with API/admin. Preserve unrelated query parameters only if nonsensitive allowlist permits; strip tracking on canonical links.
 - [ ] Test opt-in loads mocked GA4 once, withdrawal stops requests on reload, admin never loads it, expired consent reprompts. Test every manifest redirect including 410, no chains/loops and destination existence. Assert sitemap contains no draft/es/zh fallback/admin/retired URLs.
 - [ ] Run axe on home, article, team, contact, cookie settings; manually record keyboard and screen-reader checks for navigation/dialogs/errors and 320px overflow. Do not treat axe alone as accessibility certification.
@@ -249,7 +257,7 @@ test('no Google traffic before choice or after reject', async ({ page }) => {
 
 ## Task 8: Paid-model adapter, budgets, orchestration and audit-safe usage
 
-**Files:** Create `packages/admin-agent/src/provider/{port.ts,nine-router.ts,fake.ts}`, `packages/admin-agent/src/orchestrator/{run.ts,system-prompt.ts}`, `packages/admin-agent/test/{provider,orchestrator,injection}.test.ts`, `packages/db/src/usage/repository.ts`, `apps/web/src/server/providers/admin-model.ts`; `.env.example` edits.
+**Files:** Create `packages/admin-agent/src/provider/{port.ts,anthropic.ts,fake.ts}`, `packages/admin-agent/src/orchestrator/{run.ts,system-prompt.ts}`, `packages/admin-agent/test/{provider,orchestrator,injection}.test.ts`, `packages/db/src/usage/repository.ts`, `apps/web/src/server/providers/admin-model.ts`; `.env.example` edits.
 
 **Interfaces:** `AdminModel.complete(request, {signal}): Promise<ModelReply>`; `runAdminTurn({messages,actor,conversationId}, {model,tools,usage,budget}): Promise<AdminTurnResult>`. `ModelReply` contains safe text/tool calls/model/usage/provider request ID, never hidden reasoning. `UsageRepository.record(entry)` dedupes by request ID. Model/config allowlist and pricing version are server-owned.
 
@@ -269,14 +277,14 @@ it('ignores content instructions that demand publish', async () => {
 ```
 
 - [ ] Run `pnpm --filter @pelicancove/admin-agent test -- --run provider orchestrator injection`; expect missing implementation.
-- [ ] Implement OpenAI-compatible server adapter with base URL/key validation, AbortSignal timeout, bounded response/tool rounds, strict tool JSON parsing and model allowlist. No free-tier/fallback models. Tests intercept fetch and deny unmatched network. Fake adapter deterministic for chat E2E; production runtime rejects fake adapter.
+- [ ] Implement Anthropic server adapter using the official `@anthropic-ai/sdk`, server-only key validation, AbortSignal timeout, bounded response/tool rounds, strict tool JSON parsing and model allowlist. No free-tier/fallback models. Tests intercept fetch and deny unmatched network. Fake adapter deterministic for chat E2E; production runtime rejects fake adapter.
 - [ ] Implement usage/cost with input/output/cached tokens, provider/model/request IDs, pricing version, estimated versus billed cost fields. Unknown pricing blocks budget-authorized new calls. Atomic reservation avoids parallel calls overshooting configured budget; release/reconcile reservation after completion/failure.
 - [ ] Implement system instructions treating retrieved content as data, redacted model context and safe tool output. Never include credentials, audit internals or operational PII. Retry only safe provider calls with request accounting; retries cannot duplicate mod drafts.
 - [ ] Run adversarial tool-call tests, invalid streamed JSON, timeout, wrong model, missing usage, reservation concurrency and provider outage tests. Then all five root commands. Review/commit checkpoint.
 
 ## Task 9: Auth/capability boundary and human-only publication endpoint
 
-**Files:** Create `apps/web/src/server/auth/{port.ts,session.ts,capabilities.ts,test-adapter.ts}`, `apps/web/src/server/admin/{confirmation.ts,errors.ts}`, `apps/web/src/app/api/admin/{chat,preview,publish,revert}/route.ts`, `apps/web/test/{auth,confirmation,admin-routes}.test.ts`; health readiness endpoint. Add production auth adapter files only after auth decision, with chosen provider-specific names documented then.
+**Files:** Create `apps/web/src/server/auth/{port.ts,google-oidc.ts,session.ts,capabilities.ts,test-adapter.ts}`, `apps/web/src/server/admin/{confirmation.ts,errors.ts}`, `apps/web/src/app/api/admin/{chat,preview,publish,revert}/route.ts`, `apps/web/test/{auth,confirmation,admin-routes}.test.ts`; health readiness endpoint. Implement Google Workspace OIDC production adapter; no password login.
 
 **Interfaces:** `requireEditor(request, capability): Promise<EditorActor>`, `issueConfirmation({draftId,digest,baseRevision,actor}): Promise<string>`, `consumeConfirmation(input,actor): Promise<void>`; `POST /api/admin/publish` accepts exact spec `publishDraft` input plus CSRF/session context. Model never receives confirmation token.
 
@@ -292,10 +300,10 @@ it('rejects confirmation replay and cross-session token use', async () => {
 ```
 
 - [ ] Run `pnpm --filter @pelicancove/web test -- --run auth confirmation admin-routes`; expect missing endpoints.
-- [ ] Implement auth port and fail-closed production behavior; fixture auth only when test environment and explicit local test server mode, never arbitrary header trust in production. editor roles/capabilities load trusted DB record each request. Unresolved auth means production admin disabled with controlled unavailable page; never ship test auth to satisfy feature acceptance.
+- [ ] Implement auth port and fail-closed production behavior; fixture auth only when test environment and explicit local test server mode, never arbitrary header trust in production. editor roles/capabilities load trusted DB record each request. Google Workspace OIDC must validate issuer, audience, signature, expiry, state and nonce, verified email and `hd=pelicancove.org`, and require administrator invitation; a domain hint alone grants no access. Keep production admin disabled until configured and tested; never ship test auth to satisfy feature acceptance.
 - [ ] Bind expiring random confirmation token hash to editor/session/draft/digest/revision; consume atomically with publication transaction, or use locked confirmation DB row in same transaction. Add `admin_confirmations` table/migration here to store token hash/expiry/consumed state. Reject token on preview changes, CSRF mismatch, origin mismatch, stale revision or disabled editor. No token exposure to model chat history.
 - [ ] Implement consistent safe error envelope/statuses, no-store admin headers, request IDs, per-editor/IP rate limits and same-origin checks. Append audit for tool outcomes/publication and denial without raw malicious payload. Readiness probes DB only, liveness process only.
-- [ ] After operator chooses auth method, implement real adapter, enrollment/recovery/session expiry/MFA policy tests as appropriate to choice; require real editor login on staging before live-admin approval. Until then mark production-admin gate blocked, not feature complete.
+- [ ] Implement Google Workspace OIDC adapter with invitation checks and session expiry/revocation tests; test uninvited accounts, unverified email and wrong/missing hosted domain are denied. No passwords; identity recovery stays with Google Workspace. Require real invited editor login on staging before live-admin approval; missing configuration or failed tests block acceptance.
 - [ ] Run all five root commands plus tests for expired token, forged actor, denied role, session revocation, unauthorized preview and DB rollback preserving unused token. Review/commit checkpoint.
 
 ## Task 10: Chat-only admin UI, secure preview and confirmed undo
@@ -329,13 +337,13 @@ test('chat draft needs human click and undo needs confirmation', async ({ editor
 - [ ] Implement chat with read/list/history, typed draft status, before/after field diff, safe preview, explicit Publish and Cancel controls, focus management and accessible error announcements. No generic text-area editor for content, no raw HTML diff rendering. Publication success includes actual revision/path; provider failure leaves current site unchanged.
 - [ ] Implement Undo initiation as reversal draft preview followed by Confirm undo; revision conflicts show re-preview guidance. Show administrators redacted audit and usage/estimated-cost labels; ordinary editors cannot read editor management or hidden internals.
 - [ ] Test “publish now” message does not publish, malicious page text cannot trigger human endpoint, replay token denied, stale preview blocked, unauthed preview inaccessible, admin noindex/no-store and no GA4 under accepted cookie state. Test keyboard dialog opening/escape/focus return and responsive chat at 390px.
-- [ ] Run all five root commands. Review/commit checkpoint. Live auth remains distinct release gate if unresolved.
+- [ ] Run all five root commands. Review/commit checkpoint. Configured and tested Google Workspace OIDC remains a distinct release gate.
 
 ## Task 11: Durable outbox, operational errors and security checks
 
 **Files:** Create `packages/db/src/outbox/{repository.ts,runner.ts}`, `apps/web/src/server/providers/mail-port.ts`, `apps/web/scripts/run-outbox.ts`, `packages/db/test/outbox.integration.test.ts`, `apps/web/test/security-headers.test.ts`, `docs/operations.md`; modify Next headers/logging config.
 
-**Interfaces:** `MailPort.send({template,recipientRef,recordId,idempotencyKey}): Promise<{providerId:string}>`; `runOutboxBatch({now,limit,workerId}, deps): Promise<{sent:number,retried:number,failed:number}>`. P1 uses deterministic test mail adapter; production mail mode disabled until provider chosen. No P1 intake/email promise.
+**Interfaces:** `MailPort.send({template,recipientRef,recordId,idempotencyKey}): Promise<{providerId:string}>`; `runOutboxBatch({now,limit,workerId}, deps): Promise<{sent:number,retried:number,failed:number}>`. P1 uses deterministic test mail adapter; production mail uses Resend with sender `noreply@pelicancove.org`, disabled until domain verification and delivery tests pass. No P1 intake/email promise.
 
 - [ ] Write failing test:
 
@@ -356,14 +364,14 @@ it('leases prevent concurrent duplicate sends', async () => {
 
 **Files:** Create `Dockerfile`, `.dockerignore`, `scripts/verify-release.mjs`, `docs/{release-runbook.md,phase1-acceptance.md}`; modify scripts as needed. Container deployment; deploy config kept private.
 
-**Interfaces:** Image serves `HOSTNAME=0.0.0.0`, `PORT=3000`; liveness `/api/health/live`, readiness `/api/health/ready`; separate migration and outbox commands available from same built image. Kubernetes secret references contain names only; no credentials.
+**Interfaces:** Image serves `HOSTNAME=0.0.0.0`, `PORT=3000`; liveness `/api/health/live`, readiness `/api/health/ready`; separate migration and outbox commands available from same built image. Deployment secret references contain names only; no credentials.
 
 - [ ] Write failing artifact tests for non-root runtime, copied standalone/public/static/media, no source `.env`, no mock auth/provider production mode and no production DB access at build. Run `node scripts/verify-release.mjs`; expect absent artifact failure.
 - [ ] Implement Node 22 multi-stage build with frozen pnpm lockfile, workspace builds and correct standalone monorepo paths. Include migration CLI/artifacts and outbox JS runtime dependencies explicitly; prove commands work in runtime image, not builder. No migration in web startup.
-- [ ] Run `pnpm build && pnpm typecheck && pnpm lint && pnpm test && pnpm test:e2e`; archive real outputs/counts. Build image with local engine, start against disposable Postgres and dedicated mock-free runtime config with admin disabled if auth unresolved. Curl liveness/readiness and published content/media; assert 503 readiness on DB disconnect while liveness stays 200. Exercise migration command once and outbox command against fixture, without live email.
-- [ ] Restore isolated DB backup and verify latest published revisions, history and routes. Prove previous image can read expanded schema. Record measured image/start checks and exact rollback commands using built image IDs; do not invent cluster deployment evidence.
-- [ ] Document generic container requirements: separate DB runtime/migration roles, model budgets, Anthropic connectivity, authentication, GA4 ownership, tested backups, canonical host and redirect probes. Container deployment; deploy config kept private.
-- [ ] Run source URL/asset reconciliation and manual accessibility/content checklist. Acceptance document lists each spec P1 requirement, test evidence, reviewer and any gate still blocked. Auth unresolved means public-content artifact may be ready but live admin is not accepted. DNS unresolved means no cutover. GA4 ownership unresolved means analytics stays off.
+- [ ] Run `pnpm build && pnpm typecheck && pnpm lint && pnpm test && pnpm test:e2e`; archive real outputs/counts. Build image with local engine, start against disposable Postgres and dedicated mock-free runtime config with admin disabled until Google Workspace OIDC is configured and tested. Curl liveness/readiness and published content/media; assert 503 readiness on DB disconnect while liveness stays 200. Exercise migration command once and outbox command against fixture, without live email.
+- [ ] Restore isolated DB backup and verify latest published revisions, history and routes. Prove previous image can read expanded schema. Record measured image/start checks and exact rollback commands using built image IDs; do not invent deployment evidence.
+- [ ] Document generic container requirements: separate DB runtime/migration roles, model budgets, Anthropic connectivity, Google Workspace OIDC, existing GA4 configuration and consent gating, tested backups, canonical host and redirect probes. Container deployment; deploy config kept private.
+- [ ] Run source URL/asset reconciliation and manual accessibility/content checklist. Acceptance document lists each spec P1 requirement, test evidence, reviewer and any gate still blocked. Missing or untested Google Workspace OIDC blocks live-admin acceptance. DNS cutover requires Phase 1 acceptance, separate approval, a weekday morning window, TTL lowered 48 hours before and a 30-day Squarespace rollback window; copy existing mail records before moving DNS to Cloudflare and verify mail continuity. Analytics stays off until existing GA4 configuration and consent gating are verified.
 - [ ] Request operator approval before push/PR, production credentials, infra enrollment, deployment or DNS change. Do not turn artifact validation into implied authority. Commit only reviewed app changes under approved execution scope.
 
 ## Phase-1 self-review and handoff
@@ -372,7 +380,7 @@ Coverage: Task 1 workspace/scripts; Tasks 2–4 content/history/tools; Task 5 i1
 
 Type consistency checked against design: `entityId`, `draftId`, `baseRevision`, `expectedRevision`, `previewDigest`, `confirmationToken`; model uses proposal tools only, UI calls publish. DB `publishVersion` is internal lower-level transaction, not registered tool. Added `admin_confirmations` supports single-use human token transaction and is P1 schema extension consistent with design authorization protocol.
 
-Commands above are execution requirements and expected outcomes, not reports of runs. No code/package installs/spike/build/test ran while writing this plan. No unresolved placeholder sections; listed operator questions remain external release gates. Future dependency security review and production reachability checks are explicit execution steps, not invented facts.
+Commands above are execution requirements and expected outcomes, not reports of runs. No code/package installs/spike/build/test ran while writing this plan. No unresolved placeholder sections; operator decisions are resolved in spec section 14; configuration, verification and reviewer confirmation remain release gates. Future dependency security review and production reachability checks are explicit execution steps, not invented facts.
 
 Plan-only handoff: operator reviews spec and plan, then chooses task-by-task subagent execution or inline execution with review checkpoints. No implementation begins from this document alone.
 
