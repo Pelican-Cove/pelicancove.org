@@ -10,7 +10,7 @@
     "typecheck": "turbo run typecheck",
     "lint": "turbo run lint",
     "test": "node --test tests/*.test.mjs && turbo run test && node scripts/test-db.mjs",
-    "test:e2e": "turbo run test:e2e"
+    "test:e2e": "node scripts/test-e2e.mjs"
   },
   "devDependencies": {
     "turbo": "2.11.17",
