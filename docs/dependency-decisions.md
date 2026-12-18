@@ -1,0 +1,29 @@
+# Dependency decisions — 2026-12-17
+
+Operator pins: pnpm 10.34.10, Turbo 2.11.17, Next/eslint-config-next 16.5.3,
+React/DOM 19.2.9, Prisma/client/adapter-pg 7.10.1, Vitest 5.1.2,
+Tailwind/PostCSS plugin 4.3.5, Playwright 1.66.1, TypeScript 5.9.3,
+Anthropic official SDK 1.22.0. All direct dependency versions exact; public npm only.
+
+Prisma config scoped override `@prisma/config>effect: 3.22.6` repairs
+GHSA-7589-6fvf-x4pw. Remove when Prisma pins patched effect; repeat audit and gates.
+Lifecycle allowlist: `esbuild`, `@prisma/engines`. Prisma package lifecycle stays blocked;
+generation runs explicitly. No shared registry, external shared hooks, or CI workflows.
+
+Documentation reviewed:
+- https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7
+- https://vitest.dev/config/ (5.1.2)
+
+Prisma 7 uses ESM, explicit `prisma.config.ts`, required generator output,
+`prisma-client` generator and driver adapters. Schema has no domain models yet;
+validate/generate never connect to DB. Driver client factory/domain migrations belong to Task 2.
+Vitest 5 uses `defineConfig`, explicit suites and OXC automatic JSX, not legacy esbuild JSX.
+Node target 22.12+ (22.x); validation uses Node 22.24.0 and pnpm 10.34.10.
+ESLint 9.39.5 is deprecated upstream but retained for approved Next-compatible baseline;
+no known audit vulnerabilities. TypeScript 5.9.3 fits typescript-eslint peer range.
+
+Scaffold contains no live admin endpoint or model tools. Provider adapter supports injected
+mock; unit tests never use real API. Runtime rejects test-auth/provider mock flags in production.
+Postgres scaffold test uses unique disposable container/database, SELECT 1, always removes it.
+No domain migration/seed exists before Task 2; browser scaffold needs no database.
+Standalone server runner copies static output and serves actual built standalone artifact.

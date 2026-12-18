@@ -1,0 +1,2 @@
+import { defineConfig } from '@playwright/test';
+export default defineConfig({ testDir: './specs', use: { baseURL: 'http://127.0.0.1:3100', screenshot: 'only-on-failure', trace: 'retain-on-failure' }, projects: [{ name: 'chromium', use: { browserName: 'chromium' } }], webServer: { command: 'node scripts/start-web.mjs', cwd: '../..', url: 'http://127.0.0.1:3100/api/health/live', reuseExistingServer: false } });

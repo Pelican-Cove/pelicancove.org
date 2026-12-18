@@ -1,0 +1,12 @@
+{
+  "extends": "../../tooling/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "src",
+    "test",
+    "*.ts",
+    ".next/types/**/*.ts"
+  ]
+}

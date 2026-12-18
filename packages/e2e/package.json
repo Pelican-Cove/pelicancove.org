@@ -1,0 +1,16 @@
+{
+  "name": "@pelicancove/e2e",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@pelicancove/eslint-config": "workspace:*",
+    "@pelicancove/web": "workspace:*"
+  }
+}
