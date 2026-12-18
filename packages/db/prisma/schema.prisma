@@ -1,7 +1,311 @@
 generator client {
   provider = "prisma-client"
-  output = "../generated/prisma"
+  importFileExtension = "js"
+  output   = "../generated/prisma"
 }
+
 datasource db {
   provider = "postgresql"
+}
+
+enum ContentKind {
+  page
+  post
+  event
+  team
+  board
+  workshop
+  partner
+  site_settings
+}
+
+enum Locale {
+  en
+  es
+  zh
+}
+
+enum VersionState {
+  draft
+  published
+  superseded
+}
+
+model ContentEntity {
+  id         String           @id @default(uuid()) @db.Uuid
+  kind       ContentKind
+  createdAt  DateTime         @default(now()) @map("created_at") @db.Timestamptz
+  archivedAt DateTime?        @map("archived_at") @db.Timestamptz
+  locales    ContentLocale[]
+  versions   ContentVersion[]
+  routes     ContentRoute[]
+  page       Page?
+  post       Post?
+  event      Event?
+  team       Team?
+  board      Board?
+  workshop   Workshop?
+  partner    Partner?
+  settings   SiteSettings?
+
+  @@unique([id, kind])
+  @@map("content_entities")
+}
+
+model ContentLocale {
+  entityId           String          @map("entity_id") @db.Uuid
+  locale             Locale
+  revision           Int             @default(0)
+  slug               String?
+  publishedVersionId String?         @map("published_version_id") @db.Uuid
+  entity             ContentEntity   @relation(fields: [entityId], references: [id])
+  publishedVersion   ContentVersion? @relation("PublishedSnapshot", fields: [publishedVersionId, entityId, locale], references: [id, entityId, locale])
+
+  @@id([entityId, locale])
+  @@map("content_locales")
+}
+
+model ContentRoute {
+  locale   Locale
+  path     String
+  entityId String        @map("entity_id") @db.Uuid
+  entity   ContentEntity @relation(fields: [entityId], references: [id])
+
+  @@id([locale, path])
+  @@unique([entityId, locale])
+  @@map("content_routes")
+}
+
+model ContentVersion {
+  id                  String              @id @default(uuid()) @db.Uuid
+  entityId            String              @map("entity_id") @db.Uuid
+  locale              Locale
+  baseRevision        Int                 @map("base_revision")
+  schemaVersion       Int                 @default(1) @map("schema_version")
+  payloadJson         Json                @map("payload_json")
+  state               VersionState        @default(draft)
+  proposedByEditorId  String              @map("proposed_by_editor_id") @db.Uuid
+  conversationId      String?             @map("conversation_id") @db.Uuid
+  rationale           String
+  operationKey        String?             @unique @map("operation_key")
+  createdAt           DateTime            @default(now()) @map("created_at") @db.Timestamptz
+  publishedAt         DateTime?           @map("published_at") @db.Timestamptz
+  supersedesVersionId String?             @map("supersedes_version_id") @db.Uuid
+  entity              ContentEntity       @relation(fields: [entityId], references: [id])
+  editor              EditorUser          @relation(fields: [proposedByEditorId], references: [id])
+  conversation        AdminConversation?  @relation(fields: [conversationId], references: [id])
+  supersedes          ContentVersion?     @relation("Supersession", fields: [supersedesVersionId, entityId, locale], references: [id, entityId, locale])
+  successors          ContentVersion[]    @relation("Supersession")
+  publishedLocales    ContentLocale[]     @relation("PublishedSnapshot")
+  confirmations       AdminConfirmation[]
+  audits              AdminAuditLog[]
+
+  @@unique([id, entityId, locale])
+  @@map("content_versions")
+}
+
+model Page {
+  entityId String        @id @map("entity_id") @db.Uuid
+  kind     ContentKind   @default(page)
+  entity   ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+  pageKey  String        @unique @map("page_key")
+
+  @@unique([entityId, kind])
+  @@map("pages")
+}
+
+model Post {
+  entityId            String        @id @map("entity_id") @db.Uuid
+  kind                ContentKind   @default(post)
+  entity              ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+  subtype             String
+  originalPublishedAt DateTime?     @map("original_published_at") @db.Timestamptz
+  authorId            String?       @map("author_id") @db.Uuid
+  author              Team?         @relation(fields: [authorId], references: [entityId])
+
+  @@unique([entityId, kind])
+  @@map("posts")
+}
+
+model Event {
+  entityId String        @id @map("entity_id") @db.Uuid
+  kind     ContentKind   @default(event)
+  entity   ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+
+  @@unique([entityId, kind])
+  @@map("events")
+}
+
+model Team {
+  entityId     String        @id @map("entity_id") @db.Uuid
+  kind         ContentKind   @default(team)
+  entity       ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+  displayOrder Int           @default(0) @map("display_order")
+  posts        Post[]
+
+  @@unique([entityId, kind])
+  @@map("team")
+}
+
+model Board {
+  entityId     String        @id @map("entity_id") @db.Uuid
+  kind         ContentKind   @default(board)
+  entity       ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+  displayOrder Int           @default(0) @map("display_order")
+
+  @@unique([entityId, kind])
+  @@map("board")
+}
+
+model Workshop {
+  entityId String        @id @map("entity_id") @db.Uuid
+  kind     ContentKind   @default(workshop)
+  entity   ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+
+  @@unique([entityId, kind])
+  @@map("workshops")
+}
+
+model Partner {
+  entityId String        @id @map("entity_id") @db.Uuid
+  kind     ContentKind   @default(partner)
+  entity   ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+
+  @@unique([entityId, kind])
+  @@map("partners")
+}
+
+model SiteSettings {
+  entityId  String        @id @map("entity_id") @db.Uuid
+  kind      ContentKind   @default(site_settings)
+  entity    ContentEntity @relation(fields: [entityId, kind], references: [id, kind])
+  singleton Boolean       @unique @default(true)
+
+  @@unique([entityId, kind])
+  @@map("site_settings")
+}
+
+model MediaAsset {
+  id         String  @id @default(uuid()) @db.Uuid
+  localPath  String  @unique @map("local_path")
+  mime       String
+  bytes      BigInt
+  sha256     String  @db.Char(64)
+  sourceUrl  String? @map("source_url")
+  rightsNote String? @map("rights_note")
+
+  @@map("media_assets")
+}
+
+model Redirect {
+  id                 String  @id @default(uuid()) @db.Uuid
+  sourcePath         String  @unique @map("source_path")
+  targetPath         String? @map("target_path")
+  status             Int
+  reason             String
+  sourceInventoryRef String  @map("source_inventory_ref")
+
+  @@map("redirects")
+}
+
+enum EditorStatus {
+  invited
+  active
+  disabled
+}
+
+model EditorUser {
+  id            String              @id @default(uuid()) @db.Uuid
+  authSubject   String?             @unique @map("auth_subject")
+  email         String              @unique
+  status        EditorStatus        @default(invited)
+  displayName   String              @map("display_name")
+  role          String
+  enabled       Boolean             @default(false)
+  versions      ContentVersion[]
+  conversations AdminConversation[]
+  confirmations AdminConfirmation[]
+  audits        AdminAuditLog[]
+
+  @@map("editor_users")
+}
+
+model AdminConversation {
+  id               String           @id @default(uuid()) @db.Uuid
+  editorId         String           @map("editor_id") @db.Uuid
+  createdAt        DateTime         @default(now()) @map("created_at") @db.Timestamptz
+  updatedAt        DateTime         @updatedAt @map("updated_at") @db.Timestamptz
+  redactedMessages Json             @default("[]") @map("redacted_messages")
+  metadata         Json             @default("{}")
+  editor           EditorUser       @relation(fields: [editorId], references: [id])
+  versions         ContentVersion[]
+  usage            AiUsage[]
+
+  @@map("admin_conversations")
+}
+
+model AdminConfirmation {
+  id                 String         @id @default(uuid()) @db.Uuid
+  tokenHash          String         @unique @map("token_hash")
+  editorId           String         @map("editor_id") @db.Uuid
+  sessionBindingHash String         @map("session_binding_hash")
+  draftId            String         @map("draft_id") @db.Uuid
+  previewDigest      String         @map("preview_digest")
+  baseRevision       Int            @map("base_revision")
+  expiresAt          DateTime       @map("expires_at") @db.Timestamptz
+  consumedAt         DateTime?      @map("consumed_at") @db.Timestamptz
+  editor             EditorUser     @relation(fields: [editorId], references: [id])
+  draft              ContentVersion @relation(fields: [draftId], references: [id])
+
+  @@map("admin_confirmations")
+}
+
+model AdminAuditLog {
+  id             String          @id @default(uuid()) @db.Uuid
+  actorId        String?         @map("actor_id") @db.Uuid
+  actorType      String          @map("actor_type")
+  action         String
+  entityId       String?         @map("entity_id") @db.Uuid
+  versionId      String?         @map("version_id") @db.Uuid
+  requestId      String          @map("request_id")
+  timestamp      DateTime        @default(now()) @db.Timestamptz
+  outcome        String
+  redactedReason String?         @map("redacted_reason")
+  actor          EditorUser?     @relation(fields: [actorId], references: [id])
+  version        ContentVersion? @relation(fields: [versionId], references: [id])
+
+  @@map("admin_audit_log")
+}
+
+model AiUsage {
+  id                        String            @id @default(uuid()) @db.Uuid
+  conversationId            String            @map("conversation_id") @db.Uuid
+  requestId                 String            @unique @map("request_id")
+  provider                  String
+  model                     String
+  inputTokens               Int               @map("input_tokens")
+  outputTokens              Int               @map("output_tokens")
+  cachedTokens              Int               @map("cached_tokens")
+  durationMs                Int               @map("duration_ms")
+  estimatedCostMinor        Int               @map("estimated_cost_minor")
+  currency                  String            @db.Char(3)
+  pricingVersion            String            @map("pricing_version")
+  reportedProviderCostMinor Int?              @map("reported_provider_cost_minor")
+  conversation              AdminConversation @relation(fields: [conversationId], references: [id])
+
+  @@map("ai_usage")
+}
+
+model Outbox {
+  id                String    @id @default(uuid()) @db.Uuid
+  kind              String
+  recordId          String    @map("record_id") @db.Uuid
+  dedupeKey         String    @unique @map("dedupe_key")
+  attempts          Int       @default(0)
+  nextAttemptAt     DateTime  @default(now()) @map("next_attempt_at") @db.Timestamptz
+  leaseUntil        DateTime? @map("lease_until") @db.Timestamptz
+  status            String    @default("pending")
+  redactedErrorCode String?   @map("redacted_error_code")
+
+  @@map("outbox")
 }
