@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+body { font-family: system-ui, sans-serif; padding: 2rem; }
+button { border: 1px solid; padding: .5rem 1rem; }
+button:focus-visible { outline: 3px solid #005a70; outline-offset: 3px; }

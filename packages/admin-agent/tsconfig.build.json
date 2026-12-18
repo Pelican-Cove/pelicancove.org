@@ -1,0 +1,10 @@
+{
+  "extends": "../../tooling/typescript-config/package.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": [
+    "src"
+  ]
+}
