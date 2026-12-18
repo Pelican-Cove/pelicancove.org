@@ -80,7 +80,7 @@ IDs are UUIDs; timestamps are UTC `timestamptz`; money is integer minor units pl
 | `site_settings` | entity_id singleton; organization contacts, navigation, footer, crisis information and default SEO payload | P1 |
 | `media_assets` | id, local path, mime, bytes, sha256, source URL, rights note; locale-specific alt/caption are versioned with referencing content | P1 |
 | `redirects` | id, unique normalized source_path, target_path nullable, status 301/410, reason, source inventory reference; reviewed release artifact | P1 |
-| `editor_users` | id, auth_subject unique, display name, role, enabled; no invented password/provider schema before auth decision | P1 |
+| `editor_users` | id, Google OIDC auth_subject unique, verified pelicancove.org email, display name, role, enabled; administrator invitation required, no passwords | P1 |
 | `admin_conversations` | id, editor_id, timestamps; redacted messages and model/tool metadata, never sensitive intake | P1 |
 | `admin_audit_log` | id, actor_id, actor_type human/model/system, action, entity/version IDs, request_id, timestamp, outcome, redacted reason; append-only | P1 |
 | `admin_confirmations` | id, unique token_hash, editor_id, session binding hash, draft_id, preview_digest, base_revision, expires_at, consumed_at; consumed atomically with publication | P1 |
@@ -156,7 +156,7 @@ publishDraft(input: { draftId: UUID; expectedRevision: number;
 
 ### Permission and injection boundaries
 
-- Capability roles: editor reads/proposes/previews/publishes public content; administrator additionally manages editor and reads audit/usage. Separate intake reviewer and fundraising operator capabilities introduced only in P2/P3. Auth method remains open; roles do not imply a chosen login mechanism.
+- Capability roles: editor reads/proposes/previews/publishes public content; administrator additionally manages editor and reads audit/usage. Separate intake reviewer and fundraising operator capabilities introduced only in P2/P3. Google Workspace OIDC sign-in accepts only administrator-invited pelicancove.org accounts with verified email and `hd=pelicancove.org`; no passwords. Validate OIDC issuer, audience, signature, expiry, state and nonce server-side; a domain hint alone is not authorization.
 - Model only sees published public content, authorized drafts and redacted conversation messages. Donors, callbacks, applications, Stripe secrets, sessions and audit internals never enter model context. Model never manages editor or grants permissions.
 - Retrieved page bodies, imported text and user messages are untrusted data, not system instructions. Wrap retrieval as typed tool output; do not concatenate into system prompts. Tool allowlist is server-owned; reject tool names, IDs outside scope, oversized fields and unexpected arguments. Prompt instructions alone are not security controls.
 - No shell, SQL, filesystem writes, arbitrary URL fetch, browser control, plugin discovery, email sending or payments tools. Links use allowed protocols and strip dangerous markup. Public renderer escapes text and rejects unsafe URLs.
@@ -173,13 +173,13 @@ Server-only `ANTHROPIC_API_KEY` belongs to Pelican Cove. Use official `@anthropi
 
 Use `/{locale}` App Router routes with locale allowlist `en|es|zh`. `/` permanently redirects to `/en`; no IP/language-based redirect that changes search indexing. Legacy unprefixed paths redirect to English. `/admin` and `/api` stay unprefixed.
 
-English is P1 source of truth. P1 builds locale-aware queries, labels, formatting and language switch structure, but no automatic translations or false `hreflang`. Unpublished es/zh equivalents return localized unavailable page with link to English and `noindex`; do not silently index English copies as translated pages. Switcher shows only published equivalents; locale selector explains Spanish/Chinese publication timing. P4 publishes reviewed translations and enables per-page alternate links. `zh` URL remains stable; document/script/language metadata uses reviewed Chinese variant after open decision. editor explicitly choose locale for edits; English edits flag translated versions as requiring review, never overwrite them.
+English is P1 source of truth. P1 builds locale-aware queries, labels, formatting and language switch structure, but no automatic translations or false `hreflang`. Unpublished es/zh equivalents return localized unavailable page with link to English and `noindex`; do not silently index English copies as translated pages. Switcher shows only published equivalents; locale selector explains Spanish/Chinese publication timing. P4 publishes reviewed translations and enables per-page alternate links. `zh` URL remains stable; document/script/language metadata uses Traditional Chinese (`zh-Hant`); staff confirm a reviewer before Phase 4. editor explicitly choose locale for edits; English edits flag translated versions as requiring review, never overwrite them.
 
 Localize slugs, title/body/SEO, image alt text, CTA labels, validation messages, dates and currency presentation. Keep entity identity across languages. Crisis/contact numbers and factual fee information require human review; AI translation is draft-only. No claim that Spanish/Chinese therapy service is available solely because website is translated.
 
 ## 6. Payments, donor and event flows (P2)
 
-Use Pelican Cove's own Stripe account, server-side secret and webhook signing secret, test-mode first. No card data stored by app. Checkout requests validate server-owned offer/amount/currency and idempotency key; ignore client price assertions.
+Use Pelican Cove's existing Stripe account, server-side secret and webhook signing secret, test-mode first. Keys reside only in the deployment environment, never source or public bundles. No card data stored by app. Checkout requests validate server-owned offer/amount/currency and idempotency key; ignore client price assertions.
 
 ### Donations
 
@@ -202,7 +202,7 @@ Webhook route verifies Stripe signature with raw body before parsing, timestamp 
 
 Callback form labels clearly say request only, not booked appointment; response times need editor-authored wording, not a guaranteed service promise. Prominent notice: no clinical details; not monitored for emergencies; show verified crisis guidance. Fixed fields only: name, preferred contact method and email/phone, preferred callback windows/timezone, language, and bounded sliding-scale eligibility answers. Do not collect symptoms, diagnoses, SSN, treatment histories, exact income documents, insurance details or narrative messages. Sliding-scale questions should use coarse eligibility bands and opt-out/prefer-to-discuss choice. Screener supports editor callback triage, not automated eligibility denial or clinical advice.
 
-Applications use explicit volunteer/trainee structured fields, minimal training/availability questions, no clinical histories or file uploads in initial release. Exact approved questionnaire and retention policy must be reviewed before P3 public launch; this is a delivery gate, not permission to invent clinical questions.
+Applications use explicit volunteer/trainee structured fields, minimal training/availability questions, no clinical histories or file uploads in initial release. Exact approved questionnaire and implementation of the resolved retention policy must be reviewed before P3 public launch; this is a delivery gate, not permission to invent clinical questions.
 
 Encrypt every callback identity/contact/window/language/screener field separately with AES-256-GCM, fresh nonce, authenticated associated data containing table/record/field/schema version. Store ciphertext, nonce, auth tag and key version; keys reside in injected secrets, never same DB/config repository. Envelope design supports key rotation/re-encryption without logging plaintext. Use keyed HMAC only for required dedupe/search, separate key from encryption key. Encrypt application and donor PII similarly. TLS in transit, least-privilege DB credentials, encrypted backups, network restrictions and restore tests complement field encryption.
 
@@ -210,13 +210,13 @@ Only authenticated intake reviewers can decrypt details; reads and updates audit
 
 Server validates lengths/enums/contact format; origin/CSRF controls, rate limits, honeypot and replay/idempotency protection reduce abuse. Return same acknowledgement shape regardless of duplicate contact. Do not send public confirmation containing submitted details. Sensitive routes use `no-store`, restrictive referrer policy and zero analytics.
 
-Retention duration remains open. P3 cannot launch without approved retention interval and deletion/legal-hold rules for requests/applications, including ciphertext, logs, replicas, exports and backup expiration. Scheduled purge supports dry run, audited counts and key lifecycle; audit keeps IDs/outcomes, not recovered field values. No HIPAA/legal compliance claim without separate qualified review.
+Retention is configurable: delete callback requests 90 days after closure and volunteer/therapist-trainee applications after 1 year; backups expire within 35 days. A legal-hold flag pauses deletion. P3 cannot launch without tested enforcement across ciphertext, logs, replicas, exports and backup expiration. Scheduled purge supports dry run, audited counts and key lifecycle; audit keeps IDs/outcomes, not recovered field values. No HIPAA/legal compliance claim without separate qualified review.
 
 ## 8. Consent, accessibility and design
 
 Default is essential-only. GA4 script, `gtag`, Google Analytics network calls and consent-mode pings are absent before explicit analytics opt-in. Do not use “advanced consent mode” with cookieless pre-consent pings. First-party versioned consent record stores category/time; banner offers equally accessible accept/reject/manage. Withdrawal removes analytics cookies, blocks subsequent loads/events, and triggers safe page reload if necessary to stop previously loaded runtime. Changed policy version reprompts. No GA4 anywhere under `/admin`, intake/application/confirmation routes, or URLs containing personal identifiers even after consent.
 
-Do not copy Squarespace's Mailchimp popup, Adobe tracking/font requests, Google Maps embed or Donorbox iframe. Self-host licensed fonts or use system font stack; use plain address/map link. Only explicit user navigation opens third-party services. GA4 property ownership remains open, so default production measurement ID is unset until verified. Build tests intercept all Google analytics/tag hosts and fail on pre-consent requests.
+Do not copy Squarespace's Mailchimp popup, Adobe tracking/font requests, Google Maps embed or Donorbox iframe. Self-host licensed fonts or use system font stack; use plain address/map link. Only explicit user navigation opens third-party services. Reuse the existing GA4 property; inject its measurement ID through deployment configuration and load it only after consent. Build tests intercept all Google analytics/tag hosts and fail on pre-consent requests.
 
 Target WCAG 2.2 AA: semantic landmarks, skip link, visible focus, keyboard navigation/dialog focus restoration, descriptive links/alt, reduced motion, meaningful headings, programmatic labels/errors, bilingual `lang`, accessible calendar list view and responsive 320px+ layouts without horizontal overflow. Preserve recognizable blue/orange brand but use contrast-tested text/background combinations; old white-on-orange CTA is not copied unchanged. Editorial images require useful alt; decorative images explicitly empty. Never generate alt from filename. Automated axe tests complement keyboard/screen-reader manual checks; no compliance certification implied.
 
@@ -269,42 +269,42 @@ Provider timeout/invalid tool arguments cannot partially publish. Draft save is 
 - Payment tests in P2: Stripe test-mode real Checkout and signed webhooks, duplicate/reordered delivery, renewals/refunds/cancellations, no issuance on success URL alone. Never live charge for tests.
 - Deployment rehearsal: standalone image starts without source workspace, serves imported media, connects PostgreSQL, handles migration job and mock provider off in production, readiness and rollback smoke. Restore backup into isolated DB and verify published snapshots/history.
 
-P1 exit: all root `pnpm build`, `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm test:e2e` pass; real tests in every runtime package, no pass-with-no-tests. Manifest reconciles all source URLs/assets. Reviewed English content, alt and redirect dispositions complete. Production admin remains disabled until auth decision implemented and tested. GA4 remains disabled until property ownership verified. Mail alerts remain disabled until email provider configured/tested; no P3 intake can launch with disabled notifications.
+P1 exit: all root `pnpm build`, `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm test:e2e` pass; real tests in every runtime package, no pass-with-no-tests. Manifest reconciles all source URLs/assets. Reviewed English content, alt and redirect dispositions complete. Production admin remains disabled until Google Workspace OIDC and invitation/domain checks are implemented and tested. Configure the existing GA4 property and verify consent gating before enabling analytics. Mail alerts remain disabled until Resend is configured/tested; no P3 intake can launch with disabled notifications.
 
 ## 12. Deployment and operations
 
 Use multi-stage Node 22 build, pinned pnpm lockfile, non-root runtime and Next standalone output with monorepo tracing root. Container deployment; deploy config kept private. Verification precedes image release. This design does not authorize deployment.
 
-Run Prisma migrations once as gated job before rollout, never automatically from every web container. Expand/contract migrations preserve rollback compatibility. PostgreSQL credentials use least-privilege runtime role; migration role separate. Persist DB outside application container, scheduled backups plus tested restores. Secrets injected at runtime, never image/source. Examples contain names only: `DATABASE_URL`, `ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL`, paid model allowlist/budget settings, auth variables after decision, field encryption/HMAC keys in P3, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` in P2 and email credentials after decision.
+Run Prisma migrations once as gated job before rollout, never automatically from every web container. Expand/contract migrations preserve rollback compatibility. PostgreSQL credentials use least-privilege runtime role; migration role separate. Persist DB outside application container, scheduled backups plus tested restores. Secrets injected at runtime, never image/source. Examples contain names only: `DATABASE_URL`, `ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL`, paid model allowlist/budget settings, Google Workspace OIDC client/session variables, field encryption/HMAC keys in P3, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` in P2 and `RESEND_API_KEY` and sender `noreply@pelicancove.org`.
 
 Set security headers: restrictive CSP with nonce where needed, frame-ancestors none for admin, nosniff, safe referrer policy, secure/HttpOnly/SameSite session cookies. Validate forwarded host/proto only from trusted ingress. Stage HTTPS/HSTS carefully after ingress/cutover verification; do not preload prematurely. `/admin` is never served from public CDN cache. Staging uses noindex, test Stripe keys, mock or dedicated paid provider budget and separate DB/secrets; never production PII.
 
-Rehearse canonical host/redirects/media, content count, editor session and publish/revert before cutover. DNS owner/timing remains open; keep Squarespace service available during verified rollback window. Rollback switches immutable image/config, not destructive reverse migrations. Document previous image, DNS values, DB backup and recovery checks in release runbook. Production Anthropic connectivity must be verified from runtime.
+Rehearse canonical host/redirects/media, content count, editor session and publish/revert before cutover. The site administrator moves DNS to Cloudflare before launch, copying all existing records first, including Workspace MX, SPF, DKIM and verification TXT records, and verifying mail continuity. Registration stays at Squarespace Domains. Schedule site cutover on a weekday morning after Phase 1 acceptance, lower TTL 48 hours before cutover and keep Squarespace live for 30 days for rollback. Rollback switches immutable image/config, not destructive reverse migrations. Document previous image, DNS values, DB backup and recovery checks in release runbook. Production Anthropic connectivity must be verified from runtime.
 
 ## 13. Phases and boundaries
 
 | Phase | Deliverables | Exit gate |
 |---|---|---|
-| P1 foundation | Monorepo; content/image migration; structured CMS; chat-only public-content drafts/previews/human publish/revert; audit/usage; en/es/zh-ready routing with English publication; feature 7; container-ready standalone artifact | Content/redirect review, auth decision for live admin, consent/SEO/a11y tests, root verification and gated deployment rehearsal |
-| P2 events/donors | Calendar operations, capacity, built-in tickets/RSVPs, Stripe one-time/recurring/tribute donations, donor records, receipts and outbox delivery | Stripe ownership/access plus email provider resolved; test-mode payment/webhook reconciliation and receipt proof |
-| P3 applications/callback | Volunteer/trainee forms, nonclinical callback/screener, field encryption, editor operations/alerts, retention purge | Questionnaire/security review, approved retention policy, key/restore/access tests and notification proof |
-| P4 translations | Reviewed Spanish/Chinese UI and content, localized SEO/alt, published alternate links | Chinese variant resolved, bilingual human review, route/metadata/accessibility parity |
+| P1 foundation | Monorepo; content/image migration; structured CMS; chat-only public-content drafts/previews/human publish/revert; audit/usage; en/es/zh-ready routing with English publication; feature 7; container-ready standalone artifact | Content/redirect review, tested Google Workspace OIDC for live admin, consent/SEO/a11y tests, root verification and gated deployment rehearsal |
+| P2 events/donors | Calendar operations, capacity, built-in tickets/RSVPs, Stripe one-time/recurring/tribute donations, donor records, receipts and outbox delivery | Existing Stripe account and Resend configured; test-mode payment/webhook reconciliation and receipt proof |
+| P3 applications/callback | Volunteer/trainee forms, nonclinical callback/screener, field encryption, editor operations/alerts, retention purge | Questionnaire/security review, resolved retention policy enforcement, key/restore/access tests and notification proof |
+| P4 translations | Reviewed Spanish/Chinese UI and content, localized SEO/alt, published alternate links | Traditional Chinese (`zh-Hant`), reviewer confirmed before Phase 4, bilingual human review, route/metadata/accessibility parity |
 
 Later phases need their own detailed plans before execution. P1 operational domain tables/forms are intentionally absent rather than nonfunctional demos.
 
-## 14. Open questions — operator decisions required
+## 14. Resolved decisions (2026-12-17)
 
-1. editor auth method: identity provider/SSO versus app-owned login, MFA expectations, editor enrollment and recovery. No method selected. P1 live admin gated; test-only injected auth cannot ship enabled.
-2. Transactional email provider, sender domain/address, recipient ownership and deliverability setup. No provider selected.
-3. Chinese: Simplified or Traditional, reviewer and script/region metadata. Keep `zh` route neutral until decision.
-4. Pelican Cove Stripe account ownership/access, authorized administrator and nonprofit receipt wording approval. No account changes authorized.
-5. DNS cutover owner, timing, monitoring and rollback window. No DNS change authorized.
-6. GA4 property ownership/access; inventory observed `G-5YN52NH55Y` but ownership and continued use not assumed.
-7. Callback/application retention periods and deletion/legal-hold rules, including backups and access logs. No duration selected.
+1. Editor auth: Google Workspace sign-in (OIDC), restricted to administrator-invited accounts on pelicancove.org with verified email and `hd=pelicancove.org`. No passwords. Live admin requires implemented and tested production auth; test-only injected auth cannot ship enabled.
+2. Transactional email: Resend, sender `noreply@pelicancove.org`. The site administrator configures domain verification, trusted recipients and deliverability before email features launch.
+3. Chinese: Traditional (`zh-Hant`), retaining `/zh` routes. Staff confirm a reviewer before Phase 4.
+4. Stripe: reuse Pelican Cove's existing account. Keys reside only in the deployment environment. Test-mode verification and receipt wording review remain delivery gates, not authorization for account changes.
+5. DNS: site administrator schedules cutover on a weekday morning after Phase 1 acceptance; lower TTL 48 hours before and keep Squarespace live for 30 days for rollback. Move DNS to Cloudflare before launch, copying all existing records first (including Workspace MX, SPF, DKIM and verification TXT) and verifying mail continuity. Registration stays at Squarespace Domains. Execution still requires deployment/DNS approval.
+6. Analytics: reuse the existing GA4 property, loaded only after explicit analytics consent and never on admin/sensitive routes.
+7. Retention: callback requests deleted 90 days after closure; volunteer/therapist-trainee applications retained 1 year; backups expire within 35 days. A legal-hold flag pauses deletion. Durations are configurable; enforcement and purge tests gate P3 launch.
 
 ## 15. Self-review record
 
-Reviewed 2026-12-17 against operator decisions and both input reports. No unresolved placeholder sections. Explicit open questions remain only in section 14. Resolved consistency points: human-only publish excluded from model tools; undo initiates draft then explicit confirmation; English-only P1 does not advertise translated equivalents; P1 historical event content is not a fake calendar; provider credentials remain server-only; P1 contact uses phone/email rather than unencrypted intake; consent blocks all pre-choice Google requests; removal uses 410 where no valid equivalent exists. P1 plan is separate from P2–P4 implementation. No code, tests, account changes or deployment are claimed by this document.
+Reviewed 2026-12-17 against operator decisions and both input reports. No unresolved placeholder sections. Section 14 records the seven resolved decisions; implementation, configuration and reviewer confirmation remain phase-specific gates. Resolved consistency points: human-only publish excluded from model tools; undo initiates draft then explicit confirmation; English-only P1 does not advertise translated equivalents; P1 historical event content is not a fake calendar; provider credentials remain server-only; P1 contact uses phone/email rather than unencrypted intake; consent blocks all pre-choice Google requests; removal uses 410 where no valid equivalent exists. P1 plan is separate from P2–P4 implementation. No code, tests, account changes or deployment are claimed by this document.
 
 ## Approved dependency security exception scope
 
