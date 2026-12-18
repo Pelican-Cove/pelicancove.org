@@ -2,6 +2,7 @@
   "extends": "../../tooling/typescript-config/base.json",
   "compilerOptions": {
     "noEmit": true,
+    "types": ["node"],
     "declaration": false,
     "declarationMap": false
   },

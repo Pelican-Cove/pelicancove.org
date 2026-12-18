@@ -19,6 +19,8 @@
     "eslint-config-next": "16.5.3",
     "@pelicancove/ui": "workspace:*",
     "tailwindcss": "4.3.5",
-    "@tailwindcss/postcss": "4.3.5"
+    "@tailwindcss/postcss": "4.3.5",
+    "@pelicancove/db": "workspace:*",
+    "@pelicancove/admin-agent": "workspace:*"
   }
 }

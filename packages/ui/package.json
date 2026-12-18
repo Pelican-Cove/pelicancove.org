@@ -12,7 +12,8 @@
   "dependencies": {
     "@pelicancove/eslint-config": "workspace:*",
     "react": "19.2.9",
-    "react-dom": "19.2.9"
+    "react-dom": "19.2.9",
+    "@pelicancove/admin-agent": "workspace:*"
   },
   "exports": {
     ".": {
