@@ -50,6 +50,12 @@ importers:
 
   apps/web:
     dependencies:
+      '@pelicancove/admin-agent':
+        specifier: workspace:*
+        version: link:../../packages/admin-agent
+      '@pelicancove/db':
+        specifier: workspace:*
+        version: link:../../packages/db
       '@pelicancove/eslint-config':
         specifier: workspace:*
         version: link:../../tooling/eslint-config
@@ -122,6 +128,9 @@ importers:
 
   packages/ui:
     dependencies:
+      '@pelicancove/admin-agent':
+        specifier: workspace:*
+        version: link:../admin-agent
       '@pelicancove/eslint-config':
         specifier: workspace:*
         version: link:../../tooling/eslint-config

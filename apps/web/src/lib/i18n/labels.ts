@@ -1,0 +1,2 @@
+export const navigation = [['Home', ''], ['About', 'about'], ['Our Team', 'our-team'], ['Contact', 'contact'], ['Events', 'events'], ['Workshops', 'workshops'], ['Donate', 'donate']] as const;
+export const footerLinks = [['Board of Directors', 'board'], ['Our Partners', 'partners'], ['Room Dedications', 'dedications'], ['Articles', 'articles'], ['Crisis Resources', 'crisis-resources'], ['Get Involved', 'get-involved']] as const;

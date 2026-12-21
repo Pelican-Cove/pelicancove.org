@@ -1,0 +1,2 @@
+import { footerLinks } from '../lib/i18n/labels';
+export function Footer() { return <footer><div className="shell footer-grid"><div><p className="brand">Pelican Cove</p><p>Counseling Center<br />Alhambra, California</p><a href="mailto:contact@pelicancove.org">contact@pelicancove.org</a><p><a href="tel:+16262148590">(626) 214-8590</a></p></div><nav aria-label="Footer">{footerLinks.map(([label, path]) => <a key={path} href={`/en/${path}`}>{label}</a>)}</nav><p>If you are in immediate danger, call 911 or go to your nearest emergency room.</p></div></footer>; }
