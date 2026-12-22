@@ -80,6 +80,17 @@ all three pages have zero overflow/broken images at 320/390/1280.
 - [ ] Review source link mapping and unknown-alt page image exclusions.
 - [ ] Compare mobile/desktop source presentation and approve final content.
 
+## Task 7 release gates
+
+- [ ] Approve privacy and cookies wording before changing draft status.
+- [ ] Set `PUBLIC_INDEXING=true` for authorized production launch; default intentionally blocks indexing.
+- [ ] GA4: disable Enhanced measurement entirely in Admin > Data streams > web stream > Enhanced measurement. In particular, Page views > advanced settings > Page changes based on browser history events must be off. Code sends explicit sanitized page views with `send_page_view:false`; property must not add automatic events.
+- [ ] Verify existing GA4 property configuration before setting server-only `GA_MEASUREMENT_ID`.
+- [ ] Human screen-reader and complete keyboard/accessibility review; axe is not certification.
+- [ ] Add and verify CSP before launch. Opted-in analytics needs script-src https://www.googletagmanager.com and connect-src https://www.google-analytics.com https://region1.google-analytics.com; verify actual property endpoints and nonce requirements without enabling pre-consent requests. Full CSP/HSTS remains separate work.
+
+Policies currently use git-versioned `apps/web/src/content/policies.v1.json` instead of DB ContentVersion records, explicitly accepted for Task 7. Schema validates positive version, draft/approved status and approver-neutral ISO approval date. Future CMS move should import reviewed text as draft ContentVersion, preserve git provenance/version/date, and use existing human publish workflow; never auto-approve on import.
+
 ## Import safety and dependency
 
 Importer requires explicit isolated `pelicancove_test_` database URL. Never wipes

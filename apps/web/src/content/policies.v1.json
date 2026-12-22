@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "status": "draft",
+  "approvedDate": null,
+  "pages": {
+    "privacy": {
+      "title": "Privacy",
+      "paragraphs": [
+        "Draft awaiting Pelican Cove approval. This draft describes the rebuilt public website, not the existing website or counseling services.",
+        "You can read this website without accepting optional analytics. The website stores your cookie choice in your browser. It does not provide a callback or application submission form.",
+        "If you accept optional analytics and analytics is configured, the website loads Google Analytics to measure public page visits. It sends only published page paths, without query strings, page titles or referring URLs. Analytics pauses on admin and sensitive routes, visits with query strings, and fragments that do not match an existing element ID on the current published page. In-page links such as Skip to main content keep analytics loaded without another page view; fragments are never sent to Google. Paused routes send nothing and keep analytics cookies while consent remains valid. If a runtime was loaded, pausing reloads the page once to unload it.",
+        "Links to email, maps, donations and other external websites open services outside this website. Those services have their own privacy practices. This website does not embed their tracking or payment tools.",
+        "You can reject optional analytics or withdraw consent through Cookie settings beside Privacy and Cookies in the footer of public site pages. Retired pages link to the Cookies page where this control exists. Absent, withdrawn or expired consent clears accessible analytics cookies and stops analytics; a loaded runtime is unloaded by one reload. Expired consent asks you to choose again."
+      ]
+    },
+    "cookies": {
+      "title": "Cookies",
+      "paragraphs": [
+        "Draft awaiting Pelican Cove approval. This draft describes storage used by the rebuilt public website.",
+        "Essential storage: pelican-cove-consent in browser local storage remembers whether you accepted or rejected optional analytics, the preference version, the time of your choice and its expiry. Choices expire after 180 days. An expired or changed preference version asks you to choose again.",
+        "Optional analytics: Google Analytics loads only after you accept optional cookies and only when a measurement ID is configured. Before a choice, after rejection and after withdrawal, this website does not load Google Analytics or send consent-mode pings. If analytics is not configured, accepting does not load it.",
+        "Google Analytics may set cookies named _ga and _ga_ followed by an identifier. These support visit measurement. This website does not configure advertising signals or personalized advertising. No Google Analytics cookie is needed to read the site.",
+        "Accept and reject are equally available in the first-visit banner before main content and in Cookie settings beside Privacy and Cookies in the footer of public site pages. Retired pages link to the Cookies page and its footer control. Rejecting withdraws earlier consent; absent, withdrawn or expired consent clears accessible Google Analytics cookies and stops analytics. A loaded runtime is unloaded by one reload. Query strings, sensitive routes and unmatched fragments pause analytics without clearing cookies while consent is valid. Fragments matching an existing element ID on the current published page, including Skip to main content, do not reload or send another page view. Query strings and fragments are never sent to Google. If browser storage is unavailable, analytics remains off."
+      ]
+    }
+  }
+}

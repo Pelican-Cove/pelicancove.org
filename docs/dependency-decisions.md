@@ -55,3 +55,10 @@ Button white on dark orange #9A4C00 6.16:1. Body #243746 on #FFFDF8 12.08:1.
 All normal text pairs exceed AA 4.5:1. Original brand orange retained for decorative borders.
 Media dimensions optional until migration supplies measured assets; never invent dimensions.
 Original geometric SVG is test fixture only, not substituted source photography.
+
+## Task 7 accessibility tooling
+
+Added exact `@axe-core/playwright` `4.14.1`, development-only in e2e package.
+Automated accessibility checks need browser-integrated axe. Installed with lifecycle
+scripts disabled; package requires no lifecycle scripts. No other new dependency,
+audit override or ignore. Lifecycle allowlist remains `esbuild`, `@prisma/engines`.
