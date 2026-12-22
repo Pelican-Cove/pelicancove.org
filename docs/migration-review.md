@@ -63,6 +63,24 @@ unchanged; footer contacts and 911 notice remain. Source plural naming and phone
 punctuation retained. Home/contact at 390/1280 and team at 1280 fully inspected;
 all three pages have zero overflow/broken images at 320/390/1280.
 
+## Plain-language policy and newsletter follow-up
+
+Privacy and cookies remain version 1 drafts, with no approval date and noindex.
+Short paragraphs replace technical terms; no schema or consent behavior changed.
+Google requests expose IP address and browser information as well as page visits.
+Pelican Cove must review the wording; legal approval is not implied.
+
+Two news records remove a dead personalised newsletter link and its duplicate
+actions. Visible attribution now reads `Source: Alhambra Source`; other article
+wording is unchanged. Reviewed text fingerprints were updated, not raw source
+hashes. `scripts/clean-newsletter-links.mjs` repeats this cleanup after any fresh
+extraction and before import. The committed migration JSON is the import source;
+no raw HTML or extraction tool is tracked. Old outside-repository capture files
+are evidence only, not importer input. Do not reuse their newsletter links.
+`verify-migration.mjs` rejects personalised recipient links before database writes.
+`tests/page-cleanup.test.mjs` checks all tracked migration files, attribution,
+removed actions and repeatable cleanup. No personalised link was requested.
+
 ## Pelican Cove sign-off — all outstanding
 
 - [ ] Verify current fees, scholarships and temporary free-session offers.

@@ -1,6 +1,27 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+
+test('tracked migration content contains no personalised recipient links', () => {
+ const files = execFileSync('git', ['ls-files', '-z', 'migration'], { encoding: 'utf8' }).split('\0').filter(Boolean);
+ const affected = files.filter(file => /recipient_id/i.test(readFileSync(file, 'utf8')));
+ // Report paths only: never expose personal values in assertion output.
+ assert.equal(affected.length, 0, 'Personalised link remains in: ' + affected.join(', '));
+});
+test('dead newsletter actions are removed while source attribution remains', () => {
+ for (const name of ['news', 'news--local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic']) {
+  const blocks = read(name);
+  assert.ok(blocks.some(block => block.text === 'Source: Alhambra Source'));
+  assert.ok(blocks.every(block => !block.href?.includes('alhambrasource.dm.networkforgood.com')));
+ }
+});
+test('newsletter cleanup is repeatable without changing reviewed content', () => {
+ const files = ['migration/content/news.json', 'migration/content/news--local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic.json', 'migration/content-provenance.json'];
+ const before = files.map(file => readFileSync(file, 'utf8'));
+ execFileSync(process.execPath, ['scripts/clean-newsletter-links.mjs']);
+ assert.deepEqual(files.map(file => readFileSync(file, 'utf8')), before);
+});
 const read = name => JSON.parse(readFileSync('migration/content/' + name + '.json')).payload.blocks;
 test('home links sit beside matching source sections with unchanged destinations', () => {
  const blocks = read('home');

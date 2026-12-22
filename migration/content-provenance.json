@@ -199,8 +199,8 @@
     "sourceUrl": "https://www.pelicancove.org/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic",
     "record": "news--local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic.json",
     "textBlockCount": 4,
-    "textSha256": "9f8fa0c2f63c024809c744b6f116233b925a15e199f3d88b0d2091e1fa9361da",
-    "review": "Fresh read-only HTML reconciliation; source BR and block separators restored without rewording. Fingerprint covers migrated text, not human approval."
+    "textSha256": "319eea150a522bfa7b51e90fd3e9dbf556f57e95841a73c5bb0f3ea0f22a9e69",
+    "review": "Fresh read-only HTML reconciliation; source BR and block separators restored without rewording. Fingerprint covers migrated text, not human approval. Dead personalised newsletter actions removed; source attribution retained as Alhambra Source."
   },
   {
     "sourceUrl": "https://www.pelicancove.org/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
@@ -213,8 +213,8 @@
     "sourceUrl": "https://www.pelicancove.org/news",
     "record": "news.json",
     "textBlockCount": 13,
-    "textSha256": "8b389668f005b10e382363bf3c38f53042f39ae3184117090bcd24290208bb90",
-    "review": "Fresh read-only HTML reconciliation; source BR and block separators restored without rewording. Fingerprint covers migrated text, not human approval."
+    "textSha256": "0a71db56d64c2b8abf953972a77d96ff7dc7a2e88decfdbd9e8748b44a3bc242",
+    "review": "Fresh read-only HTML reconciliation; source BR and block separators restored without rewording. Fingerprint covers migrated text, not human approval. Dead personalised newsletter actions removed; source attribution retained as Alhambra Source."
   },
   {
     "sourceUrl": "https://www.pelicancove.org/newsletters/coping-with-grief-during-the-holidays",
