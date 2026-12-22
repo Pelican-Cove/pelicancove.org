@@ -1,0 +1,86 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/sponsors",
+  "sourceHash": "f5ee0a7b3079f057ee14b2d54b94aed55f2f109e9810468424ccd065a564e625",
+  "entityKey": "events/sponsorship-history",
+  "payload": {
+    "kind": "page",
+    "title": "Sponsorship Opportunity",
+    "slug": "events/sponsorship-history",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "f5949412-ae92-4508-abff-4cfd1cb79737",
+        "alt": "Virtual Wellness Day sponsorship banner with fitness illustrations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pelican Cove’s Wellness Day is a great opportunity to connect to people interested in living a healthy meaningful life.  As a sponsor you will have the opportunity to add your logo to the Wellness Day products, be a part of our social media campaign, Wellness Day event page and provide information to the participants about your company.  Not to mention, supporting the mission of  Pelican Cove. Your generous support helps create a future where all people can achieve mental well being through accessible quality services. Individuals in low – no income communities who struggle with high stress and high trauma need your support to get their lives back on track, and we thank you for your support of PCCC's mission."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Sponsorship LEVEL 1 ~"
+      },
+      {
+        "type": "paragraph",
+        "text": "$1,500"
+      },
+      {
+        "type": "paragraph",
+        "text": "Include your logo on two of our Wellness Day products: Jute Tote Bag & Mask"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your logo and company info will be included in our our social media campaigns, on our website - Wellness Event page & promotions.  You will also have the opportunity to provide your company information in the goody bag that the event attendees will receive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Contact Paula Cook to inquire about sponsorship: PCook@pelicancove.org"
+      },
+      {
+        "type": "image",
+        "mediaId": "04012762-1d3f-40bd-a0c1-73c97b5af077",
+        "alt": "Promotional merchandise example showing a tote bag, mug and water bottle."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Sponsorship    LEVEL 2 ~"
+      },
+      {
+        "type": "paragraph",
+        "text": "$750"
+      },
+      {
+        "type": "paragraph",
+        "text": "Include your logo on one of our Wellness Day products: Water Bottle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your logo and company info will be included in our our social media campaigns, on our website - Wellness Event page & promotions.  You will also have the opportunity to provide your company information in the goody bag that the event attendees will receive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Contact Paula Cook to inquire about sponsorship: PCook@pelicancove.org"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "SPONSOR AN INDIVIDUAL TO ATTEND WELLNESS DAY ~"
+      },
+      {
+        "type": "paragraph",
+        "text": "$100 ($35 will go towards event registration, $65 will be a donation to Pelican Cove)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Contact Paula Cook to inquire about sponsorship: PCook@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "We are a 501(c)(3) charitable organization. EIN 83-2808840. All the contributions are tax deductible. No goods or services will be provided in exchanged for the contribution."
+      }
+    ]
+  }
+}

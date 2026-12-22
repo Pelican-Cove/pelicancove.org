@@ -1,0 +1,533 @@
+[
+  {
+    "sourceUrl": "https://www.pelicancove.org/",
+    "sourceHash": "a8d76f481f34991f694252ebe60133acc510f03fa04e5860f7933bb3bd42a48a",
+    "kind": "page",
+    "entityKey": "home",
+    "disposition": "migrate",
+    "targetPath": "/en",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news",
+    "sourceHash": "b1e5363efb608160932453b62ebffdd3863a73583458ed7e7f17a5788a29dcbc",
+    "kind": "page",
+    "entityKey": "news",
+    "disposition": "migrate",
+    "targetPath": "/en/news",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+    "sourceHash": "f529c1db56a2d024b38ce1e04fcd77310acd07ad74524a1a5a95a2762a5f7d65",
+    "kind": "post",
+    "entityKey": "news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+    "disposition": "migrate",
+    "targetPath": "/en/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic",
+    "sourceHash": "9c2e4697fa227aa70ae383bddd698cc9a601830f18a55a249c3526f6b83841c6",
+    "kind": "post",
+    "entityKey": "news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic",
+    "disposition": "migrate",
+    "targetPath": "/en/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+    "sourceHash": "82f54ce6c0a9fc88a4e4c63e9be85c62da929a691c80bf8139db603cd74761dd",
+    "kind": "post",
+    "entityKey": "news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+    "disposition": "migrate",
+    "targetPath": "/en/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters",
+    "sourceHash": "3234c5f652338b366d7ca141a95a5d648bcd86c6d419106b1f3f6040cbcd17a5",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "migrate",
+    "targetPath": "/en/newsletters",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/preparing-for-the-new-year",
+    "sourceHash": "adc4b093bcba28044d5a5d10a96cc81d0337a23d4c21429f549d2d2948fc5992",
+    "kind": "post",
+    "entityKey": "newsletters/preparing-for-the-new-year",
+    "disposition": "migrate",
+    "targetPath": "/en/newsletters/preparing-for-the-new-year",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/destigmatize-mental-health",
+    "sourceHash": "ca88ec043146046c7eeabb9f3eb33be0cb8259b500f9d6805710241a3d756cb3",
+    "kind": "post",
+    "entityKey": "newsletters/destigmatize-mental-health",
+    "disposition": "migrate",
+    "targetPath": "/en/newsletters/destigmatize-mental-health",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/coping-with-grief-during-the-holidays",
+    "sourceHash": "aae4ec17e45f13334adc290abe4d9c3b4745ffe17f5d74fa7eda992651020f49",
+    "kind": "post",
+    "entityKey": "newsletters/coping-with-grief-during-the-holidays",
+    "disposition": "migrate",
+    "targetPath": "/en/newsletters/coping-with-grief-during-the-holidays",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Newsletter",
+    "sourceHash": "7a52f5a0872d0df7fbe0fcb87971fe7e8131b6b9ed0ccb308afc58a0de97faf8",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Destigmatize",
+    "sourceHash": "d17e4914cbf198c6b941a2e5cb09cf5bbd7d72e9f8f221f847e2912413139457",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Holidays",
+    "sourceHash": "4016f92d512a806be86057d8323a5cff2b1511d8a0714bf731117c9c8d39ab3d",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Grief",
+    "sourceHash": "30b730a2f1d5fa0485557ca917b18e7a1900fd8073c253f2a0fb7e1d38ef28b9",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/October",
+    "sourceHash": "f57c493f66cdc616ca49a5e671bea12b10073d2e89e680ea122588bef57302f4",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/December",
+    "sourceHash": "7bf92b821df893ff38426b60fe95072a614f1088cb654283a644b33ed2c72bc8",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Fund",
+    "sourceHash": "d20e2beaa225f96d5b16e1f23a82a877425d08b409f674c9cf77e0fa7a91d295",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/2022",
+    "sourceHash": "9146c119e2dc7e25ce219c918421460194493a6548885823adfd5310569e3ec3",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Mental+Health",
+    "sourceHash": "9fd1f7a7363a287cb968ab6a624947806daf904624d5fb4258fdb92791f811a3",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Thanksgiving",
+    "sourceHash": "803a7d6525ecc2001d33afc889480a79f4428f85aa978bffe1e44e5eefa0ff00",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Scholarship",
+    "sourceHash": "c4bb18576d6a3b4895afc26c739f9e189f578a89bf4749a2e12433a64083abf7",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/November",
+    "sourceHash": "a87e73868846484a995c59a592a5f688d2112bf1b6137cefc92ccc46b431c69a",
+    "kind": "page",
+    "entityKey": "newsletters",
+    "disposition": "merge",
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1",
+    "sourceHash": "e940dce440f04bfd785ae1249273c071e1e37553b25072e6af70458bc45b851c",
+    "kind": "page",
+    "entityKey": "articles",
+    "disposition": "migrate",
+    "targetPath": "/en/articles",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/resilience",
+    "sourceHash": "af963fb14343cce869ef5b13fb63d988303201a0be364b26b82c576313cbf709",
+    "kind": "post",
+    "entityKey": "articles/resilience",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/resilience",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/prioritizing-self-care-as-seasons-change",
+    "sourceHash": "d78084d52e4912aadcb65659b391506788f648a9f847f335ed4803d146174ded",
+    "kind": "post",
+    "entityKey": "articles/prioritizing-self-care-as-seasons-change",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/prioritizing-self-care-as-seasons-change",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche",
+    "sourceHash": "1b0346133b14c69f1a011962f3445dc12964687282118a441ec5a2f22ede408e",
+    "kind": "post",
+    "entityKey": "articles/shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times",
+    "sourceHash": "0998abb3f9af44414c8faa8f07845bb620fb77ea932b596230a715bde078714f",
+    "kind": "post",
+    "entityKey": "articles/nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/the-ups-and-downs-of-accessing-awareness",
+    "sourceHash": "3052041d6cc2b8e054a7ced07b39bcd8ba2b95d66af71956d4cb1ff3a86e21c8",
+    "kind": "post",
+    "entityKey": "articles/the-ups-and-downs-of-accessing-awareness",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/the-ups-and-downs-of-accessing-awareness",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/tips-to-build-resilience-in-the-aftermath",
+    "sourceHash": "a9727a1c4a72d7ed3934ebfc410bb5806a4ec66e70099f4988255f946e95cabd",
+    "kind": "post",
+    "entityKey": "articles/tips-to-build-resilience-in-the-aftermath",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/tips-to-build-resilience-in-the-aftermath",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/how-to-cope-with-valentines-day-blues",
+    "sourceHash": "4c568659b00d8acd5fe1883265dd4fd629152e1872d1f40da0ec1644e4bcdcc7",
+    "kind": "post",
+    "entityKey": "articles/how-to-cope-with-valentines-day-blues",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/how-to-cope-with-valentines-day-blues",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/l73i1qsipbx5e9bkixwytj8dkpvxes",
+    "sourceHash": "0eae10f7d59247d9d659f4f71c432bb56cf9613813909e6d2a95345ee7ceb831",
+    "kind": "post",
+    "entityKey": "articles/how-pelican-cove-makes-me-a-better-therapist",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/how-pelican-cove-makes-me-a-better-therapist",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/preparing-for-the-new-year",
+    "sourceHash": "c36bb1a7993dab53b1d8083a9f3a5d39f47cbe81198b270d69eb5db3267a9ec5",
+    "kind": "post",
+    "entityKey": "articles/preparing-for-the-new-year",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/preparing-for-the-new-year",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/destigmatize-mental-health-giving-tuesday",
+    "sourceHash": "429cc3be4da0257c3e91beb91d57f5bd2e82d567d92d0045d628027000d0b378",
+    "kind": "post",
+    "entityKey": "articles/destigmatize-mental-health-giving-tuesday",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/destigmatize-mental-health-giving-tuesday",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/coping-with-grief-during-the-holidays",
+    "sourceHash": "b7f2f27d14e20a7f8e65dbed9ddd0c0c37c376144ed6b9dba1cf90e0d2398d11",
+    "kind": "post",
+    "entityKey": "articles/coping-with-grief-during-the-holidays",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/coping-with-grief-during-the-holidays",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/back-to-school",
+    "sourceHash": "f4de1cbf21a7148c7835edaea99f1b3b896aec884e17eb100d22a8fa74ec2391",
+    "kind": "post",
+    "entityKey": "articles/back-to-school",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/back-to-school",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+    "sourceHash": "6284f37836a7cbaf2884f9b9b701af16f7d4782b3322c5a838bd74ae8b588c99",
+    "kind": "post",
+    "entityKey": "articles/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+    "disposition": "migrate",
+    "targetPath": "/en/articles/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/donate",
+    "sourceHash": "5d4b8bf37ed5c8224e083e8c7e8927fbe9da58622e22884c57fda2b86d10779f",
+    "kind": "page",
+    "entityKey": "donate",
+    "disposition": "migrate",
+    "targetPath": "/en/donate",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/contact",
+    "sourceHash": "31ac5d5b5ea730f4cdef745ade63297b055a0030c57a119020804064b68a7768",
+    "kind": "page",
+    "entityKey": "contact",
+    "disposition": "migrate",
+    "targetPath": "/en/contact",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/our-team",
+    "sourceHash": "272b6368f7c38346df3df192f2e1ec389f0e1ef8f4457b4790e860552b1e254b",
+    "kind": "page",
+    "entityKey": "team",
+    "disposition": "migrate",
+    "targetPath": "/en/team",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/foundermessage",
+    "sourceHash": "f1d063c786ee9a142f2b505f9e4c98117a087c972fa402eeb6eae8ce5828da1e",
+    "kind": "page",
+    "entityKey": "founder-message",
+    "disposition": "migrate",
+    "targetPath": "/en/founder-message",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/room-dedications",
+    "sourceHash": "593c400204103ceac18b70506d1f41d851d21e99f137e8dd65c17b41852c4c66",
+    "kind": "page",
+    "entityKey": "room-dedications",
+    "disposition": "migrate",
+    "targetPath": "/en/room-dedications",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/sponsors",
+    "sourceHash": "f5ee0a7b3079f057ee14b2d54b94aed55f2f109e9810468424ccd065a564e625",
+    "kind": "page",
+    "entityKey": "events/sponsorship-history",
+    "disposition": "migrate",
+    "targetPath": "/en/events/sponsorship-history",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/board-of-directors-1",
+    "sourceHash": "1fd1ccb4a21ecb40f8d1e952667e8f2d0109b9c2110edec37de5a50f5e61bf16",
+    "kind": "page",
+    "entityKey": "board",
+    "disposition": "migrate",
+    "targetPath": "/en/board",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/events",
+    "sourceHash": "cfda6e1c10874ff10a0c93d5379d9753e6b1e487b3f9bfddc8d81f573ba088a6",
+    "kind": "page",
+    "entityKey": "events",
+    "disposition": "migrate",
+    "targetPath": "/en/events",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/our-partners",
+    "sourceHash": "809ac7b1dba597a9ed07cbbe4e0286c127c1917e4d4b0e54e0102b7171a4a30e",
+    "kind": "page",
+    "entityKey": "partners",
+    "disposition": "migrate",
+    "targetPath": "/en/partners",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/therapist-articles",
+    "sourceHash": "21ac0485556202b404318ca9538511069ab81ae05ad4b826af31be1aecf6abbd",
+    "kind": "page",
+    "entityKey": "articles",
+    "disposition": "merge",
+    "targetPath": "/en/articles",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/crisis-resources",
+    "sourceHash": "0d5b3081e4ed8180664fdb4965dba7d185f38e3f481bdecf33244a1fcb2b1f3b",
+    "kind": "page",
+    "entityKey": "crisis-resources",
+    "disposition": "migrate",
+    "targetPath": "/en/crisis-resources",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/home-1",
+    "sourceHash": "3da97a90d2d0a9dfad5a20f5a317453187e494142a52252ef59d213283592988",
+    "kind": "page",
+    "entityKey": "home",
+    "disposition": "merge",
+    "targetPath": "/en",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/about-1",
+    "sourceHash": "e564ec536fae45d8af65332527915bc1243d0c636dc3e68e3e9335590547ec98",
+    "kind": "page",
+    "entityKey": "about",
+    "disposition": "migrate",
+    "targetPath": "/en/about",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/get-involved-1",
+    "sourceHash": "cb9cc38f57d9ec7827684ac04bd22d4147c6caa44bc1b4958b9c9dbbb45af1bd",
+    "kind": "page",
+    "entityKey": "get-involved",
+    "disposition": "migrate",
+    "targetPath": "/en/get-involved",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/scholarships",
+    "sourceHash": "7310c21a6210a8687f726cb6fcb29ae34a1e1233a133ed65b1de8f5ff7d9f8f1",
+    "kind": "page",
+    "entityKey": null,
+    "disposition": "retire",
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/richard-labrie-together-we-heal",
+    "sourceHash": "6939fe531c7f5985566803a4f5051b5325cb6f20353d3d0750d3332b63e62cbe",
+    "kind": "page",
+    "entityKey": "together-we-heal",
+    "disposition": "migrate",
+    "targetPath": "/en/together-we-heal",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/workshops",
+    "sourceHash": "6ee7f7969a648fbce6ef7407e04a27112e65f9a3a107d6f2a9b806a30978a48a",
+    "kind": "page",
+    "entityKey": "workshops",
+    "disposition": "migrate",
+    "targetPath": "/en/workshops",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/mental-health-msg-miss-utah",
+    "sourceHash": "038d780f3520334bb9d9c003f8fd208b8772dee2d794fdba06f5955c7f85450e",
+    "kind": "page",
+    "entityKey": "miss-utah-usa",
+    "disposition": "migrate",
+    "targetPath": "/en/miss-utah-usa",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/home-alt-bedford",
+    "sourceHash": "6dd22fc164741d0a457cb71d28d4304971a7f40e18f5ab504e760d68a88c03d1",
+    "kind": "page",
+    "entityKey": null,
+    "disposition": "retire",
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/5-year-event-payment",
+    "sourceHash": "b45222684386404a1ed37c929f823cd85aea8ec889c083d59f6fb0aabe10a999",
+    "kind": "page",
+    "entityKey": "events/five-year-celebration",
+    "disposition": "migrate",
+    "targetPath": "/en/events/five-year-celebration",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/5-year-event-sponsorship",
+    "sourceHash": "9445527266c8cdb5c2fe8a23366d8117a527c5117d06d9c30619abaaf18dcf99",
+    "kind": "page",
+    "entityKey": "events/five-year-sponsorship",
+    "disposition": "migrate",
+    "targetPath": "/en/events/five-year-sponsorship",
+    "reason": "Preserve substantive public source content; expired controls removed."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/home-copy",
+    "sourceHash": "356ef3898306c8d790fad612924bb23eed58cd296d745a63221c911846486020",
+    "kind": "page",
+    "entityKey": "home",
+    "disposition": "merge",
+    "targetPath": "/en",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/artwine",
+    "sourceHash": "0b3d3ec72657746c026febe697038e96b58ffedb462f1be0dbd5b819de54757f",
+    "kind": "page",
+    "entityKey": null,
+    "disposition": "retire",
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/new-products-1",
+    "sourceHash": "3ae0caf478f1d8128edde33d01a04003cbfc2d5daf0dd475d8327f96de945a41",
+    "kind": "page",
+    "entityKey": null,
+    "disposition": "retire",
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate."
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+  "sourceHash": "f529c1db56a2d024b38ce1e04fcd77310acd07ad74524a1a5a95a2762a5f7d65",
+  "entityKey": "news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+  "payload": {
+    "kind": "post",
+    "title": "Alhambra nonprofit counseling center focuses on coronavirus stress",
+    "slug": "news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Since Pelican Cove Counseling Center opened in June, the no-profit mental health clinic has provided teletherapy services to low-income individuals at a fraction of their typical cost."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Alhambra-based health center at 240 S. Garfield Ave. coincidentally opened during the coronavirus pandemic, a time of great need for affordable mental health services. Pelican Cove’s patients have included people coping with loss, economic hardship or difficulty adapting to online learning, according to a news release."
+      },
+      {
+        "type": "paragraph",
+        "text": "READ MORE"
+      },
+      {
+        "type": "link",
+        "label": "Paula Cook",
+        "href": "/en/news"
+      },
+      {
+        "type": "link",
+        "label": "July 29, 2020",
+        "href": "/en/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress"
+      },
+      {
+        "type": "link",
+        "label": "Alhambra nonprofit counseling center focuses on coronavirus stress",
+        "href": "/en/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress"
+      },
+      {
+        "type": "link",
+        "label": "READ MORE",
+        "href": "https://www.pasadenastarnews.com/2020/07/25/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress/"
+      }
+    ]
+  },
+  "subtype": "news",
+  "originalPublishedAt": "2020-07-29T12:00:00.000Z",
+  "originalDateText": "July 29, 2020"
+}

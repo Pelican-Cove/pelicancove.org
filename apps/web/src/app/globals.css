@@ -34,6 +34,18 @@ p { margin-block: 1rem; }
 img { max-width: 100%; height: auto; display: block; }
 figure { margin: 1.5rem 0; } figcaption { font-size: .9rem; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.public-page .content-blocks > figure { max-width: 34rem; }
+.gallery { align-items: start; }
+.gallery figure { margin: 0; min-width: 0; }
+.team-member { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); gap: 2rem; border-bottom: 1px solid #d7e1e8; padding-block: 2rem; }
+.team-member.without-portrait { grid-template-columns: minmax(0, 1fr); }
+.team-member h2 { margin-top: 0; }
+.team-portrait figure { margin-top: 0; }
+.team-biography { min-width: 0; }
+@media (max-width: 767px) {
+ .team-member { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+ .team-portrait { max-width: 16rem; }
+}
 blockquote { border-left: .25rem solid var(--orange); padding-left: 1.25rem; }
 footer { background: #edf2f6; border-top: .3rem solid var(--orange); padding-block: 3rem; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2.5rem; overflow-wrap: anywhere; }

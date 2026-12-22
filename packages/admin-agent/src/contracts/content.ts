@@ -21,9 +21,9 @@ export const blockSchema = z.discriminatedUnion('type', [
  z.strictObject({ type: z.literal('cta'), ...linkSchema.shape })
 ]);
 const blocks = z.array(blockSchema).max(100);
-const base = { title: text(300), slug: z.string().min(1).max(160).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/u), visibility: z.enum(['public', 'archived']), seo: z.strictObject({ title: text(300), description: text(1000), image: imageSchema.optional() }).optional(), blocks };
+const base = { title: text(300), slug: z.string().max(200).regex(/^(?:[a-z0-9]+(?:[/-][a-z0-9]+)*)?$/u).refine(value => !/^(admin|api)(\/|$)/u.test(value)), visibility: z.enum(['public', 'archived']), seo: z.strictObject({ title: text(300), description: text(1000), image: imageSchema.optional() }).optional(), blocks };
 export const contentSchema = z.discriminatedUnion('kind', [
- z.strictObject({ ...base, kind: z.literal('page'), summary: text(2000).optional() }),
+ z.strictObject({ ...base, kind: z.literal('page'), eyebrow: text(300).optional(), summary: text(2000).optional() }),
  z.strictObject({ ...base, kind: z.literal('post'), excerpt: text(2000).optional(), tags: z.array(text(80)).max(30).optional() }),
  z.strictObject({ ...base, kind: z.literal('event'), startsAt: z.iso.datetime({ offset: true }).optional(), endsAt: z.iso.datetime({ offset: true }).optional(), timezone: text(100).refine(value => { try { new Intl.DateTimeFormat('en', { timeZone: value }); return true; } catch { return false; } }).optional(), venue: text(500).optional(), attendanceMode: z.enum(['in_person', 'online', 'hybrid']).optional(), gallery: z.array(imageSchema).max(20).optional() }),
  z.strictObject({ ...base, kind: z.literal('team'), name: text(200), credentials: text(300).optional(), role: text(300), languages: z.array(text(80)).max(20), portrait: imageSchema.optional() }),

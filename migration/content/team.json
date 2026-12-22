@@ -1,0 +1,331 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/our-team",
+  "sourceHash": "272b6368f7c38346df3df192f2e1ec389f0e1ef8f4457b4790e860552b1e254b",
+  "entityKey": "team",
+  "payload": {
+    "kind": "page",
+    "title": "Our Team",
+    "slug": "team",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "4a6a0e71-1ad7-443f-a387-d28fb84f7f59",
+        "alt": "Portrait of a smiling woman with dark hair in a white top, seated indoors."
+      },
+      {
+        "type": "paragraph",
+        "text": "Alison Eder, AMFT, Executive director"
+      },
+      {
+        "type": "paragraph",
+        "text": "aeder@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Alison has always been curious about what shapes human behavior. Early in her career, that curiosity showed up through the lens of society, technology, and the systems that influence how people live and work. She earned her B.A. in Political Science and International Relations from the University of Wisconsin-Madison, where she became interested in the structures and forces that shape human behavior on a larger scale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Over time, that curiosity shifted inward. She became less focused on how systems shape groups of people and more interested in the internal systems that shape each of us: What drives our choices? How do our experiences influence the way we see ourselves and others? And what makes lasting change possible?"
+      },
+      {
+        "type": "paragraph",
+        "text": "These questions led Alison to pursue her M.A. in Clinical Psychology at Pepperdine University and ultimately to a dual role as Executive Director and Associate Marriage and Family Therapist at Pelican Cove Counseling Center."
+      },
+      {
+        "type": "paragraph",
+        "text": "As Executive Director of Pelican Cove Counseling Center, she leads with the conviction that the systems influencing our lives can be understood, questioned, and transformed. This includes the internal systems that shape how we see ourselves and others, as well as the larger systems that determine who has access to care."
+      },
+      {
+        "type": "image",
+        "mediaId": "2eb38aa4-bf79-4d95-ab55-c83e696667c2",
+        "alt": "Portrait of a smiling woman with short gray hair in a red top."
+      },
+      {
+        "type": "paragraph",
+        "text": "Soni Monroe gibbons, Psy.D.,"
+      },
+      {
+        "type": "paragraph",
+        "text": "Clinical Director"
+      },
+      {
+        "type": "paragraph",
+        "text": "skmonroe@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Founder of PCCC, Soni Monroe Gibbons, Psy.D., is a licensed clinical psychologist and Founder/Director of Crossroads Institute, a multi-disciplinary group practice with offices and LA and Orange counties. She is dedicated to teaching and training, and was a clinical supervisor at Harbor-UCLA, providing supervision and training to Child Psychiatry Fellows, and was an associate adjunct professor at University of Southern California’s Marriage and Family Therapy program. Dr. Gibbons has presented regionally and nationally to mental health professionals as well as being published in peer reviewed journals. She serves as an expert witness on mental health concerns for civil and criminal cases."
+      },
+      {
+        "type": "image",
+        "mediaId": "dac0bfab-3d08-4534-a077-46687c8317df",
+        "alt": "Portrait of a bald man in a green shirt in front of ivy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Karl Ljungquist, AMFT"
+      },
+      {
+        "type": "paragraph",
+        "text": "kljungquist@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "I know from personal experience that therapy can be a transformative opportunity to not only identify and disrupt the patterns in your life that are no longer serving you, but to understand why they formed in the first place. This depth of self-understanding is what leads to lasting change. My goals as a therapist are to meet you wherever you are with empathy and curiosity, tailor therapy to your needs and goals, and to be a supportive partner on your  journey."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before my career as a therapist, I worked in the contemporary art world in NYC and LA. I completed my undergraduate education at Brown University, my master’s in clinical psychology at Antioch University in Los Angeles, and my clinical traineeship at Counseling West."
+      },
+      {
+        "type": "image",
+        "mediaId": "16a71599-28b4-43c2-a830-de9f2a5585ee",
+        "alt": "Portrait of a woman with dark wavy hair in a purple top."
+      },
+      {
+        "type": "paragraph",
+        "text": "senna kassab (she/her/hers), therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "senna.kassab@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hello! Thank you for prioritizing yourself today. My name is Senna, and I am a therapist trainee currently in Alliant’s clinical psychology PhD program. I am passionate about mental health, and I would be honored to accompany you in your healing journey. Being a part of the LGBTQ+ community and being Middle Eastern has shaped my identity and shown me the complexities of feeling othered. Whether you want to work on self-acceptance, feeling stuck, or finding peace despite life’s complexities, I want to be there to join you on your path. I know that as a therapist, I am fully committed to helping you feel understood and comfortable in your own skin. I’m looking forward to meeting you and getting to know you!"
+      },
+      {
+        "type": "image",
+        "mediaId": "82208c2e-3125-4197-a8e0-8b9f329ac83d",
+        "alt": "Portrait of a smiling woman with dark wavy hair in a pink top."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shalini bathina, Therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "shalini.bathina@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hello! My name is Shalini Bathina, and I am a therapist trainee at Pelican Cove Counseling Center. I am currently pursuing my M.A. in Counseling Psychology at Pacifica Graduate Institute, where I am training in a variety of therapeutic modalities with a particular interest in depth oriented psychodynamic and psychoanalytic psychotherapy. Through extensive dyad work and clinical training, I’ve come to understand the importance of the relationship between the therapist and client. I intend to foster a safe and intentional space where clients feel seen and understood."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before becoming a therapist, I spent over a decade working as an actress, dancer, and storyteller. These experiences shaped my appreciation for multicultural perspectives, creativity, and the depth of each person’s unique story. My approach is grounded in person-centered values, trusting that you are the expert on your own life. I hope to offer a space where you feel safe enough to be curious about yourself. My role is to walk alongside you with curiosity, empathy and respect, honoring your lived experience while supporting your journey of healing and expansion. Together, we’ll move at a pace that feels right for you, whether that means staying with what’s present or exploring the deeper stories that continue to shape your life."
+      },
+      {
+        "type": "image",
+        "mediaId": "ad8bd677-9e15-4f58-a72f-908c2396988d",
+        "alt": "Portrait of a man with curly hair and a beard in a striped shirt."
+      },
+      {
+        "type": "paragraph",
+        "text": "andrew rodriguez (He/they),"
+      },
+      {
+        "type": "paragraph",
+        "text": "Therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "andrew.rodriguez@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is wonderful to connect with you. My name is Andrew Rodriguez and I am one of the therapist trainees at Pelican Cove counseling center. I am a third year student at Alliant International University in pursuit of my PhD in Clinical Psychology and I have been able to gain valuable research and clinical experience within the fields of aesthetic self-expression, cross-cultural and multicultural individuals and clinical work involving individuals, couples, and families. I have been trained in CBT, differentiation psychology, and more."
+      },
+      {
+        "type": "paragraph",
+        "text": "My goal within therapeutic practice is to provide you with a space where you are allowed to grow in your own self-understanding and development and be able to be seen and heard. I follow a person-centered approach which allows me to put the client's identities at the forefront and honor how these shape the way they view, think, and perceive the world around them. My previous work in creative spaces allows me to gain an understanding that each individual offers something incredibly unique to the world around them and that everyone is a powerful and sacred being."
+      },
+      {
+        "type": "image",
+        "mediaId": "7a880b3d-fc9c-4cb1-a8b4-e1e8dc212de7",
+        "alt": "Portrait of a man with brown hair and a mustache in a blue shirt outdoors."
+      },
+      {
+        "type": "paragraph",
+        "text": "Maximus ochniak (he/him/his), therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "maximus.ochniak@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hello! My name is Maximus and I am a therapist trainee here at Pelican Cove. I am currently completing my Master’s degree in Marriage and Family Therapy at Pacific Oaks College, with a specialization in Trauma Studies. My approach integrates elements of Psychodynamic, Jungian, and Humanistic theories of therapy into an empathetic, and collaborative approach. Healing can sometimes be a confusing, and disorienting experience. Together we can explore the threads connecting life experiences and challenges to unseen dynamics running under the surface of conscious-awareness."
+      },
+      {
+        "type": "image",
+        "mediaId": "7d6aa3fc-29c9-4a1f-aa91-b22116761621",
+        "alt": "Portrait of a smiling woman in a gray cardigan seated outdoors."
+      },
+      {
+        "type": "paragraph",
+        "text": "minh phan"
+      },
+      {
+        "type": "paragraph",
+        "text": "(she/her), Therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "minh.phan@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hi, I'm Minh. I'm a therapist trainee pursuing my PsyD at Alliant International University, and I grew up in Vietnam, which means I've spent much of my life learning how to bridge cultures, languages, and ways of understanding the world. That lived experience of navigating between two worlds informs everything about how I show up in the therapy room. I'm fully fluent in Vietnamese and warmly welcome clients who want to be heard in their native language, because some feelings only make sense in the words you grew up with. My path to Pelican Cove took me through crisis counseling and case management in outpatient community mental health facilities, and I worked with both youth and older adults. Those roles taught me how to hold space for people in some of their most overwhelming moments. They have also deepened my belief that what heals people isn't just technique, it's connection. In our work together, I'll help you slow down and get curious about the patterns that quietly run your life such as how you relate to yourself, to others, and to the stories you've been carrying. No agenda, no rushing. Just honest, grounded conversation that actually goes somewhere."
+      },
+      {
+        "type": "image",
+        "mediaId": "24e0e29d-b7fd-4375-ae6d-45f7947a208c",
+        "alt": "Portrait of a smiling woman with long dark hair in a black top."
+      },
+      {
+        "type": "paragraph",
+        "text": "vanessa Nazarian"
+      },
+      {
+        "type": "paragraph",
+        "text": ","
+      },
+      {
+        "type": "paragraph",
+        "text": "therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "vanessa.nazarian@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hello! I'm Vanessa, a therapist trainee currently pursuing my PsyD in Clinical Psychology at Alliant International University. During my clinical training, I've worked with adolescents and adults in both individual and group therapy, provided crisis support, and completed psychological assessments. Although these experiences have all shaped me as a clinician, what I value most is the opportunity to connect with people through individual therapy. I believe meaningful growth begins with feeling understood and accepted. My goal is to create a space where you can speak openly, reflect on your experiences, and better understand how your relationships, emotions, and life experiences have shaped who you are today. Together, we'll work toward greater self-awareness, healing, and lasting change in a way that feels thoughtful, collaborative, and supportive."
+      },
+      {
+        "type": "image",
+        "mediaId": "15072559-fe82-4d7f-a720-288d5f28a5cd",
+        "alt": "Portrait of a smiling woman with long dark hair in a beige sweater."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mindy Hu, Therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "mindy.hu@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sometimes the life we’ve built no longer feels fully our own. We may feel stuck, uncertain, or disconnected from ourselves, even when everything seems “fine” on the outside. I offer a space to pause, reflect, and begin listening inward again."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hi, I’m Mindy Hu, a graduate student in Clinical Psychology at Pepperdine University and a Marriage and Family Therapist Trainee at Pelican Cove. Before pursuing therapy, I spent over a decade living and working abroad in the business world. That experience taught me that few of us find our path on the first try, and that self-discovery is often an ongoing journey."
+      },
+      {
+        "type": "paragraph",
+        "text": "I provide a thoughtful, collaborative space for adults, children, and families exploring who they are and how they want to live. Together, we’ll examine what has shaped you and support you in finding the clarity and confidence to move toward a life that feels more aligned and meaningful. Sessions are available in English and Mandarin."
+      },
+      {
+        "type": "image",
+        "mediaId": "101ddfbf-8a16-4d4e-a2d0-75576d8ace44",
+        "alt": "Portrait of a bearded man in a denim shirt outdoors."
+      },
+      {
+        "type": "paragraph",
+        "text": "Maris Berzins, Therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "maris.berzins@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "I am currently in my second year of the Counseling Psychology master’s program at Pacifica Graduate Institute. What draws me to this work is the uniqueness and complexity of each person’s experience, and the ways we seek meaning and connection in our lives. I believe there is a resilience and wisdom within each of us, and feel honored to accompany clients as they explore their inner worlds."
+      },
+      {
+        "type": "paragraph",
+        "text": "My approach is informed by Jungian and psychodynamic perspectives, and by an interest in what lies beneath the surface of our everyday experience. I bring that same spirit of curiosity, along with genuineness and openness, to my work with clients. My goal is to help people connect with different parts of themselves and discover a deeper sense of wholeness."
+      },
+      {
+        "type": "image",
+        "mediaId": "7cbf4ed6-4c04-45b2-a034-37a52007a154",
+        "alt": "Portrait of a woman with long reddish-brown hair in a blue patterned shirt, outdoors beside pink flowers."
+      },
+      {
+        "type": "paragraph",
+        "text": "zoe mccann (she/her),Therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "zoe.mccann@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Therapy can be a transformative process as well as a helpful tool. My name is Zoë and I am studying counseling psychology at Pacifica Graduate Institute."
+      },
+      {
+        "type": "paragraph",
+        "text": "Humanistic psychology, depth psychology, and Jungian analysis influence my approach to therapy. As a therapist trainee, I lead with curiosity, empathy, and authenticity. My intention is to create a safe space where you can slow down and reflect. Within this therapeutic space, self-discovery and connection is possible."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are looking for support, please reach out when you feel ready to do so."
+      },
+      {
+        "type": "image",
+        "mediaId": "1998044d-3e4e-43e3-afa0-e5a3b99c5478",
+        "alt": "Portrait of a smiling woman with blonde hair in a gray sweater."
+      },
+      {
+        "type": "paragraph",
+        "text": "YelyzavetA kovika (she/her), Therapist"
+      },
+      {
+        "type": "paragraph",
+        "text": "liza.kovika@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "My name is Yelyzaveta «Liza» Kovika. I’m a therapist trainee at Pelican Cove Counseling Center and currently a Clinical Psychology PsyD student at Alliant University."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’m originally from Ukraine and speak English, Ukrainian, and Russian. Before moving to the U.S., I gained clinical experience in Ukraine, where I trained and practiced as a certified Gestalt therapist."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’m especially interested in supporting clients as they become more connected to themselves, understand their needs more clearly, and move toward a more authentic sense of self. I approach this process with curiosity, care, and respect for each person’s individual experience."
+      },
+      {
+        "type": "image",
+        "mediaId": "97fb30b8-1aa4-434b-a958-a15cbbe2b734",
+        "alt": "Portrait of a smiling woman in a white dress and yellow graduation stole."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hannah landswick (she/her/hers), Operations intern"
+      },
+      {
+        "type": "paragraph",
+        "text": "hannah.landswick@pelicancove.org"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hi! My name is Hannah, and I'm a recent graduate of the University of Oregon, having earned a B.S. in Psychology and a minor in Sociology. I'm currently in my gap year before pursuing graduate school in a therapy or counseling-related program. I'm passionate about mental health and helping people navigate the stress of everyday life."
+      },
+      {
+        "type": "paragraph",
+        "text": "I have a particular interest in athlete and sports mental health — breaking down the stigma around it and encouraging more open dialogue between athletes and athletic organizations. I'm also motivated to expand access to quality mental health resources and improve education on this topic across the athletic community."
+      },
+      {
+        "type": "paragraph",
+        "text": "Outside of my mental health work, you can find me spending time with friends (or my cat, Dewey). I'm a big fan of all kinds of sports (including Oregon Football — Go Ducks!), and I spend my free time reading or getting outside. Music is another big one for me — I’ve got a playlist for just about every one of my moods, and my taste spans a variety of genres. Some of my favorite artists include Noah Kahan, 5 Seconds of Summer, & Niall Horan."
+      }
+    ]
+  }
+}

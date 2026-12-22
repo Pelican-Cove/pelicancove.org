@@ -1,0 +1,27 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/mental-health-msg-miss-utah",
+  "sourceHash": "038d780f3520334bb9d9c003f8fd208b8772dee2d794fdba06f5955c7f85450e",
+  "entityKey": "miss-utah-usa",
+  "payload": {
+    "kind": "page",
+    "title": "Miss Utah USA",
+    "slug": "miss-utah-usa",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2024"
+      },
+      {
+        "type": "paragraph",
+        "text": "We invite you to join Pelican Cove Counseling Centers & Miss Utah USA, Mariluz Cook in making a positive impact to mental healthcare. By donating to Pelican Cove before the year’s end you will be giving hope, healing and support to individuals in need."
+      },
+      {
+        "type": "link",
+        "label": "Donate Now",
+        "href": "/en/donate"
+      }
+    ]
+  }
+}

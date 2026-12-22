@@ -1,6 +1,10 @@
 import { expect, it } from 'vitest';
 import { contentSchema } from '../src/contracts/content.js';
 const page = { kind: 'page', title: 'Welcome', slug: 'home', visibility: 'public', blocks: [{ type: 'paragraph', text: 'Care for everyone.' }] };
+it('accepts canonical home and nested migration slugs plus optional page eyebrow', () => {
+ for (const slug of ['', 'articles/resilience']) expect(contentSchema.safeParse({ ...page, slug, eyebrow: 'Pelican Cove' }).success).toBe(true);
+ for (const slug of ['../secret', '/absolute', 'api/admin', 'admin', 'a//b']) expect(contentSchema.safeParse({ ...page, slug }).success).toBe(false);
+});
 it('validates typed snapshots for all eight kinds', () => {
  for (const payload of [page, { ...page, kind: 'post' }, { ...page, kind: 'event' }, { ...page, kind: 'team', name: 'Sam', role: 'Counselor', languages: ['en'] }, { ...page, kind: 'board', name: 'Sam', role: 'Chair' }, { ...page, kind: 'workshop' }, { ...page, kind: 'partner', name: 'Partner', url: 'https://pelicancove.org/about', displayOrder: 0 }, { ...page, kind: 'site_settings', contacts: { email: 'info@pelicancove.org' }, navigation: [], footer: [], crisis: [] }]) expect(contentSchema.safeParse(payload).success).toBe(true);
 });

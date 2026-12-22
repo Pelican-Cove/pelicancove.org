@@ -1,0 +1,70 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/5-year-event-payment",
+  "sourceHash": "b45222684386404a1ed37c929f823cd85aea8ec889c083d59f6fb0aabe10a999",
+  "entityKey": "events/five-year-celebration",
+  "payload": {
+    "kind": "page",
+    "title": "5 Year Event Payment",
+    "slug": "events/five-year-celebration",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Purchase your tickets below and be part of an unforgettable evening supporting compassionate mental health care in our community."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ticket Options"
+      },
+      {
+        "type": "paragraph",
+        "text": "Event Ticket – $100"
+      },
+      {
+        "type": "paragraph",
+        "text": "One ticket to our 5-Year Celebration, including dinner, entertainment, and raffle entry."
+      },
+      {
+        "type": "paragraph",
+        "text": "Event Ticket for Two - $175"
+      },
+      {
+        "type": "paragraph",
+        "text": "Special bundle for two guests. Includes dinner, entertainment, and raffle entry for both."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Raffle Tickets"
+      },
+      {
+        "type": "paragraph",
+        "text": "Raffle Ticket - $10"
+      },
+      {
+        "type": "paragraph",
+        "text": "Try your luck! One entry for our raffle prizes announced during the event."
+      },
+      {
+        "type": "paragraph",
+        "text": "Raffle Tickets (15-Pack) - $100"
+      },
+      {
+        "type": "paragraph",
+        "text": "Boost your chances! Includes 15 raffle entries for the price of 10."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "explore Sponsorship opportunities"
+      },
+      {
+        "type": "link",
+        "label": "Sponsorship opportunities",
+        "href": "/en/events/five-year-sponsorship"
+      }
+    ]
+  }
+}

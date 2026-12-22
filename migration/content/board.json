@@ -1,0 +1,78 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/board-of-directors-1",
+  "sourceHash": "1fd1ccb4a21ecb40f8d1e952667e8f2d0109b9c2110edec37de5a50f5e61bf16",
+  "entityKey": "board",
+  "payload": {
+    "kind": "page",
+    "title": "Board Of Directors",
+    "slug": "board",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Board of Directors"
+      },
+      {
+        "type": "image",
+        "mediaId": "8dc15f35-f26d-497f-a858-ed7b2b821d05",
+        "alt": "Portrait of a smiling woman with short gray-white hair in a red top."
+      },
+      {
+        "type": "paragraph",
+        "text": "Soni Monroe gibbons, Psy.D., Chair"
+      },
+      {
+        "type": "paragraph",
+        "text": "Founder of PCCC, Soni Monroe Gibbons, Psy.D., is a licensed clinical psychologist and Founder/Director of Crossroads Institute, a multi-disciplinary group practice with offices and LA and Orange counties. She is dedicated to teaching and training, and was a clinical supervisor at Harbor-UCLA, providing supervision and training to Child Psychiatry Fellows, and was an associate adjunct professor at University of Southern California’s Marriage and Family Therapy program. Dr. Gibbons has presented regionally and nationally to mental health professionals as well as being published in peer reviewed journals. She serves as an expert witness on mental health concerns for civil and criminal cases."
+      },
+      {
+        "type": "image",
+        "mediaId": "3af325f8-780b-4f53-a722-f0169c9d3ad6",
+        "alt": "Portrait of a smiling woman with long brown hair."
+      },
+      {
+        "type": "paragraph",
+        "text": "Christina Bond"
+      },
+      {
+        "type": "paragraph",
+        "text": "A steadfast supporter of Pelican Cove Counseling Center since day one, Christina Bond officially leveled up her involvement by joining the Board of Directors in 2023. She is a passionate advocate for mental health and a firm believer in the power of therapy—mostly because she has experienced its transformative benefits firsthand (and let’s be honest, raising four kids and spoiling one grandchild practically requires a dedicated mental health team)."
+      },
+      {
+        "type": "paragraph",
+        "text": "When she isn't supporting Pelican Cove's mission, you can usually find her knee-deep in community youth programs. Whether she’s volunteering in local schools, guiding the next generation as a Boy Scouts of America Merit Badge Counselor, or teaching youth at her church, she is all about helping young people thrive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Christina brings energy, heart, and a unique set of skills to the board. She excels at being charmingly awkward and is known for her ability to completely butcher the delivery of a good joke. What she lacks in punchline timing, however, she more than makes up for in dedication, compassion, and commitment to making mental healthcare accessible for everyone in our community."
+      },
+      {
+        "type": "image",
+        "mediaId": "2be6d846-1845-43b4-a908-d66ccd58610e",
+        "alt": "Portrait of a smiling woman in a floral blouse seated beside flowers."
+      },
+      {
+        "type": "paragraph",
+        "text": "Leslie Stonick"
+      },
+      {
+        "type": "paragraph",
+        "text": "Leslie has seen first-hand how mental health issues, such as substance abuse and addiction, can decimate other people’s lives without treatment, and she passionately supports PCCC’s mission to help those in need that don’t have the means to get it.  Leslie’s brother, Stanley Monroe, and Dr. Soni Kim Monroe’s efforts, and the meaningful work done by the PCCC team to help others in need, is instrumental in Leslie’s enthusiastic support as a new member of the Board of Directors.  Leslie’s talents are in the areas of creative problem solving, organizational thinking, and finding ways to help others succeed in life by overcoming barriers through mentoring, leadership, and support.  Leslie has a bachelor’s degree in Business Administration and she loves travel and the outdoors, whether it be skiing, cycling, hiking, or golfing.  Leslie is the founder and leader of the Stonick Group, a Compass Real Estate team, specializing in properties in the Long Beach, and Southern California areas."
+      },
+      {
+        "type": "image",
+        "mediaId": "dcd2ab00-8a4b-4c5f-a3a7-e4ab1dc3e3c1",
+        "alt": "Portrait of a smiling man with a beard in a plaid shirt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Enes cinar, tech director"
+      },
+      {
+        "type": "paragraph",
+        "text": "Enes Cinar is the Director of Technology at Pelican Cove Counseling Centers. With over 16 years of experience in software engineering, Enes has focused on driving innovation through cloud-based solutions and automation. He has successfully implemented systems that streamline operations, enhance client services, and ensure HIPAA compliance. In addition to his work at Pelican Cove, Enes has co-founded several tech ventures, including a real-time automated service platform that serves over 20,000 users annually. Enes holds certifications in Microsoft technologies and is currently pursuing his AWS Solutions Architect certification. Outside of work, he enjoys exploring new technologies, consulting on tech projects, and spending time with his family in Los Angeles."
+      }
+    ]
+  }
+}

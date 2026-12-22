@@ -1,0 +1,32 @@
+[
+  {
+    "record": "contact.json",
+    "before": "240 S. Garfield Ave #201Alhambra, CA 91801(626)-214-8590",
+    "after": "240 S. Garfield Ave #201 Alhambra, CA 91801 (626)-214-8590"
+  },
+  {
+    "record": "contact.json",
+    "before": "Therapy Informationcontact@pelicancove.org",
+    "after": "Therapy Information contact@pelicancove.org"
+  },
+  {
+    "record": "donate.json",
+    "before": "PELICAN COVE SCHOLARSHIP FUND (PCSF) will allow us to fill in the difference between what clients can pay and the hourly rate needed to keep our doors open.  The base hourly rate is $60 however, this is often more than clients can afford.  Donation to PCSF will help ensure we can provide quality mental health treatment to all that are in need.Any amount can be donated to support the PCSF",
+    "after": "PELICAN COVE SCHOLARSHIP FUND (PCSF) will allow us to fill in the difference between what clients can pay and the hourly rate needed to keep our doors open.  The base hourly rate is $60 however, this is often more than clients can afford.  Donation to PCSF will help ensure we can provide quality mental health treatment to all that are in need. Any amount can be donated to support the PCSF"
+  },
+  {
+    "record": "newsletters--preparing-for-the-new-year.json",
+    "before": "At Pelican Cove Counseling Centers,Our primary goal is providing individual, couple, and group therapy to those who desperately need it but do not have access due to lack of insurance or financial resources.  We believe that mental health services should be accessible to all.  When clients come to us, we set a fee based on their ability to pay.  These payments allow us to run the bare bones operation of Pelican Cove but are often below the minimum hourly rate we need to survive. We run on very little; our supervisors earn less than half their market value.  Trainers and some supervisors are donating hours of time without any compensation at all.  Staff are doing more than they are paid for and we constantly manage our overhead.  However, no matter what we do, there is inevitably a gap between what our clients are able to pay and the resources that we need to continue to serve them.",
+    "after": "At Pelican Cove Counseling Centers, Our primary goal is providing individual, couple, and group therapy to those who desperately need it but do not have access due to lack of insurance or financial resources.  We believe that mental health services should be accessible to all.  When clients come to us, we set a fee based on their ability to pay.  These payments allow us to run the bare bones operation of Pelican Cove but are often below the minimum hourly rate we need to survive. We run on very little; our supervisors earn less than half their market value.  Trainers and some supervisors are donating hours of time without any compensation at all.  Staff are doing more than they are paid for and we constantly manage our overhead.  However, no matter what we do, there is inevitably a gap between what our clients are able to pay and the resources that we need to continue to serve them."
+  },
+  {
+    "record": "newsletters.json",
+    "before": "At Pelican Cove Counseling Centers,Our primary goal is providing individual, couple, and group therapy to those who desperately need it but do not have access due to lack of insurance or financial resources.  We believe that mental health services should be accessible to all.  When clients come to us, we set a fee based on their ability to pay.  These payments allow us to run the bare bones operation of Pelican Cove but are often below the minimum hourly rate we need to survive. We run on very little; our supervisors earn less than half their market value.  Trainers and some supervisors are donating hours of time without any compensation at all.  Staff are doing more than they are paid for and we constantly manage our overhead.  However, no matter what we do, there is inevitably a gap between what our clients are able to pay and the resources that we need to continue to serve them.",
+    "after": "At Pelican Cove Counseling Centers, Our primary goal is providing individual, couple, and group therapy to those who desperately need it but do not have access due to lack of insurance or financial resources.  We believe that mental health services should be accessible to all.  When clients come to us, we set a fee based on their ability to pay.  These payments allow us to run the bare bones operation of Pelican Cove but are often below the minimum hourly rate we need to survive. We run on very little; our supervisors earn less than half their market value.  Trainers and some supervisors are donating hours of time without any compensation at all.  Staff are doing more than they are paid for and we constantly manage our overhead.  However, no matter what we do, there is inevitably a gap between what our clients are able to pay and the resources that we need to continue to serve them."
+  },
+  {
+    "record": "team.json",
+    "before": "Hello! Thank you for prioritizing yourself today. My name is Senna, and I am a therapist trainee currently in Alliant’s clinical psychology PhD program. I am passionate about mental health, and I would be honored to accompany you in your healing journey.Being a part of the LGBTQ+ community and being Middle Eastern has shaped my identity and shown me the complexities of feeling othered. Whether you want to work on self-acceptance, feeling stuck, or finding peace despite life’s complexities, I want to be there to join you on your path.I know that as a therapist, I am fully committed to helping you feel understood and comfortable in your own skin. I’m looking forward to meeting you and getting to know you!",
+    "after": "Hello! Thank you for prioritizing yourself today. My name is Senna, and I am a therapist trainee currently in Alliant’s clinical psychology PhD program. I am passionate about mental health, and I would be honored to accompany you in your healing journey. Being a part of the LGBTQ+ community and being Middle Eastern has shaped my identity and shown me the complexities of feeling othered. Whether you want to work on self-acceptance, feeling stuck, or finding peace despite life’s complexities, I want to be there to join you on your path. I know that as a therapist, I am fully committed to helping you feel understood and comfortable in your own skin. I’m looking forward to meeting you and getting to know you!"
+  }
+]

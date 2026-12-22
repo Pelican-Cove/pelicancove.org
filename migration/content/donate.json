@@ -1,0 +1,53 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/donate",
+  "sourceHash": "5d4b8bf37ed5c8224e083e8c7e8927fbe9da58622e22884c57fda2b86d10779f",
+  "entityKey": "donate",
+  "payload": {
+    "kind": "page",
+    "title": "DONATE",
+    "slug": "donate",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "453ff66c-66dd-4fe3-a683-9689a31b5f6f",
+        "alt": "Pelican Cove Scholarship Fund banner over a coastal background."
+      },
+      {
+        "type": "paragraph",
+        "text": "At Pelican Cove Counseling Centers, our primary goal is providing individual, couple, and group therapy to those who desperately need it but do not have access due to lack of insurance or financial resources.  When clients come to us, we set a fee based on their ability to pay.  These payments allow us to run the bare bones operation of Pelican Cove but are often below the minimum hourly rate we need to survive."
+      },
+      {
+        "type": "paragraph",
+        "text": "This year, we are establishing two types of scholarship funds to support the most financially vulnerable clients."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "PELICAN COVE SCHOLARSHIP FUND (PCSF) will allow us to fill in the difference between what clients can pay and the hourly rate needed to keep our doors open.  The base hourly rate is $60 however, this is often more than clients can afford.  Donation to PCSF will help ensure we can provide quality mental health treatment to all that are in need. Any amount can be donated to support the PCSF",
+          "FIRE RELIEF FUND (FRF) will cover the cost of therapy for those affected by recent the Eaton fire & Palisades fire.",
+          "ANNUAL SCHOLARSHIP FUND (ASF) will allow those compelled to give to Pelican Cove the opportunity to donate to a specific group or individual and name their scholarship fund."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Looking for a different way to support Pelican Cove Counseling Centers? Donate your vehicle!"
+      },
+      {
+        "type": "paragraph",
+        "text": "Vehicle donations are one of the most generous ways to give to non-profits AND it doesn't cost you anything — except maybe an old car that you don't need anymore."
+      },
+      {
+        "type": "link",
+        "label": "Donate now",
+        "href": "https://donorbox.org/pelican-cove-scholarship-fund"
+      },
+      {
+        "type": "link",
+        "label": "Give monthly",
+        "href": "https://donorbox.org/give-monthly-9"
+      }
+    ]
+  }
+}

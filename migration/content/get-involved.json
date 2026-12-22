@@ -1,0 +1,66 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/get-involved-1",
+  "sourceHash": "cb9cc38f57d9ec7827684ac04bd22d4147c6caa44bc1b4958b9c9dbbb45af1bd",
+  "entityKey": "get-involved",
+  "payload": {
+    "kind": "page",
+    "title": "Get Involved",
+    "slug": "get-involved",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Your generous support helps create a future where all people can achieve mental well being through accessible quality services.  Individuals in low – no income communities who struggle with high stress and high trauma need your support to get their lives back on track, and we thank you for your support of Pelican Cove's mission."
+      },
+      {
+        "type": "image",
+        "mediaId": "7898701c-f320-4d46-a078-55c14ca43e3e",
+        "alt": "Ten women smiling outside a building entrance."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sponsorships"
+      },
+      {
+        "type": "paragraph",
+        "text": "You, your organization or business can make a huge impact by sponsoring one of our events or initiatives."
+      },
+      {
+        "type": "image",
+        "mediaId": "7d837241-6e98-4352-af51-b89aebf79736",
+        "alt": "Office group applauding a standing presenter."
+      },
+      {
+        "type": "paragraph",
+        "text": "Matching"
+      },
+      {
+        "type": "paragraph",
+        "text": "You can double your impact by making a corporate matching gift to Pelican Cove."
+      },
+      {
+        "type": "image",
+        "mediaId": "087fb3b9-5305-4800-a624-0e163f0a1edd",
+        "alt": "Small fruit tarts and meringue pastries on a tray."
+      },
+      {
+        "type": "paragraph",
+        "text": "In Kind"
+      },
+      {
+        "type": "paragraph",
+        "text": "Donate goods or services to one of our many events held throughout the year."
+      },
+      {
+        "type": "link",
+        "label": "Donate",
+        "href": "/en/donate"
+      },
+      {
+        "type": "link",
+        "label": "Events",
+        "href": "/en/events"
+      }
+    ]
+  }
+}

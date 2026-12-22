@@ -1,0 +1,64 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/articles-1/coping-with-grief-during-the-holidays",
+  "sourceHash": "b7f2f27d14e20a7f8e65dbed9ddd0c0c37c376144ed6b9dba1cf90e0d2398d11",
+  "entityKey": "articles/coping-with-grief-during-the-holidays",
+  "payload": {
+    "kind": "post",
+    "title": "Coping with Grief During the Holidays",
+    "slug": "articles/coping-with-grief-during-the-holidays",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "9e368b44-2d7e-47ce-a7fb-f02d1d00b131",
+        "alt": "Coping with Grief During the Holidays article banner with therapist portrait."
+      },
+      {
+        "type": "paragraph",
+        "text": "As we begin to ease into Fall, the remainder of 2022 is also on the horizon. With this time period comes the last of our yearly celebrations, including Halloween, Thanksgiving, Christmas, Kwanzaa, Hanukkah, and so on leading to the New Year. There can be lots of excitement around the corner for individuals and families alike, but also times of gloom and “holiday blues” from missing shared experiences with loved ones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Together, we will dive into a few approaches to coping with grief during the holidays and how to hold space for all experiences. At Pelican Cove, we push for inclusive backgrounds and lived hardships to be shared and treated in long-term therapy that may help improve your mental health."
+      },
+      {
+        "type": "paragraph",
+        "text": "Confronting Emotions: One way to cope with grief is to address any emotions that you feel are tied to this time period. This action will become a strong anchor point to reflect on and navigate through, as many will find themselves avoiding any interactions and associations with heartfelt memories. Though running toward the feelings can be a fearful process, it can also be an opportunity to create novel and fruitful experiences that may reshape any previously linked meanings."
+      },
+      {
+        "type": "paragraph",
+        "text": "Loved Ones and Boundaries: Furthermore, a person can surround themselves with loved ones while setting boundaries around gatherings. Family time and holiday parties tend to be a grand pressure point for folks who are not ready to attend and potentially face delicate relational dynamics. Allow for free expression about your current state-of-mind as well as your wants and needs from each event, even if it means only staying for a short while. Be sure to check-in with yourself and examine what feels right for you."
+      },
+      {
+        "type": "paragraph",
+        "text": "Healthy Coping Skills: Lastly, look into some coping skills that are best tailored to yourself. Whether you are alone or with friends and family, it can be helpful to have a set of coping skills which you can tune into during times when grief feels most present. Some common strategies include: hiking, meditating, practicing yoga, painting, going for walks, and creating journal prompts and/or validating affirmations. For instance, I find myself engaging in about 10 minutes per day to practice mindfulness and deep breathing exercises to center myself when grief becomes abundant. Take the opportunity to look into actionable steps that allow space from your thoughts, room to feel grounded, and alignment with the present moment."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you find yourself struggling with subtle or intense grief during the holidays, please do not hesitate to contact us. The holiday season comes with a wide array of experiences and challenges that often go unaddressed, yet each difficulty is welcome to be worked on in our space."
+      },
+      {
+        "type": "paragraph",
+        "text": "We will be more than happy to assist you on your journey of growth and healing here at Pelican Cove."
+      },
+      {
+        "type": "link",
+        "label": "Paula Cook",
+        "href": "/en/articles"
+      },
+      {
+        "type": "link",
+        "label": "October 11, 2022",
+        "href": "/en/articles/coping-with-grief-during-the-holidays"
+      },
+      {
+        "type": "link",
+        "label": "Coping with Grief During the Holidays",
+        "href": "/en/articles/coping-with-grief-during-the-holidays"
+      }
+    ]
+  },
+  "subtype": "article",
+  "originalPublishedAt": "2022-10-11T12:00:00.000Z",
+  "originalDateText": "October 11, 2022"
+}

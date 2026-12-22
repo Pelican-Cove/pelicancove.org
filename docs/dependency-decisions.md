@@ -7,6 +7,14 @@ Anthropic official SDK 1.22.0. All direct dependency versions exact; public npm 
 
 Prisma config scoped override `@prisma/config>effect: 3.22.6` repairs
 GHSA-7589-6fvf-x4pw. Remove when Prisma pins patched effect; repeat audit and gates.
+Prisma-only override `prisma>mysql2: 3.25.0` repairs high advisory
+GHSA-f763-mv98-7rv9 (SQL injection with NO_BACKSLASH_ESCAPES). Prisma 7.10.1
+pins mysql2 3.24.4; affected versions are <=3.24.6. Application uses PostgreSQL
+only; mysql2 is an unused Prisma transitive dependency, not an application driver.
+Keep Prisma at 7.10.1. Remove override when a stable Prisma ships mysql2 >=3.25.0,
+then regenerate lockfile and rerun audit and all gates. Prisma 8.0.0-rc.45 pins
+mysql2 3.26.1 but is a pre-release, not an approved stable upgrade.
+
 Lifecycle allowlist: `esbuild`, `@prisma/engines`. Prisma package lifecycle stays blocked;
 generation runs explicitly. No shared registry, external shared hooks, or CI workflows.
 

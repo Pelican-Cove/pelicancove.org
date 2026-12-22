@@ -1,0 +1,31 @@
+[
+  {
+    "page": "https://www.pelicancove.org/about-1",
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1586550707093-H4LXJ6XRQ6C78KL784F9/PCCC-pelican-sun.jpg",
+    "reason": "Image has no verified descriptive alt in prior migration; excluded from page pending human alt review. File retained in asset corpus."
+  },
+  {
+    "page": "https://www.pelicancove.org/contact",
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1586551113919-KTYJIFN8D95KX31XR14V/PCCC-pelican-sun.jpg",
+    "reason": "Image has no verified descriptive alt in prior migration; excluded from page pending human alt review. File retained in asset corpus."
+  },
+  {
+    "page": "https://www.pelicancove.org/events",
+    "text": "TBD",
+    "reason": "Stale TBD announcement removed per migration design; no replacement date invented."
+  },
+  {
+    "page": "https://www.pelicancove.org/events",
+    "sourceUrl": "https://video.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/b8744f43-af60-406b-b6da-9321656320bd/{variant}",
+    "videoId": "6336164c51ac012440c72a1e",
+    "durationSeconds": 26.2,
+    "reason": "Native Squarespace video excluded: content contract has no video block; transcript and redistribution rights not supplied. No transcript invented; human review required before release."
+  },
+  {
+    "page": "https://www.pelicancove.org/mental-health-msg-miss-utah",
+    "sourceUrl": "https://video.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/f9af5ae0-d30c-4cab-8d66-7e5d3965c63a/{variant}",
+    "videoId": "658dbe3ff507b831c5657d74",
+    "durationSeconds": 115.682233,
+    "reason": "Native Squarespace video excluded: content contract has no video block; transcript and redistribution rights not supplied. No transcript invented; human review required before release."
+  }
+]

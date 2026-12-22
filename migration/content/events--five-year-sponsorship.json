@@ -1,0 +1,68 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/5-year-event-sponsorship",
+  "sourceHash": "9445527266c8cdb5c2fe8a23366d8117a527c5117d06d9c30619abaaf18dcf99",
+  "entityKey": "events/five-year-sponsorship",
+  "payload": {
+    "kind": "page",
+    "title": "5 Year Event Sponsorship",
+    "slug": "events/five-year-sponsorship",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "68f94b60-7bbb-48bd-af21-e85b3c786e69",
+        "alt": "Pelican Cove fifth anniversary event graphic dated October 11, 2025."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sponsorship"
+      },
+      {
+        "type": "paragraph",
+        "text": "$2,500"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Table at the event (8 tickets)",
+          "10 Raffle Tickets",
+          "Name and/or company name in all event marketing"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "$1,000"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Table at the event (8 tickets)",
+          "10 Raffle Tickets"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "IN-KIND DONATION"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Company name in all event marketing",
+          "Event Ticket"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Non-profit Pelican Cove Counseling Center was established with an emphasis on providing access to quality mental health treatment, particularly in marginalized and low resourced communities. Your support helps create a future where all people can achieve mental well-being."
+      },
+      {
+        "type": "paragraph",
+        "text": "501(c)(3) charitable organization. EIN 83-2808840. All the contributions are tax deductible."
+      }
+    ]
+  }
+}
