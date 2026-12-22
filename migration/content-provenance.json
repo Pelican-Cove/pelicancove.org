@@ -115,8 +115,8 @@
     "sourceUrl": "https://www.pelicancove.org/contact",
     "record": "contact.json",
     "textBlockCount": 7,
-    "textSha256": "093cb96e0c2d1c96b5f2495d8a090ad53cef4327c5148e4b32411eb98e9c3dc9",
-    "review": "Fresh read-only HTML reconciliation; source BR and block separators restored without rewording. Fingerprint covers migrated text, not human approval."
+    "textSha256": "9e2dd8e83f1b63f413b9bd10321bb47fb1ea2e66ebc5f6b6e8c6dec928935843",
+    "review": "Fresh read-only HTML reconciliation; source BR and block separators restored without rewording. Fingerprint covers migrated text, not human approval. Contact label, address, phone and email separated without changing safety paragraph."
   },
   {
     "sourceUrl": "https://www.pelicancove.org/crisis-resources",

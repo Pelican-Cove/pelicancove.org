@@ -27,7 +27,12 @@
       },
       {
         "type": "paragraph",
-        "text": "240 S. Garfield Ave #201 Alhambra, CA 91801 (626)-214-8590"
+        "text": "240 S. Garfield Ave #201 Alhambra, CA 91801"
+      },
+      {
+        "type": "link",
+        "label": "(626)-214-8590",
+        "href": "tel:+16262148590"
       },
       {
         "type": "heading",
@@ -36,7 +41,12 @@
       },
       {
         "type": "paragraph",
-        "text": "Therapy Information contact@pelicancove.org"
+        "text": "Therapy Information"
+      },
+      {
+        "type": "link",
+        "label": "contact@pelicancove.org",
+        "href": "mailto:contact@pelicancove.org"
       }
     ]
   }

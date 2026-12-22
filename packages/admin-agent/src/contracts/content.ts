@@ -8,7 +8,8 @@ export const urlSchema = z.string().max(2048).refine(value => {
  if (/^\/(?!\/)/u.test(value)) return !/%(?:2f|5c|0[0-9a-f]|1[0-9a-f])/iu.test(value);
  try { const url = new URL(value); return url.protocol === 'https:' && !url.username && !url.password; } catch { return false; }
 }, 'HTTPS or local path required');
-const linkSchema = z.strictObject({ label: text(200), href: urlSchema });
+const contactHref = z.string().refine(value => /^tel:\+[1-9][0-9]{6,14}$/u.test(value) || /^mailto:[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/u.test(value), 'Valid phone or email link required');
+const linkSchema = z.strictObject({ label: text(200), href: z.union([urlSchema, contactHref]) });
 export const imageSchema = z.strictObject({ mediaId: uuidSchema, alt: text(500), caption: text(1000).optional() });
 export const blockSchema = z.discriminatedUnion('type', [
  z.strictObject({ type: z.literal('heading'), level: z.union([z.literal(2), z.literal(3), z.literal(4)]), text: text(300) }),
