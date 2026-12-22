@@ -2,6 +2,7 @@ import { afterAll, expect, it } from 'vitest';
 import { randomUUID } from 'node:crypto';
 import { createClient } from '../src/client.js';
 import { LIMITS } from '../../admin-agent/src/orchestrator/run.js';
+import { RESERVATION_SECONDS } from '../../admin-agent/src/provider/limits.js';
 import { UsageRepository } from '../src/usage/repository.js';
 const client = createClient(process.env.DATABASE_URL!);
 const repository = new UsageRepository(client);
@@ -24,6 +25,7 @@ it('DB expiry outlives provider timeout despite application clock skew', async (
  const input = await fixture(); await repository.reserve(input);
  const row = await client.aiReservation.findUniqueOrThrow({ where: { key: input.key } });
  expect(row.expiresAt.getTime() - row.createdAt.getTime()).toBeGreaterThan(LIMITS.timeoutMs);
+ expect(row.expiresAt.getTime() - row.createdAt.getTime()).toBe(RESERVATION_SECONDS * 1000);
  await client.aiReservation.deleteMany({ where: { conversationId: input.conversationId } });
 });
 it('records micro-USD, separate caches, safe metadata and deduplicates request ID', async () => {

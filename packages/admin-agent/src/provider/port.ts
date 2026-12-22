@@ -3,10 +3,11 @@ export class ModelError extends Error {
  constructor(readonly code: SafeCode, readonly definiteNoCharge = false, readonly retryAfterMs?: number) { super(code); this.name = 'ModelError'; }
 }
 export type TokenUsage = { inputTokens: number; outputTokens: number; cacheWriteTokens: number; cacheReadTokens: number };
-export type ModelMessage = { role: 'user' | 'assistant'; content: string | Array<{ type: 'text'; text: string } | { type: 'tool_use'; id: string; name: string; input: unknown } | { type: 'tool_result'; tool_use_id: string; content: string }> };
+export type AssistantBlock = { type: 'text'; text: string } | { type: 'thinking'; thinking: string; signature: string } | { type: 'redacted_thinking'; data: string } | { type: 'tool_use'; id: string; name: string; input: unknown };
+export type ModelMessage = { role: 'user' | 'assistant'; content: string | Array<AssistantBlock | { type: 'tool_result'; tool_use_id: string; content: string }> };
 export type ModelRequest = { model: string; system: string; messages: ModelMessage[]; tools: Array<{ name: string; description: string; input_schema: Record<string, unknown> }>; maxOutputTokens: number };
 export type StopReason = 'end_turn' | 'tool_use' | 'stop_sequence' | 'max_tokens' | 'model_context_window_exceeded' | 'refusal' | 'pause_turn';
-export type ModelReply = { stopReason: StopReason; text: string; toolCalls: Array<{ id: string; name: string; input: unknown }>; model: string; usage: TokenUsage; requestId: string };
+export type ModelReply = { continuation?: unknown; stopReason: StopReason; text: string; toolCalls: Array<{ id: string; name: string; input: unknown }>; model: string; usage: TokenUsage; requestId: string };
 export interface AdminModel { complete(request: ModelRequest, options: { signal: AbortSignal }): Promise<ModelReply> }
 export type Budget = { model: string; dailyMicroUsd: bigint; monthlyMicroUsd: bigint };
 export type Reservation = { key: string; conversationId: string; model: string; pricingVersion: string; maximumMicroUsd: bigint; dailyMicroUsd: bigint; monthlyMicroUsd: bigint };

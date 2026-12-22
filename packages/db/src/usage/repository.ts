@@ -28,7 +28,7 @@ export class UsageRepository {
            COALESCE(sum(amount) FILTER (WHERE unresolved OR created_at >= bounds.month),0)::bigint AS month
     FROM charges CROSS JOIN bounds`;
    if (!totals || totals.day + input.maximumMicroUsd > input.dailyMicroUsd || totals.month + input.maximumMicroUsd > input.monthlyMicroUsd) throw new UsageError('RATE_LIMITED');
-   await tx.aiReservation.create({ data: { key: input.key, conversationId: input.conversationId, model: input.model, pricingVersion: input.pricingVersion, maximumMicroUsd: input.maximumMicroUsd, chargeMicroUsd: input.maximumMicroUsd, expiresAt: (await tx.$queryRaw<Array<{ expiry: Date }>>`SELECT now() + interval '240 seconds' AS expiry`)[0]!.expiry } });
+   await tx.aiReservation.create({ data: { key: input.key, conversationId: input.conversationId, model: input.model, pricingVersion: input.pricingVersion, maximumMicroUsd: input.maximumMicroUsd, chargeMicroUsd: input.maximumMicroUsd, createdAt: (await tx.$queryRaw<Array<{ created: Date }>>`SELECT now() AS created`)[0]!.created, expiresAt: (await tx.$queryRaw<Array<{ expiry: Date }>>`SELECT now() + interval '660 seconds' AS expiry`)[0]!.expiry } });
   });
  }
  async release(key: string): Promise<void> {

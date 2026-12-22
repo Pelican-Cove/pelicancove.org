@@ -12,7 +12,11 @@ export function createContactMap(messages: string[]) {
   return redactSecrets(text).replace(/\[(?:PHONE|EMAIL|LITERAL)_\d+\]/g, value => token(value, 'LITERAL')).replace(contactPattern, value => token(value, value.includes('@') ? 'EMAIL' : 'PHONE'));
  }
  messages.forEach(encode);
- return { encode, restore(text: string, proposal = true) {
+ return { encode, correspondence(text: string): string {
+  const normalize = (value: string) => value.includes('@') ? value.toLowerCase() : value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '');
+  const present = text.match(contactPattern) ?? [];
+  return JSON.stringify(present.flatMap(value => [...tokens].filter(([key, original]) => !key.startsWith('[LITERAL_') && normalize(value) === normalize(original)).map(([placeholder]) => ({ placeholder, shownInAuthorizedContent: value }))));
+ }, restore(text: string, proposal = true) {
   if (proposal && /\[(?:REDACTED|PHONE|EMAIL)\]/.test(text)) throw new ModelError('INVALID');
   return text.replace(/\[(?:PHONE|EMAIL|LITERAL)_\d+\]/g, key => { const value = tokens.get(key); if (value === undefined) throw new ModelError('INVALID'); return value; });
  } };

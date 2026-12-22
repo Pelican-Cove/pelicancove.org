@@ -67,7 +67,13 @@ it('restores requested contacts only for editor and validated proposal', async (
 });
 it.each(['[PHONE_999]', '[REDACTED]', 'AKIA' + 'A'.repeat(16)])('rejects unsafe proposal string %s before saving', async title => {
  const save = vi.fn();
- await expect(runAdminTurn({ actor, conversationId: id, messages: [{ role: 'user', content: 'Edit' }] }, { model: { complete: async () => answer([{ id: 'create', name: 'proposeCreate', input: { kind: 'page', locale: 'en', rationale: 'Edit', replacement: { kind: 'page', title, slug: 'new', visibility: 'public', blocks: [] } } }]) }, tools: { authorize: async () => true, proposeCreate: save } as never, usage: usage(), budget })).rejects.toMatchObject({ code: 'INVALID' });
+ let round = 0;
+ const complete = vi.fn(async (request: ModelRequest) => {
+  if (round++) { expect(JSON.stringify(request.messages.at(-1))).toContain('INVALID'); return answer(); }
+  return answer([{ id: 'create', name: 'proposeCreate', input: { kind: 'page', locale: 'en', rationale: 'Edit', replacement: { kind: 'page', title, slug: 'new', visibility: 'public', blocks: [] } } }]);
+ });
+ await expect(runAdminTurn({ actor, conversationId: id, messages: [{ role: 'user', content: 'Edit' }] }, { model: { complete }, tools: { authorize: async () => true, proposeCreate: save } as never, usage: usage(), budget })).resolves.toMatchObject({ text: 'Done' });
+ expect(complete).toHaveBeenCalledTimes(2);
  expect(save).not.toHaveBeenCalled();
 });
 const id = '123e4567-e89b-12d3-a456-426614174000';
@@ -75,6 +81,21 @@ const actor = { editorId: id, capabilities: ['content:read', 'content:propose'],
 const usage = () => ({ reserve: vi.fn(), record: vi.fn(), release: vi.fn() });
 const budget = { model: DEFAULT_MODEL, dailyMicroUsd: 100000000n, monthlyMicroUsd: 100000000n };
 const answer = (toolCalls: ModelReply['toolCalls'] = []): ModelReply => ({ stopReason: toolCalls.length ? 'tool_use' : 'end_turn', text: 'Done', toolCalls, model: DEFAULT_MODEL, requestId: 'request', usage: { inputTokens: 1, outputTokens: 1, cacheReadTokens: 0, cacheWriteTokens: 0 } });
+it.each(['1-800-854-7771', '(800) 854-7771'])('saves only intended crisis number with format %s', async original => {
+ const payload = JSON.parse(readFileSync(new URL('../../../migration/content/crisis-resources.json', import.meta.url), 'utf8')).payload;
+ const save = vi.fn().mockResolvedValue({ draftId: id, baseRevision: 1 }); let round = 0;
+ const complete = async (request: ModelRequest): Promise<ModelReply> => {
+  if (round++ === 0) return answer([{ id: 'read', name: 'readContent', input: { entityId: id, locale: 'en' } }]);
+  if (round === 2) {
+   const toolData = JSON.stringify(request.messages.at(-1));
+   expect(toolData).toContain('shownInAuthorizedContent'); expect(toolData).toContain('[PHONE_1]'); expect(toolData).not.toContain('626-555-0199');
+   return answer([{ id: 'edit', name: 'proposeDraft', input: { entityId: id, locale: 'en', expectedRevision: 1, rationale: 'Hotline edit', replacement: JSON.parse(JSON.stringify(payload).replaceAll('1-800-854-7771', '[PHONE_2]')) } }]);
+  }
+  return answer();
+ };
+ await runAdminTurn({ actor, conversationId: id, messages: [{ role: 'user', content: `Change ${original} to 626-555-0199` }] }, { model: { complete }, tools: { resolve: async () => ({ entityId: id, locale: 'en', kind: 'page' }), mediaExists: async () => true, referenceExists: async () => true, authorize: async () => true, readContent: async () => payload, proposeDraft: save } as never, usage: usage(), budget });
+ expect(save).toHaveBeenCalledOnce(); expect(save.mock.calls[0]![0].replacement).toEqual(JSON.parse(JSON.stringify(payload).replaceAll('1-800-854-7771', '626-555-0199')));
+});
 it.each(['contact', 'crisis-resources'])('preserves every public contact in %s through read and replacement', async name => {
  const payload = JSON.parse(readFileSync(new URL(`../../../migration/content/${name}.json`, import.meta.url), 'utf8')).payload;
  const proposeDraft = vi.fn().mockResolvedValue({ draftId: id, baseRevision: 1 }); let round = 0;

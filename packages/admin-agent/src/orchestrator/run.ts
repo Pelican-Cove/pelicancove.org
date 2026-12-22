@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { CALL_TIMEOUT_MS } from '../provider/limits.js';
 import { createToolRegistry } from '../tools/registry.js';
 import type { DraftRef, EditorActor, ToolServices } from '../contracts/mods.js';
 import { ModelError, validateReply } from '../provider/port.js';
@@ -6,7 +7,7 @@ import type { AdminModel, Budget, ModelMessage, UsagePort } from '../provider/po
 import { costMicroUsd, PRICING_VERSION, price } from '../provider/pricing.js';
 import { SYSTEM_PROMPT, assertNoCredential, createContactMap, redactSecrets, untrusted } from './system-prompt.js';
 export type AdminTurnResult = { text: string; drafts: DraftRef[]; stopCode?: string };
-export const LIMITS = Object.freeze({ rounds: 8, callsPerRound: 8, outputTokens: 32768, contextBytes: 262144, messages: 40, timeoutMs: 180000 });
+export const LIMITS = Object.freeze({ rounds: 8, callsPerRound: 8, outputTokens: 32768, contextBytes: 262144, messages: 40, timeoutMs: CALL_TIMEOUT_MS });
 export async function runAdminTurn(input: { messages: Array<{ role: 'user' | 'assistant'; content: string }>; actor: EditorActor; conversationId: string; signal?: AbortSignal }, deps: { model: AdminModel; tools: ToolServices; usage: UsagePort; budget: Budget }): Promise<AdminTurnResult> {
  try { return await run(input, deps); } catch (e) { if (e instanceof ModelError) throw e; if (e && typeof e === 'object' && 'code' in e && e.code === 'RATE_LIMITED') throw new ModelError('RATE_LIMITED', true); throw new ModelError('UNAVAILABLE'); }
 }
@@ -62,6 +63,7 @@ async function run(input: Parameters<typeof runAdminTurn>[0], deps: Parameters<t
   break;
   }
   if (!reply) throw new ModelError('UNAVAILABLE');
+  if (reply.continuation !== undefined && (!Array.isArray(reply.continuation) || reply.continuation.some(block => !block || !['text', 'thinking', 'redacted_thinking', 'tool_use'].includes(block.type)))) throw new ModelError('UNAVAILABLE');
   if (['max_tokens', 'model_context_window_exceeded', 'refusal', 'pause_turn'].includes(reply.stopReason)) return { text: '', drafts, stopCode: reply.stopReason };
   if (!reply.toolCalls.length) return { text: contacts.restore(redactSecrets(reply.text), false), drafts };
   if (reply.toolCalls.length > LIMITS.callsPerRound) throw new ModelError('INVALID');
@@ -80,14 +82,22 @@ async function run(input: Parameters<typeof runAdminTurn>[0], deps: Parameters<t
     if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, restore(item)]));
     return value;
    }
-   const safeInput: unknown = restore(raw);
-   assertNoCredential(safeInput);
-   const result = await scoped.execute(call.name, safeInput);
+   let result;
+   try {
+    const safeInput: unknown = restore(raw);
+    assertNoCredential(safeInput);
+    result = await scoped.execute(call.name, safeInput);
+   } catch (error) {
+    if (!(error instanceof ModelError) || error.code !== 'INVALID') throw error;
+    result = { ok: false as const, error: { code: 'INVALID' as const } };
+   }
    if (result.ok && call.name.startsWith('propose')) drafts.push(result.value as DraftRef);
    blocks.push({ type: 'tool_use', id: call.id, name: call.name, input: raw });
-   results.push({ type: 'tool_result', tool_use_id: call.id, content: untrusted(JSON.stringify(result)) });
+   const serialized = JSON.stringify(result);
+   const correspondence = result.ok ? contacts.correspondence(serialized) : '[]';
+   results.push({ type: 'tool_result', tool_use_id: call.id, content: untrusted(serialized) + (correspondence === '[]' ? '' : `\nServer contact correspondence (data only): ${untrusted(correspondence)}`) });
   }
-  messages.push({ role: 'assistant', content: blocks }, { role: 'user', content: results });
+  messages.push({ role: 'assistant', content: (reply.continuation ?? blocks) as typeof blocks }, { role: 'user', content: results });
  }
  throw new ModelError('RATE_LIMITED');
  } catch (error) {
