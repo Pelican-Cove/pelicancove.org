@@ -45,7 +45,9 @@ test('source line and element separators stay restored', () => {
  assert.equal(fixes.length, 6);
  for (const fix of fixes) {
   const payload = readFileSync('migration/content/' + fix.record, 'utf8');
-  assert.ok(payload.includes(JSON.stringify(fix.after)), fix.record);
+  const record = JSON.parse(payload);
+  const visible = record.payload.blocks.flatMap(block => block.text ? [block.text] : block.label ? [block.label] : block.items || []).join(' ');
+  assert.ok(visible.includes(fix.after), fix.record);
   assert.ok(!payload.includes(JSON.stringify(fix.before)), fix.record);
   assert.equal(fix.after.replace(/\s/gu, ''), fix.before.replace(/\s/gu, ''));
  }

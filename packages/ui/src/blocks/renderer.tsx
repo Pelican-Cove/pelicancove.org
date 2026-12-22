@@ -1,6 +1,7 @@
 import type { ReactElement } from 'react';
 import type { Block, Media } from './types.js';
 function safeHref(href: string) {
+ if (/^tel:\+[1-9][0-9]{6,14}$/u.test(href) || /^mailto:[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/u.test(href)) return true;
  if (/[\s<>\\]/u.test(href) || [...href].some(c => c.charCodeAt(0) < 32)) return false;
  if (/^\/(?!\/)/.test(href)) return !/%(?:2f|5c|0[0-9a-f]|1[0-9a-f])/i.test(href);
  try { const url = new URL(href); return url.protocol === 'https:' && !url.username && !url.password; } catch { return false; }

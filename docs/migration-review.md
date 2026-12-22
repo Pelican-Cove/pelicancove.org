@@ -42,10 +42,26 @@ entity normalization. Live terminology/hours still need human confirmation.
 
 MIT LICENSE unchanged. CONTENT-LICENSE.md excludes site media and written content
 from MIT; permission from Pelican Cove or relevant rights holder remains required.
-Rights not confirmed. Pre-existing media metadata review found no GPS coordinates
-or GPS IFD tags, but creator names, camera serials, timestamps and face-region
-metadata remain in existing files. No history rewritten; human privacy/rights
-review needed before release. New/recompressed files have no such metadata.
+Rights not confirmed. Lossless WebP container cleanup rewrote 129 of 139 photos:
+EXIF removed (all source orientations normal), XMP reduced to attribution/rights.
+Camera serials, capture timestamps, face regions, editing/source identifiers and
+software/device details removed; no GPS found before or after. ICC profiles and
+all decoded pixels verified identical for every rewritten file. Creator Darrick
+Bady, both Paula credits, Liza portrait copyright and all other attribution/rights
+fields preserved, including PDF authors and editing-look copyright. Ten already
+clean photos and original SVG fixture unchanged. Media now 37,173,902 bytes;
+content-hash filenames, manifest hashes/bytes/paths and media references updated.
+`tests/media-privacy.test.mjs` rejects EXIF and non-attribution XMP. One-off
+`scripts/clean-media-metadata.mjs` uses external ExifTool and installed transitive
+sharp only; no package dependency added. No history rewritten.
+
+Home source buttons now follow their matching service-language, About, Crisis
+Resources and Take Action text; labels/destinations unchanged. Contact uses one
+migrated phone/email pair with strict tel/mailto links, distinct label/address/
+phone/email lines, no appended hard-coded section. Complete safety paragraph
+unchanged; footer contacts and 911 notice remain. Source plural naming and phone
+punctuation retained. Home/contact at 390/1280 and team at 1280 fully inspected;
+all three pages have zero overflow/broken images at 320/390/1280.
 
 ## Pelican Cove sign-off — all outstanding
 
@@ -54,6 +70,7 @@ review needed before release. New/recompressed files have no such metadata.
 - [ ] Approve mission, crisis and contact wording, including emergency guidance.
 - [ ] Review all alt descriptions and embedded infographic text.
 - [ ] Confirm redistribution rights for every image and video.
+- [ ] Confirm permission for Liza’s portrait; preserved photographer copyright is not permission.
 - [ ] Review seven recovered/recompressed images and missing vehicle banner.
 - [ ] Review native video exclusions, transcript needs and accessibility alternatives.
 - [ ] Approve retirement of `/home-alt-bedford`, `/artwine`, `/new-products-1`, `/scholarships`.
@@ -69,7 +86,13 @@ Importer requires explicit isolated `pelicancove_test_` database URL. Never wipe
 existing data. Double apply retains 40 entities/40 versions, with existing sentinel
 record unchanged. Changed source is reported for review, not overwritten. Dry-run
 file snapshots prove no writes. Invalid manifest/content and missing media rejected.
-Production import remains separately authorized work, not enabled by this migration.
+Content-hash cleanup changes 129 media IDs. On an already-imported DB the importer
+upserts new paths as new media rows but never deletes old rows: old media remains,
+and changed content is reported in reviewRequired rather than creating new content
+versions or replacing published content. Old references still resolve; unused new
+media can remain orphaned pending review. No real DB imported yet; fresh isolated
+apply and repeated apply still yield 40 entities/40 versions. Production import
+remains separately authorized work, not enabled by this migration.
 
 Approved Prisma-only mysql2 override repairs GHSA-f763-mv98-7rv9. Prisma stays
 7.10.1; lifecycle allowlist stays esbuild and @prisma/engines. No audit waiver.
