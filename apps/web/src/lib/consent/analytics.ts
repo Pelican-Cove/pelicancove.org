@@ -1,17 +1,21 @@
 import { clearAnalyticsCookies, getConsent } from './state';
-export function stopAnalytics(measurementId?: string): void {
+export function stopAnalytics(measurementId?: string, clearCookies = true): void {
  if (measurementId) Reflect.set(window, `ga-disable-${measurementId}`, true);
- clearAnalyticsCookies();
- if (document.getElementById('pelican-analytics')) location.reload();
+ if (clearCookies) clearAnalyticsCookies();
+ // Reload only a loaded runtime: removing its script alone cannot stop its timers.
+ if (document.getElementById('pelican-analytics') && !window.pelicanAnalyticsStopping) {
+  window.pelicanAnalyticsStopping = true;
+  location.reload();
+ }
 }
-declare global { interface Window { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void; pelicanAnalyticsPath?: string } }
+declare global { interface Window { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void; pelicanAnalyticsPath?: string; pelicanAnalyticsStopping?: boolean } }
 export function analyticsPathAllowed(pathname: string, allowedPaths: readonly string[]): boolean {
  const path = pathname.replace(/\/+$/, '') || '/';
- return allowedPaths.includes(path) && !/(?:^|\/)(admin|callback|intake|application|applications|confirmation|preview)(?:\/|$)/i.test(path) && !location.search && !location.hash;
+ return allowedPaths.includes(path) && !/(?:^|\/)(admin|callback|intake|application|applications|confirmation|preview)(?:\/|$)/i.test(path) && !location.search && (!location.hash || (path === (location.pathname.replace(/\/+$/, '') || '/') && !!document.getElementById(location.hash.slice(1))));
 }
 export async function loadAnalyticsIfAllowed({ pathname, measurementId, allowedPaths = [] }: { pathname: string; measurementId?: string; allowedPaths?: readonly string[] }): Promise<void> {
  const path = pathname.replace(/\/+$/, '') || '/';
- if (!getConsent()?.analytics || !measurementId || !/^G-[A-Z0-9]+$/.test(measurementId) || !analyticsPathAllowed(path, allowedPaths)) { if (document.getElementById('pelican-analytics')) stopAnalytics(measurementId); return; }
+ if (!getConsent()?.analytics || !measurementId || !/^G-[A-Z0-9]+$/.test(measurementId) || !analyticsPathAllowed(path, allowedPaths)) { if (document.getElementById('pelican-analytics')) stopAnalytics(measurementId, !getConsent()?.analytics); return; }
  Reflect.set(window, `ga-disable-${measurementId}`, false);
  if (!document.getElementById('pelican-analytics')) {
   window.dataLayer = [];

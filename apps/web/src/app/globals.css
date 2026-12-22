@@ -1,6 +1,10 @@
 @import 'tailwindcss';
-.consent-banner { border-top: 3px solid var(--blue-text); padding-block: 1.5rem; background: white; }
-.consent-banner h2 { margin-top: 0; }
+.consent-banner { border-top: 3px solid var(--blue-text); padding-block: .75rem; background: white; }
+.consent-banner h2 { margin: 0; font-size: 1.4rem; }
+.consent-banner p { margin-block: .5rem; line-height: 1.5; }
+.consent-banner .consent-actions { gap: .5rem; margin-block: .5rem 0; }
+.consent-banner .consent-actions button { min-height: 44px; }
+.cookie-settings { color: var(--blue-text); text-decoration: underline; text-underline-offset: .2em; text-align: left; cursor: pointer; min-height: 44px; align-self: flex-start; }
 .consent-banner a { text-decoration: underline; }
 .consent-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1rem; }
 .consent-actions button, .consent-controls button, .consent-banner button, dialog button { border: 2px solid var(--blue-text); color: var(--blue-text); background: white; border-radius: .25rem; padding: .6rem; font-weight: 600; cursor: pointer; }
