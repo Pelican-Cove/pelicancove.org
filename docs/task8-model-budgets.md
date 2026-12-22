@@ -9,8 +9,9 @@ Official public pages checked without credentials:
 
 Spec default `claude-sonnet-4-5-20250929` was deprecated September 30, 2026,
 retired November 30, 2026 on Anthropic-operated platforms. Official replacement
-recommendation: `claude-sonnet-5-6`. Default remains unchanged; production refuses
-retired model. Owner must approve explicit replacement configuration and budgets.
+recommendation: `claude-sonnet-5-6`. Owner approved that replacement default on
+2026-12-22; production still refuses retired Sonnet 4.5. Budgets remain blank and
+required until owner chooses amounts.
 No fallback, free-tier model or real API request used.
 
 USD per million standard global tokens confirmed on pricing page:
@@ -161,12 +162,12 @@ stop handling and undersized output. All final tests pass.
 | 2 | numbered contacts restore exactly and skip literal collisions deterministically; old createContactMap absent. Extended whole-turn check failed after restored values leaked into next request | Memory-only map; original placeholder input stays in model history; restore only at server/editor boundary |
 | 3 | keeps ordinary credential prose and escaped quotes intact in tool data; old broad regex rewrote copy | Walk parsed strings, reject high-confidence keys; do not mutate proposal/tool data |
 | 4 | accounts but never executes tools after each truncated/refusal/pause stop; old result lacked stopCode | Validated stopReason; account before stop |
-| 5 | fits every migrated replacement with byte-token bound and headroom failed with 2048 cap | 32768 output, 180 seconds, DB expiry 660 seconds; DB expiry outlives provider timeout test |
+| 5 | fits every migrated replacement with byte-token bound and headroom failed with 2048 cap | 32768 output, 600 seconds, DB expiry 660 seconds; DB expiry outlives provider timeout test |
 | 6 | allows list read propose preview then final answer failed RATE_LIMITED; retains created drafts when next provider call fails threw | 8 rounds; safe partial result retains drafts |
 | 7 | provider.test.ts null cache usage regression failed prior integer check | Null means zero; undefined/negative/fractional still rejected |
 | 8 | usage.integration.test.ts repository rolls uncertain charge initially failed 3/3, clock parameter ignored | Injectable test clock, DB production clock; bounded creation-period charges and active carry |
 | 9 | web/test/admin-model.test.ts factory exposes bounded run only failed object-versus-function | Closure wires UsageRepository; injected Sonnet transport proves reserve/send/record; source boundary test |
-| 10 | Documentation decision, no failing executable behavior asserted | Default unchanged; worked cost table above; conservative bound retained |
+| 10 | Documentation decision, no failing executable behavior asserted | Default replaced by owner approval on 2026-12-22; worked cost table above; conservative bound retained |
 
 ## Privacy choices and limitations
 

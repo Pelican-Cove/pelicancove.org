@@ -29,5 +29,8 @@ it.each(['', '0', '-1', '1.2', '1e3', ' 100', '100 ', 'canary-private'])('reject
  try { readAdminBudget({ ...valid, ADMIN_AI_DAILY_BUDGET_MICRO_USD: value }); } catch (error) { expect(String(error)).not.toContain('canary-private'); }
 });
 it('fails closed for missing monthly budget', () => expect(() => readAdminBudget({ ...valid, ADMIN_AI_MONTHLY_BUDGET_MICRO_USD: undefined })).toThrow('Invalid ADMIN_AI_MONTHLY_BUDGET_MICRO_USD'));
-it('retains spec default but refuses retired model', () => expect(() => readAdminBudget(valid)).toThrow('Invalid ANTHROPIC_MODEL'));
+it('refuses retired model even after default replacement', () => expect(() => readAdminBudget(valid)).toThrow('Invalid ANTHROPIC_MODEL'));
+it('uses Sonnet 5.6 when model omitted and budgets explicitly configured', () => {
+ expect(readAdminBudget({ ...valid, ANTHROPIC_MODEL: undefined }).model).toBe('claude-sonnet-5-6');
+});
 it('rejects unknown model without exposing value', () => expect(() => readAdminBudget({ ...valid, ANTHROPIC_MODEL: 'canary-private' })).toThrow('Invalid ANTHROPIC_MODEL'));

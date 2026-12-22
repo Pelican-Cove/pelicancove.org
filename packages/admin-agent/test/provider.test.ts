@@ -5,9 +5,15 @@ import { FakeModel } from '../src/provider/fake.js';
 import { DEFAULT_MODEL } from '../src/provider/pricing.js';
 afterEach(() => { vi.unstubAllEnvs(); vi.restoreAllMocks(); });
 it('removes unbudgeted scaffold entry point', () => expect(api).not.toHaveProperty('requestDraft'));
-it('rejects retired default before transport contact', async () => {
+it('uses owner-approved Sonnet 5.6 default without transport contact', () => {
  const fetch = vi.fn(() => { throw new Error('unmatched network'); });
- expect(() => new AnthropicModel({ apiKey: 'fake-test-key', model: DEFAULT_MODEL, fetch })).toThrow('UNAVAILABLE');
+ expect(DEFAULT_MODEL).toBe('claude-sonnet-5-6');
+ expect(() => new AnthropicModel({ apiKey: 'fake-test-key', model: DEFAULT_MODEL, fetch })).not.toThrow();
+ expect(fetch).not.toHaveBeenCalled();
+});
+it('rejects retired Sonnet 4.5 before transport contact', () => {
+ const fetch = vi.fn(() => { throw new Error('unmatched network'); });
+ expect(() => new AnthropicModel({ apiKey: 'fake-test-key', model: 'claude-sonnet-4-5-20250929', fetch })).toThrow('UNAVAILABLE');
  expect(fetch).not.toHaveBeenCalled();
 });
 it('rejects unknown model and absent key', () => {
