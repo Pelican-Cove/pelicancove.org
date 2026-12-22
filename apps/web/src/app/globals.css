@@ -1,4 +1,12 @@
 @import 'tailwindcss';
+.consent-banner { border-top: 3px solid var(--blue-text); padding-block: 1.5rem; background: white; }
+.consent-banner h2 { margin-top: 0; }
+.consent-banner a { text-decoration: underline; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1rem; }
+.consent-actions button, .consent-controls button, .consent-banner button, dialog button { border: 2px solid var(--blue-text); color: var(--blue-text); background: white; border-radius: .25rem; padding: .6rem; font-weight: 600; cursor: pointer; }
+.consent-controls { padding-block: 1rem; }
+dialog { margin: auto; width: min(36rem, calc(100% - 2rem)); max-height: 90vh; overflow: auto; padding: 1.5rem; border: 2px solid var(--blue-text); color: var(--ink); background: var(--paper); }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
 :root { --blue: #4576A1; --blue-text: #305a7d; --orange: #F7951D; --orange-text: #9a4c00; --ink: #243746; --paper: #fffdf8; }
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--ink); background: var(--paper); font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; line-height: 1.65; }
