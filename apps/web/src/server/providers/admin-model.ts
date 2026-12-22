@@ -17,8 +17,13 @@ export function readAdminBudget(env: Record<string, string | undefined>): Budget
  if (!env.ANTHROPIC_API_KEY?.trim()) throw new Error('Invalid ANTHROPIC_API_KEY');
  return { model, dailyMicroUsd, monthlyMicroUsd };
 }
-export async function createAdminModel(env: Record<string, string | undefined> = process.env) {
+export async function createAdminModel(env: Record<string, string | undefined> = process.env, transport?: typeof fetch) {
  const budget = readAdminBudget(env);
  const { AnthropicModel } = await import('@pelicancove/admin-agent/server');
- return { model: new AnthropicModel({ apiKey: env.ANTHROPIC_API_KEY!, model: budget.model }), budget };
+ const { runAdminTurn } = await import('@pelicancove/admin-agent');
+ const model = new AnthropicModel({ apiKey: env.ANTHROPIC_API_KEY!, model: budget.model, fetch: transport });
+ return async (input: Parameters<typeof runAdminTurn>[0], tools: Parameters<typeof runAdminTurn>[1]['tools'], client: ConstructorParameters<typeof import('@pelicancove/db').UsageRepository>[0]) => {
+  const { UsageRepository } = await import('@pelicancove/db');
+  return runAdminTurn(input, { model, tools, budget, usage: new UsageRepository(client) });
+ };
 }

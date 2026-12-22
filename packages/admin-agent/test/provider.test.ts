@@ -35,4 +35,9 @@ it.each([429, 503])('does not retry HTTP %s behind accounting', async status => 
  const model = new AnthropicModel({ apiKey: 'fake-test-key', model: request.model, fetch: transport });
  await expect(model.complete(request, { signal: new AbortController().signal })).rejects.toMatchObject({ code: status === 429 ? 'RATE_LIMITED' : 'UNAVAILABLE' }); expect(transport).toHaveBeenCalledTimes(1);
 });
+it('normalizes explicitly null cache usage to zero', async () => {
+ const transport = vi.fn().mockResolvedValue(new Response(JSON.stringify({ ...body, usage: { ...body.usage, cache_creation_input_tokens: null, cache_read_input_tokens: null } }), { headers: { 'content-type': 'application/json', 'request-id': 'request_null' } }));
+ const model = new AnthropicModel({ apiKey: 'fake-test-key', model: request.model, fetch: transport });
+ expect((await model.complete(request, { signal: new AbortController().signal })).usage).toMatchObject({ cacheWriteTokens: 0, cacheReadTokens: 0 });
+});
 it('rejects fake in production', () => { vi.stubEnv('NODE_ENV', 'production'); expect(() => new FakeModel([])).toThrow('FORBIDDEN'); });
