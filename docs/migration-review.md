@@ -12,22 +12,40 @@ not a claim about original publication time. Original wording/capitalization sta
 `content-provenance.json` fingerprints reviewed text, and `safety-source.json`
 locks mission, email safety warning and crisis guidance for regression testing.
 
-156 observed image sources: 132 unique downloaded files, 12 deduplicated sources,
-12 exclusions. Total 38,605,968 bytes before and after this pass. Three files exceed
-1 MB. Sequential retries of `?format=1500w` returned identical bytes for those
-three, so no unsupported size-reduction claim. Seven omitted images still exceed
-2 MB even at 1500w; four template images and one HTTP 404 banner also excluded.
-Every asset exclusion has honest reason in `assets.json`. `exclusions.json` records
-native Squarespace video exclusions with real source identifiers; no transcript or
-fake source URL invented. Unknown-alt page images remain excluded pending review.
+156 observed image sources: 139 unique downloaded files, 12 deduplicated sources,
+5 exclusions (four retired template images and one HTTP 404 banner). Media changed
+from 38,605,968 to 37,344,328 bytes while restoring seven omitted photos. Zoe’s
+portrait and six 2022 event collages now present; all seven under 500 KB. Three
+retained files over 1 MB locally recompressed. Existing installed sharp used; no
+new dependency. Ten changed images stripped of EXIF/GPS/XMP/IPTC. Asset hashes,
+bytes, paths and content references updated to actual output. Every exclusion
+retains honest reason. Native videos remain excluded in `exclusions.json`; no
+transcript or fake source URL invented.
 Donation iframe replaced with source-supported external monthly donation link;
 no third-party tracking/payment embed or new intake form activated.
 
-Home, about and team inspected at 390 and 1280 pixels using real imported content
-in disposable isolated PostgreSQL. No horizontal overflow, broken loaded images or
-placeholder copy. Duplicate title and concatenated Fast Facts list fixed before
-final captures. Source capitalization retained despite typographic inconsistencies.
-Portraits remain large single-column source content; layout polish is not approval.
+Home, about, team, contact and events inspected at 390 and 1280 pixels using real
+imported content in disposable isolated PostgreSQL; overflow also checked at 320.
+Consecutive photos use responsive galleries; standalone images capped at 34rem.
+Team has 14 clearly separated portrait/name/contact/bio groups, compact side-by-side
+on desktop and stacked on mobile, with unpictured-member fallback tested. Desktop
+home height 10,992 to 4,374px; team 20,198 to 8,074px. Mobile home 7,522 to 7,418px;
+team 16,865 to 17,140px including restored portrait and explicit group spacing.
+
+All 40 records freshly fetched sequentially, read-only. Six text blocks corrected
+for lost BR/nested-list separators, with regression fixtures; inline link spacing
+checked against source. Source itself retains `zoe mccann (she/her),Therapist` and
+`Psy.D.` punctuation. Raw source hashes reflect fresh HTML, not edited content.
+Mission, complete email/emergency warning, contact address/email/phone and all nine
+crisis-resource name/number/hours blocks match fresh live text after whitespace and
+entity normalization. Live terminology/hours still need human confirmation.
+
+MIT LICENSE unchanged. CONTENT-LICENSE.md excludes site media and written content
+from MIT; permission from Pelican Cove or relevant rights holder remains required.
+Rights not confirmed. Pre-existing media metadata review found no GPS coordinates
+or GPS IFD tags, but creator names, camera serials, timestamps and face-region
+metadata remain in existing files. No history rewritten; human privacy/rights
+review needed before release. New/recompressed files have no such metadata.
 
 ## Pelican Cove sign-off — all outstanding
 
@@ -36,7 +54,7 @@ Portraits remain large single-column source content; layout polish is not approv
 - [ ] Approve mission, crisis and contact wording, including emergency guidance.
 - [ ] Review all alt descriptions and embedded infographic text.
 - [ ] Confirm redistribution rights for every image and video.
-- [ ] Approve seven oversized image exclusions and missing vehicle banner.
+- [ ] Review seven recovered/recompressed images and missing vehicle banner.
 - [ ] Review native video exclusions, transcript needs and accessibility alternatives.
 - [ ] Approve retirement of `/home-alt-bedford`, `/artwine`, `/new-products-1`, `/scholarships`.
 - [ ] Approve home/article/newsletter-tag merges and archive duplication.

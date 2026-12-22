@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { loadMigration, verifyMigration } from '../scripts/verify-migration.mjs';
 test('validator rejects invalid manifest and broken local media references', () => {
  const data = loadMigration();
@@ -12,8 +12,8 @@ test('validator rejects invalid manifest and broken local media references', () 
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 function snapshot() {
- const files = spawnSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z'], { encoding: 'utf8' }).stdout.split('\0').filter(Boolean).sort();
- return files.map(file => [file, createHash('sha256').update(readFileSync(file)).digest('hex')]);
+ const files = spawnSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '--deduplicate', '-z'], { encoding: 'utf8' }).stdout.split('\0').filter(Boolean).sort();
+ return files.map(file => [file, existsSync(file) ? createHash('sha256').update(readFileSync(file)).digest('hex') : 'deleted']);
 }
 test('dry run writes no files even with invalid DATABASE_URL set', () => {
  const before = snapshot();
@@ -39,6 +39,26 @@ test('all 40 source reconciliations preserve reviewed text hashes', () => {
   const texts = record.payload.blocks.flatMap(block => block.text ? [block.text] : block.items || []);
   assert.equal(createHash('sha256').update(texts.join('\n')).digest('hex'), row.textSha256, row.record);
  }
+});
+test('source line and element separators stay restored', () => {
+ const fixes = JSON.parse(readFileSync('migration/separator-fixes.json', 'utf8'));
+ assert.equal(fixes.length, 6);
+ for (const fix of fixes) {
+  const payload = readFileSync('migration/content/' + fix.record, 'utf8');
+  assert.ok(payload.includes(JSON.stringify(fix.after)), fix.record);
+  assert.ok(!payload.includes(JSON.stringify(fix.before)), fix.record);
+  assert.equal(fix.after.replace(/\s/gu, ''), fix.before.replace(/\s/gu, ''));
+ }
+});
+test('recovered and recompressed photos retain valid references and compact files', () => {
+ const { assets, records } = loadMigration();
+ assert.equal(assets.filter(a => a.status === 'downloaded').length, 139);
+ assert.equal(assets.filter(a => a.status === 'excluded').length, 5);
+ const recovered = assets.filter(a => /zoe\+pelican|Beige\+Modern\+Mother/.test(a.sourceUrl));
+ assert.equal(recovered.length, 7);
+ for (const asset of recovered) { assert.equal(asset.status, 'downloaded'); assert.ok(asset.bytes < 500000); assert.match(asset.reason, /recompressed/); }
+ assert.equal(records.find(r => r.entityKey === 'team').payload.blocks.filter(b => b.type === 'image').length, 14);
+ verifyMigration();
 });
 test('every observed sitemap URL has one disposition', () => {
  const manifest = JSON.parse(readFileSync('migration/source-manifest.json', 'utf8'));

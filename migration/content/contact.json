@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.pelicancove.org/contact",
-  "sourceHash": "a57e1e411c475c2d266a4d6ecd793e8302462a6f237fb14f90417c331342e25d",
+  "sourceHash": "31ac5d5b5ea730f4cdef745ade63297b055a0030c57a119020804064b68a7768",
   "entityKey": "contact",
   "payload": {
     "kind": "page",
@@ -27,7 +27,7 @@
       },
       {
         "type": "paragraph",
-        "text": "240 S. Garfield Ave #201Alhambra, CA 91801(626)-214-8590"
+        "text": "240 S. Garfield Ave #201 Alhambra, CA 91801 (626)-214-8590"
       },
       {
         "type": "heading",
@@ -36,7 +36,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Therapy Informationcontact@pelicancove.org"
+        "text": "Therapy Information contact@pelicancove.org"
       }
     ]
   }

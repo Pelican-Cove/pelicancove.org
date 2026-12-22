@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.pelicancove.org/our-team",
-  "sourceHash": "c4fc7dc194ac5b494cf67bfff531d559aa607dbbaaa242cdc0fc433e5381a768",
+  "sourceHash": "272b6368f7c38346df3df192f2e1ec389f0e1ef8f4457b4790e860552b1e254b",
   "entityKey": "team",
   "payload": {
     "kind": "page",
@@ -94,7 +94,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Hello! Thank you for prioritizing yourself today. My name is Senna, and I am a therapist trainee currently in Alliant’s clinical psychology PhD program. I am passionate about mental health, and I would be honored to accompany you in your healing journey.Being a part of the LGBTQ+ community and being Middle Eastern has shaped my identity and shown me the complexities of feeling othered. Whether you want to work on self-acceptance, feeling stuck, or finding peace despite life’s complexities, I want to be there to join you on your path.I know that as a therapist, I am fully committed to helping you feel understood and comfortable in your own skin. I’m looking forward to meeting you and getting to know you!"
+        "text": "Hello! Thank you for prioritizing yourself today. My name is Senna, and I am a therapist trainee currently in Alliant’s clinical psychology PhD program. I am passionate about mental health, and I would be honored to accompany you in your healing journey. Being a part of the LGBTQ+ community and being Middle Eastern has shaped my identity and shown me the complexities of feeling othered. Whether you want to work on self-acceptance, feeling stuck, or finding peace despite life’s complexities, I want to be there to join you on your path. I know that as a therapist, I am fully committed to helping you feel understood and comfortable in your own skin. I’m looking forward to meeting you and getting to know you!"
       },
       {
         "type": "image",
@@ -232,7 +232,7 @@
       },
       {
         "type": "image",
-        "mediaId": "9a4dd2b3-c1ce-41b8-a1d4-0ea087afcbdc",
+        "mediaId": "101ddfbf-8a16-4d4e-a2d0-75576d8ace44",
         "alt": "Portrait of a bearded man in a denim shirt outdoors."
       },
       {
@@ -250,6 +250,11 @@
       {
         "type": "paragraph",
         "text": "My approach is informed by Jungian and psychodynamic perspectives, and by an interest in what lies beneath the surface of our everyday experience. I bring that same spirit of curiosity, along with genuineness and openness, to my work with clients. My goal is to help people connect with different parts of themselves and discover a deeper sense of wholeness."
+      },
+      {
+        "type": "image",
+        "mediaId": "7cbf4ed6-4c04-45b2-a034-37a52007a154",
+        "alt": "Portrait of a woman with long reddish-brown hair in a blue patterned shirt, outdoors beside pink flowers."
       },
       {
         "type": "paragraph",

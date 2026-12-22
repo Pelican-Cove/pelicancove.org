@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.pelicancove.org/newsletters/preparing-for-the-new-year",
-  "sourceHash": "64d7458fd8e9b6c3fa48f87c59f732be8d3d2a495f17c920a8028cf500bf8aa8",
+  "sourceHash": "adc4b093bcba28044d5a5d10a96cc81d0337a23d4c21429f549d2d2948fc5992",
   "entityKey": "newsletters/preparing-for-the-new-year",
   "payload": {
     "kind": "post",
@@ -10,7 +10,7 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "At Pelican Cove Counseling Centers,Our primary goal is providing individual, couple, and group therapy to those who desperately need it but do not have access due to lack of insurance or financial resources.  We believe that mental health services should be accessible to all.  When clients come to us, we set a fee based on their ability to pay.  These payments allow us to run the bare bones operation of Pelican Cove but are often below the minimum hourly rate we need to survive. We run on very little; our supervisors earn less than half their market value.  Trainers and some supervisors are donating hours of time without any compensation at all.  Staff are doing more than they are paid for and we constantly manage our overhead.  However, no matter what we do, there is inevitably a gap between what our clients are able to pay and the resources that we need to continue to serve them."
+        "text": "At Pelican Cove Counseling Centers, Our primary goal is providing individual, couple, and group therapy to those who desperately need it but do not have access due to lack of insurance or financial resources.  We believe that mental health services should be accessible to all.  When clients come to us, we set a fee based on their ability to pay.  These payments allow us to run the bare bones operation of Pelican Cove but are often below the minimum hourly rate we need to survive. We run on very little; our supervisors earn less than half their market value.  Trainers and some supervisors are donating hours of time without any compensation at all.  Staff are doing more than they are paid for and we constantly manage our overhead.  However, no matter what we do, there is inevitably a gap between what our clients are able to pay and the resources that we need to continue to serve them."
       },
       {
         "type": "image",

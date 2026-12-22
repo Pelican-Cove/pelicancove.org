@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.pelicancove.org/events",
-  "sourceHash": "202d050dc48db390a273ff7b659e1399b62955fe75cb93de7645cfc4825aeefb",
+  "sourceHash": "cfda6e1c10874ff10a0c93d5379d9753e6b1e487b3f9bfddc8d81f573ba088a6",
   "entityKey": "events",
   "payload": {
     "kind": "page",
@@ -34,7 +34,7 @@
         "type": "gallery",
         "images": [
           {
-            "mediaId": "6f2710f8-deb2-485e-a34e-56ca9b4f6c8e",
+            "mediaId": "126557cd-2803-4797-ac20-cd033756d0cf",
             "alt": "Marathon in May for Mental Health flyer with a beach runner."
           }
         ]
@@ -424,7 +424,7 @@
         "type": "gallery",
         "images": [
           {
-            "mediaId": "90bf8eec-6427-4756-a4e4-a656eaa8540b",
+            "mediaId": "a7dbf908-e054-47b9-ab66-d500c851c674",
             "alt": "Together We Heal event flyer with Pelican Cove and LACPA logos."
           }
         ]
@@ -451,6 +451,35 @@
         "type": "heading",
         "level": 2,
         "text": "Together, we raised $45,615!"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "4453bbd0-9f17-4dd7-a09d-454307ecf407",
+            "alt": "Event collage: indoor piano performance, colorful patio tables, four attendees posing, and artwork displayed outside."
+          },
+          {
+            "mediaId": "792cf88e-0a30-4c9c-a1b9-aa7798bb5b55",
+            "alt": "Event collage: guests at an outdoor art auction, an evening lawn reception under string lights, and four men posing indoors."
+          },
+          {
+            "mediaId": "b2dec585-29b8-4137-abd3-552ccb132176",
+            "alt": "Event collage: a woman and a man speaking beside an outdoor stage, and guests mingling at colorful lawn tables."
+          },
+          {
+            "mediaId": "0144c8b4-ba66-4be0-abfa-1c1256a3ae40",
+            "alt": "Event collage: framed art and bid sheets on a pink table, guests browsing paintings on easels, and a man speaking beside a stage."
+          },
+          {
+            "mediaId": "3839f8f6-83d6-4794-a830-9322a71602ce",
+            "alt": "Event collage: guests watching lawn performances, an orange table centerpiece, auction visitors, and framed photographs on easels."
+          },
+          {
+            "mediaId": "43d2f263-5c25-46ab-ae2a-f97f1601ca5a",
+            "alt": "Event collage: guests on a lawn with colorful tables, artwork displayed on a patio, and a group of women posing on building steps."
+          }
+        ]
       },
       {
         "type": "gallery",

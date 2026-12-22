@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.pelicancove.org/donate",
-  "sourceHash": "95620521d2a9eeba154267a885a02079278cba45d68005e5dd19485c8e698bc2",
+  "sourceHash": "5d4b8bf37ed5c8224e083e8c7e8927fbe9da58622e22884c57fda2b86d10779f",
   "entityKey": "donate",
   "payload": {
     "kind": "page",
@@ -25,7 +25,7 @@
         "type": "list",
         "ordered": false,
         "items": [
-          "PELICAN COVE SCHOLARSHIP FUND (PCSF) will allow us to fill in the difference between what clients can pay and the hourly rate needed to keep our doors open.  The base hourly rate is $60 however, this is often more than clients can afford.  Donation to PCSF will help ensure we can provide quality mental health treatment to all that are in need.Any amount can be donated to support the PCSF",
+          "PELICAN COVE SCHOLARSHIP FUND (PCSF) will allow us to fill in the difference between what clients can pay and the hourly rate needed to keep our doors open.  The base hourly rate is $60 however, this is often more than clients can afford.  Donation to PCSF will help ensure we can provide quality mental health treatment to all that are in need. Any amount can be donated to support the PCSF",
           "FIRE RELIEF FUND (FRF) will cover the cost of therapy for those affected by recent the Eaton fire & Palisades fire.",
           "ANNUAL SCHOLARSHIP FUND (ASF) will allow those compelled to give to Pelican Cove the opportunity to donate to a specific group or individual and name their scholarship fund."
         ]

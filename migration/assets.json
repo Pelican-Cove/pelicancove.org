@@ -491,23 +491,23 @@
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/9939c167-0955-4759-865d-8034eda73120/PC+Photo_Maris+Berzins.PNG",
-    "sha256": "9a4dd2b3c1cea1b831d40ea087afcbdc284aa40edba67aed08d5535d63b0ad07",
-    "localPath": "/media/9a4dd2b3c1cea1b831d40ea087afcbdc284aa40edba67aed08d5535d63b0ad07.webp",
+    "sha256": "101ddfbf8a166d4e82d075576d8ace44552a95a69c3ac7f75fd0b38a3d8c9864",
+    "localPath": "/media/101ddfbf8a166d4e82d075576d8ace44552a95a69c3ac7f75fd0b38a3d8c9864.webp",
     "mime": "image/webp",
-    "bytes": 1867414,
-    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "bytes": 225482,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
     "status": "downloaded",
-    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/65e3a525-2d09-406f-8339-127cb553443d/zoe+pelican+cove.png",
-    "sha256": null,
-    "localPath": null,
-    "mime": null,
-    "bytes": 0,
-    "rightsNote": "Not retained; editor review required.",
-    "status": "excluded",
-    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+    "sha256": "7cbf4ed64c0445b2d03437a52007a15468c8b247d51415410bf9fe1c0330b84e",
+    "localPath": "/media/7cbf4ed64c0445b2d03437a52007a15468c8b247d51415410bf9fe1c0330b84e.webp",
+    "mime": "image/webp",
+    "bytes": 273322,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
+    "status": "downloaded",
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/77949297-02d4-4e49-8ef4-3af7011233d5/liza_pelicancove.jpg",
@@ -611,13 +611,13 @@
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/96f8e099-d036-47ed-8c0f-556eeace8f37/Marathon+in+May+Flyer.png",
-    "sha256": "6f2710f8deb2285e534e56ca9b4f6c8e526f6cb13c3ae131c95800df56d7ea7a",
-    "localPath": "/media/6f2710f8deb2285e534e56ca9b4f6c8e526f6cb13c3ae131c95800df56d7ea7a.webp",
+    "sha256": "126557cd280397974c20cd033756d0cfd0d117936bfd279ea7624c151a180c90",
+    "localPath": "/media/126557cd280397974c20cd033756d0cfd0d117936bfd279ea7624c151a180c90.webp",
     "mime": "image/webp",
-    "bytes": 1240800,
-    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "bytes": 140758,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
     "status": "downloaded",
-    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/394840dc-4716-4b82-a6fb-d130be039c3c/HARMONY+%2B+VISION.jpg",
@@ -1131,13 +1131,13 @@
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/2339fb6c-e508-4225-89fb-a6f6ac941392/Together+We+Heal+Flyer.png",
-    "sha256": "90bf8eec64275756f4e4a656eaa8540b92c269649d5ea2133f10997f3882b00f",
-    "localPath": "/media/90bf8eec64275756f4e4a656eaa8540b92c269649d5ea2133f10997f3882b00f.webp",
+    "sha256": "a7dbf908e05417b9cb66d500c851c6746c01ad6004ed4d38fbd1bee060584d25",
+    "localPath": "/media/a7dbf908e05417b9cb66d500c851c6746c01ad6004ed4d38fbd1bee060584d25.webp",
     "mime": "image/webp",
-    "bytes": 1299322,
-    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "bytes": 255362,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
     "status": "downloaded",
-    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/9aebe5c0-1d8b-4b98-ac2a-1a5bd441226a/Newsletter+header+%281%29.jpg",
@@ -1151,63 +1151,63 @@
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/90a913cc-9507-41ff-8927-f9fa6ddb8c74/Beige+Modern+Mother+Photo+Collage+%285%29.png",
-    "sha256": null,
-    "localPath": null,
-    "mime": null,
-    "bytes": 0,
-    "rightsNote": "Not retained; editor review required.",
-    "status": "excluded",
-    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+    "sha256": "4453bbd09f17cdd7209d454307ecf40739b71d542d5ff6a2720d896f29918bae",
+    "localPath": "/media/4453bbd09f17cdd7209d454307ecf40739b71d542d5ff6a2720d896f29918bae.webp",
+    "mime": "image/webp",
+    "bytes": 416386,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
+    "status": "downloaded",
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483520629-QUCVFF7JHTNDQ6A0WNCO/Beige+Modern+Mother+Photo+Collage.png",
-    "sha256": null,
-    "localPath": null,
-    "mime": null,
-    "bytes": 0,
-    "rightsNote": "Not retained; editor review required.",
-    "status": "excluded",
-    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+    "sha256": "792cf88e0a307c9ce1b9aa7798bb5b55e331e1c4df62b6937ecdbdcf592e2a2e",
+    "localPath": "/media/792cf88e0a307c9ce1b9aa7798bb5b55e331e1c4df62b6937ecdbdcf592e2a2e.webp",
+    "mime": "image/webp",
+    "bytes": 349780,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
+    "status": "downloaded",
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483509306-QN5LW8SVP18EJ8R3DVNL/Beige+Modern+Mother+Photo+Collage+%283%29.png",
-    "sha256": null,
-    "localPath": null,
-    "mime": null,
-    "bytes": 0,
-    "rightsNote": "Not retained; editor review required.",
-    "status": "excluded",
-    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+    "sha256": "b2dec58529b8d137ebd3552ccb132176fa02f0476e801880861d1f3a8875e86e",
+    "localPath": "/media/b2dec58529b8d137ebd3552ccb132176fa02f0476e801880861d1f3a8875e86e.webp",
+    "mime": "image/webp",
+    "bytes": 355414,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
+    "status": "downloaded",
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483520629-PI3T8FI4GVTANDCH7HVZ/Beige+Modern+Mother+Photo+Collage+%281%29.png",
-    "sha256": null,
-    "localPath": null,
-    "mime": null,
-    "bytes": 0,
-    "rightsNote": "Not retained; editor review required.",
-    "status": "excluded",
-    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+    "sha256": "0144c8b4ba66bbe00bfa1c1256a3ae406a80f17435966e7176ed0b420dd61afa",
+    "localPath": "/media/0144c8b4ba66bbe00bfa1c1256a3ae406a80f17435966e7176ed0b420dd61afa.webp",
+    "mime": "image/webp",
+    "bytes": 344142,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
+    "status": "downloaded",
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483495807-GQ9P9K3NR393WXIPQ4S1/Beige+Modern+Mother+Photo+Collage+%284%29.png",
-    "sha256": null,
-    "localPath": null,
-    "mime": null,
-    "bytes": 0,
-    "rightsNote": "Not retained; editor review required.",
-    "status": "excluded",
-    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+    "sha256": "3839f8f683d6279488309322a71602ce60ff476b3293baab083949e1d28365b7",
+    "localPath": "/media/3839f8f683d6279488309322a71602ce60ff476b3293baab083949e1d28365b7.webp",
+    "mime": "image/webp",
+    "bytes": 326270,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
+    "status": "downloaded",
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483411622-8VF4YB2FEB7EAGY6WN9R/Beige+Modern+Mother+Photo+Collage+%282%29.png",
-    "sha256": null,
-    "localPath": null,
-    "mime": null,
-    "bytes": 0,
-    "rightsNote": "Not retained; editor review required.",
-    "status": "excluded",
-    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+    "sha256": "43d2f2635c25d6ab8e2af97f1601ca5a5ebbb1832603bfa05ea890cddaf6e128",
+    "localPath": "/media/43d2f2635c25d6ab8e2af97f1601ca5a5ebbb1832603bfa05ea890cddaf6e128.webp",
+    "mime": "image/webp",
+    "bytes": 458980,
+    "rightsNote": "Public source asset; redistribution rights require review by Pelican Cove or relevant rights holder before release.",
+    "status": "downloaded",
+    "reason": "Source image locally resized and recompressed to WebP; EXIF, GPS, XMP and IPTC metadata stripped. No content rights approval implied."
   },
   {
     "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/6cb40369-a21e-46b2-a577-9224b463a9da/RHT+newsletter+image.JPG",
