@@ -1,0 +1,133 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/news",
+  "sourceHash": "9ed6e7a7b56ddc39cd411ba35e2a48cfcc0f1db969d63844c408400e5ead612d",
+  "entityKey": "news",
+  "payload": {
+    "kind": "page",
+    "title": "News",
+    "slug": "news",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alhambra nonprofit counseling center focuses on coronavirus stress"
+      },
+      {
+        "type": "paragraph",
+        "text": "Since Pelican Cove Counseling Center opened in June, the no-profit mental health clinic has provided teletherapy services to low-income individuals at a fraction of their typical cost."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Alhambra-based health center at 240 S. Garfield Ave. coincidentally opened during the coronavirus pandemic, a time of great need for affordable mental health services. Pelican Cove’s patients have included people coping with loss, economic hardship or difficulty adapting to online learning, according to a news release."
+      },
+      {
+        "type": "paragraph",
+        "text": "READ MORE"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Local Low-Cost Resources: Mental Health Services and FREE Virtual Employment Rights Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dear Readers,"
+      },
+      {
+        "type": "paragraph",
+        "text": "We’re already past the half year mark of 2020 and we are still in the thick of a health crisis. Family and friends have been laid off, making stable employment feel like a thing of the past. For some, mental health services may seem distant or “non-essential” as individuals prioritize other necessities such as food or rent. We are still in a pandemic, folks."
+      },
+      {
+        "type": "paragraph",
+        "text": "READ MORE"
+      },
+      {
+        "type": "paragraph",
+        "text": "Source: https://alhambrasource.dm.networkforgood.com/emails/658678?recipient_id=VacNLFI8WS63DNBzlywHqA%7C%7CcGNvb2tAcGVsaWNhbmNvdmUub3Jn"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Meaningful Mindfulness - Local non-profit Pelican Cove Counseling Center seeks to provide personal, accessible and affordable mental health care"
+      },
+      {
+        "type": "paragraph",
+        "text": "Created with the importance of mental health awareness in mind, Pelican Cove Counseling Center (PCCC) is a locally founded non-profit that seeks to provide accessible and meaningful counseling and therapy, without the limitations of financial restrictions. Inspired by a passion for helping others, as well as the memory of Monroe’s beloved husband and colleague, PCCC was founded."
+      },
+      {
+        "type": "paragraph",
+        "text": "READ MORE"
+      },
+      {
+        "type": "paragraph",
+        "text": "Source: https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/"
+      },
+      {
+        "type": "link",
+        "label": "Paula Cook",
+        "href": "/en/news"
+      },
+      {
+        "type": "link",
+        "label": "July 29, 2020",
+        "href": "/en/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress"
+      },
+      {
+        "type": "link",
+        "label": "Alhambra nonprofit counseling center focuses on coronavirus stress",
+        "href": "/en/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress"
+      },
+      {
+        "type": "link",
+        "label": "READ MORE",
+        "href": "https://www.pasadenastarnews.com/2020/07/25/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress/"
+      },
+      {
+        "type": "link",
+        "label": "June 19, 2020",
+        "href": "/en/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic"
+      },
+      {
+        "type": "link",
+        "label": "Local Low-Cost Resources: Mental Health Services and FREE Virtual Employment Rights Clinic",
+        "href": "/en/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic"
+      },
+      {
+        "type": "link",
+        "label": "READ MORE",
+        "href": "https://alhambrasource.dm.networkforgood.com/emails/658678?recipient_id=VacNLFI8WS63DNBzlywHqA%7C%7CcGNvb2tAcGVsaWNhbmNvdmUub3Jn"
+      },
+      {
+        "type": "link",
+        "label": "https://alhambrasource.dm.networkforgood.com/emails/658678?recipient_id=VacNLFI8WS63DNBzlywHqA%7C%7CcGNvb2tAcGVsaWNhbmNvdmUub3Jn",
+        "href": "https://alhambrasource.dm.networkforgood.com/emails/658678?recipient_id=VacNLFI8WS63DNBzlywHqA%7C%7CcGNvb2tAcGVsaWNhbmNvdmUub3Jn"
+      },
+      {
+        "type": "link",
+        "label": "Guest User",
+        "href": "/en/news"
+      },
+      {
+        "type": "link",
+        "label": "January 9, 2020",
+        "href": "/en/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care"
+      },
+      {
+        "type": "link",
+        "label": "Meaningful Mindfulness - Local non-profit Pelican Cove Counseling Center seeks to provide personal, accessible and affordable mental health care",
+        "href": "/en/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care"
+      },
+      {
+        "type": "link",
+        "label": "READ MORE",
+        "href": "https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/"
+      },
+      {
+        "type": "link",
+        "label": "https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/",
+        "href": "https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/"
+      }
+    ]
+  }
+}

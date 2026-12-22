@@ -1,0 +1,166 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/",
+  "sourceHash": "3da97a90d2d0a9dfad5a20f5a317453187e494142a52252ef59d213283592988",
+  "entityKey": "home",
+  "payload": {
+    "kind": "page",
+    "title": "Welcome to Pelican Cove Counseling Center",
+    "slug": "",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We offer the following services:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Individual Therapy",
+          "Couples Therapy",
+          "Family Therapy",
+          "Health and Wellness Workshops"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "*We offer 3 FREE therapy sessions to those affected by the LA fires, ICE raids, and the recent tragedy in the Franklin High School and Highland Park community."
+      },
+      {
+        "type": "paragraph",
+        "text": "Therapy is available in English, Mandarin, Vietnamese, Ukrainian, and Russian."
+      },
+      {
+        "type": "paragraph",
+        "text": "At Pelican Cove, psychodynamic psychotherapy offers a compassionate, judgment-free space to explore the conscious and unconscious patterns shaping your life. Through a steady therapeutic relationship, you can move at your own pace—whether working through recurring challenges, healing from past experiences, or deepening self-understanding—in a warm environment where you feel safe to reflect and grow. Sessions are offered on a sliding scale starting at $60 per hour, with a limited number of scholarships available so cost is never a barrier to care."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Pelican Cove Counseling Center"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pelican Cove provides therapy to those who are seeking open-ended and long-term mental health treatment and couldn’t otherwise receive such services due to financial limitations."
+      },
+      {
+        "type": "image",
+        "mediaId": "3d65797a-a958-460e-ad89-2ccdc522c6c0",
+        "alt": "Bright counseling office with gray sofa, blue chairs and orange-and-teal wall mural."
+      },
+      {
+        "type": "image",
+        "mediaId": "fc24d52a-dc04-43e1-a216-c034c12bd2a5",
+        "alt": "Teal office wall with the words Talk. Heal. Thrive."
+      },
+      {
+        "type": "image",
+        "mediaId": "ece743e0-0eb3-445d-aad3-067a232cd3d0",
+        "alt": "Black line-art face drawings and orange and teal notes on a white wall."
+      },
+      {
+        "type": "image",
+        "mediaId": "e4395159-cf5a-4767-a209-e50e13886920",
+        "alt": "Open glass doorway to suite 201 and its waiting area."
+      },
+      {
+        "type": "image",
+        "mediaId": "c0bce890-3355-4244-ab8e-073ceab8b428",
+        "alt": "Metal Pelican Cove Counseling Centers wall sign."
+      },
+      {
+        "type": "image",
+        "mediaId": "6f950bdd-e58f-456c-a954-da0e6e676a32",
+        "alt": "Therapy room with gray armchair, rug, floor lamp and landscape wall hanging."
+      },
+      {
+        "type": "image",
+        "mediaId": "28da754c-fb32-4aff-a75f-2a9d5fd27aab",
+        "alt": "Colorful painted rocks with words including Breathe, Peace, Trust and Hope."
+      },
+      {
+        "type": "image",
+        "mediaId": "6e2d1aab-21be-43f9-a490-884d483349d3",
+        "alt": "Six people seated in a circle in an office with a geometric wall mural."
+      },
+      {
+        "type": "image",
+        "mediaId": "539f90d2-2bea-46ef-a914-1c99e807185c",
+        "alt": "Doorway to a therapy room with a white couch and patterned pouf."
+      },
+      {
+        "type": "image",
+        "mediaId": "5102d4c8-2439-4a7f-a2c1-2104bb58953b",
+        "alt": "Painting of a coastal path overlooking the blue ocean."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "What\n          \n            \n              \n                \n              \n            \n          \n        \n      \n      \n        \n          Pelican Cove has a dual mission; providing low income individuals access to quality, open-ended, long-term mental health treatment and to provide excellent training on psychodynamic and other insight oriented/humanistic orientations for our therapists. A key underlying component of our mission is to rely solely on private funding to avoid any undue influence that would prevent us from providing the type of long-term, open-ended care that we believe is essential to effectuating lasting improvement in mental health.",
+          "Why\n          \n            \n              \n                \n              \n            \n          \n        \n      \n      \n        \n          The nation is currently in a mental health crisis.  Access to quality, open ended, long term therapy is vital for all regardless of their financial situation. Without treatment, the consequences of mental illness for the individual and society are staggering. Untreated mental health conditions can result in unnecessary disability, unemployment, substance abuse, homelessness, inappropriate incarceration, and suicide, not to mention poor quality of life.",
+          "When\n          \n            \n              \n                \n              \n            \n          \n        \n      \n      \n        \n          Now! When we opened our doors in June of 2020, we offered approximately 100 therapy sessions per month. Fast forward to today, we offer 500+ therapy sessions monthly. Don’t wait, now is the time to get the help you deserve or make a donation, if you are in a position to do so."
+        ]
+      },
+      {
+        "type": "image",
+        "mediaId": "1ac57aae-bdbd-428d-a0e8-8a3ee174d47f",
+        "alt": "Two seated people in conversation, one holding a clipboard."
+      },
+      {
+        "type": "paragraph",
+        "text": "About"
+      },
+      {
+        "type": "paragraph",
+        "text": "Learn more about Pelican Cove Counseling Center and our focus on open ended and long-term mental health treatment."
+      },
+      {
+        "type": "image",
+        "mediaId": "62bffd52-9cdd-4fc5-af26-50d73f3a4b25",
+        "alt": "Person in a blue shirt holding a smartphone."
+      },
+      {
+        "type": "paragraph",
+        "text": "Crisis Resources"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you or someone you know is experiencing a crisis, please see the resources here."
+      },
+      {
+        "type": "image",
+        "mediaId": "3916965d-c4a7-4e07-add1-07947fe227ce",
+        "alt": "Hands stacked together at the center of a group."
+      },
+      {
+        "type": "paragraph",
+        "text": "Take Action"
+      },
+      {
+        "type": "paragraph",
+        "text": "Because we aim to provide a different type of treatment to our clients, we seek to partner with other organizations, grant writers, and fundraisers to secure funding for our venture. If you are interested in collaborating with us, there are multiple ways you can get involved."
+      },
+      {
+        "type": "link",
+        "label": "Book a therapy session",
+        "href": "/en/contact"
+      },
+      {
+        "type": "link",
+        "label": "Learn more",
+        "href": "/en/about"
+      },
+      {
+        "type": "link",
+        "label": "Resources",
+        "href": "/en/crisis-resources"
+      },
+      {
+        "type": "link",
+        "label": "Find out How",
+        "href": "/en/get-involved"
+      }
+    ]
+  }
+}

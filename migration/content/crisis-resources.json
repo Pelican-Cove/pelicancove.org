@@ -1,0 +1,57 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/crisis-resources",
+  "sourceHash": "2ae37d2e5800207c6d9b080fb4dd45edd82e43a99157939fb0a1df29d50bd366",
+  "entityKey": "crisis-resources",
+  "payload": {
+    "kind": "page",
+    "title": "Crisis Resources",
+    "slug": "crisis-resources",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "LA County Department of Mental Health (LACDMH)"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1-800-854-7771"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "National Suicide Prevention Lifeline"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Dial 988 (24/7) for the national suicide prevention lifeline or mental health crisis."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Teen Line"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1-800-852-8336 or TEXT TEEN 839863"
+      },
+      {
+        "type": "paragraph",
+        "text": "6 pm–9 pm PST"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Crisis Text Line"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Text \"LA\" to 741741"
+      }
+    ]
+  }
+}

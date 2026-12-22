@@ -1,0 +1,52 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/articles-1/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+  "sourceHash": "96cb2ce1929c32f76700296551484d9aca09cb460bded4125d282416a2042191",
+  "entityKey": "articles/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+  "payload": {
+    "kind": "post",
+    "title": "What is Play Therapy (and how is that different from just playing)?",
+    "slug": "articles/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "f5febe94-e20c-458e-a34f-2d5fb9329869",
+        "alt": "What Is Play Therapy article banner with therapist portrait."
+      },
+      {
+        "type": "paragraph",
+        "text": "When young children are seen in therapy, usually the preferred modality is through play.  We, at Pelican Cove, are excited to have a well-furnished play therapy room through generous donations and hard work by our staff!  Our play therapy room is furnished to be a bright and happy place where children can feel welcomed and valued."
+      },
+      {
+        "type": "paragraph",
+        "text": "When people attend therapy sessions, they are usually expected to reflect on themselves and to articulate that to the therapist so they can engage in a dialogue that can lead to self-awareness, insight, and change.  However, the abilities to reflect on one’s thoughts and emotions and to express them verbally do not develop until a child is a little older.  Also, as you can imagine, it is difficult for a child to carry on a dialogue about deep and sensitive or painful issues with an adult for an hour!  This is where the play comes in as a way to communicate about experiences and feelings, and to rehearse options for change."
+      },
+      {
+        "type": "paragraph",
+        "text": "During a play therapy session, a child is allowed to play out experiences or thoughts that they are struggling with.  This play is interpreted by the therapist who can respond either through play or by helping the child to verbally express the experience.  Through repeated play sessions, a child feels increasingly safe to explore beliefs, thoughts, and feelings that they usually keep hidden.  Just as it takes a while for an adult to work through difficult concerns, play therapy can take some time, months or sometimes longer, for any improvements to be seen and experienced."
+      },
+      {
+        "type": "paragraph",
+        "text": "So as you can see, play therapy is very different from regular play that children engage in, just as talk therapy is very different from everyday conversations. We are excited to be able to provide this service to our child clients!"
+      },
+      {
+        "type": "link",
+        "label": "Paula Cook",
+        "href": "/en/articles"
+      },
+      {
+        "type": "link",
+        "label": "June 28, 2022",
+        "href": "/en/articles/what-is-play-therapy-and-how-is-that-different-from-just-playing"
+      },
+      {
+        "type": "link",
+        "label": "What is Play Therapy (and how is that different from just playing)?",
+        "href": "/en/articles/what-is-play-therapy-and-how-is-that-different-from-just-playing"
+      }
+    ]
+  },
+  "subtype": "article",
+  "originalPublishedAt": "2022-06-28T12:00:00.000Z",
+  "originalDateText": "June 28, 2022"
+}

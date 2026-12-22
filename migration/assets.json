@@ -1,0 +1,1562 @@
+[
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1566610047978-1Z219JIDP6HJGTT0QETJ/PELICAN+COVE+LOGO.png",
+    "sha256": "f195abd26c343783f286f03b05153e7e4a4efa67b99dd578560fc451da4ae08f",
+    "localPath": "/media/f195abd26c343783f286f03b05153e7e4a4efa67b99dd578560fc451da4ae08f.webp",
+    "mime": "image/webp",
+    "bytes": 8204,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666289873872-LXWWRBFVZB8NXYVY3RQG/IMG_5729.jpeg",
+    "sha256": "3d65797aa958b60ead892ccdc522c6c08c992044f15c25dd0281ee2ea77dcd6f",
+    "localPath": "/media/3d65797aa958b60ead892ccdc522c6c08c992044f15c25dd0281ee2ea77dcd6f.webp",
+    "mime": "image/webp",
+    "bytes": 185518,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666290083277-1M000NZ2PX9NXLVJW60L/IMG_1661.jpeg",
+    "sha256": "fc24d52adc0493e17216c034c12bd2a50a1f1fe974c7e1856a25d0032d242afb",
+    "localPath": "/media/fc24d52adc0493e17216c034c12bd2a50a1f1fe974c7e1856a25d0032d242afb.webp",
+    "mime": "image/webp",
+    "bytes": 54796,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666119850428-N3U764V4XCG5VDVOHDVQ/8_2_2022%2C+10_42_10+AM.jpg",
+    "sha256": "ece743e00eb3545ddad3067a232cd3d083652af8da2cd485ddb759591ab86c2b",
+    "localPath": "/media/ece743e00eb3545ddad3067a232cd3d083652af8da2cd485ddb759591ab86c2b.webp",
+    "mime": "image/webp",
+    "bytes": 272626,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666119842652-1QOED437RHF98BM6JV80/C43ECB62-6676-4BE5-A649-703D09DA6271.jpeg",
+    "sha256": "e4395159cf5a77672209e50e13886920d501ea92eba2cd72a99eb61d96730d4b",
+    "localPath": "/media/e4395159cf5a77672209e50e13886920d501ea92eba2cd72a99eb61d96730d4b.webp",
+    "mime": "image/webp",
+    "bytes": 150998,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/f087aef6-0cd4-4ab8-95a1-09840945cfd2/PCCC_sign.JPG",
+    "sha256": "c0bce890335512449b8e073ceab8b428644a5528a3b162d05edf533c36bd0c8b",
+    "localPath": "/media/c0bce890335512449b8e073ceab8b428644a5528a3b162d05edf533c36bd0c8b.webp",
+    "mime": "image/webp",
+    "bytes": 26770,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666119854359-ER3X3D63N81VYQAWHMF7/8_2_2022%2C+11_30_13+AM.jpg",
+    "sha256": "6f950bdde58f656c2954da0e6e676a32a850f58b45f18af179f9c6a843b4fd32",
+    "localPath": "/media/6f950bdde58f656c2954da0e6e676a32a850f58b45f18af179f9c6a843b4fd32.webp",
+    "mime": "image/webp",
+    "bytes": 319090,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666289872503-WMOQE6ZN70ASZVFUSGX1/IMG_5324.jpeg",
+    "sha256": "28da754cfb320affe75f2a9d5fd27aab763a55383c0c5f526eac7ced1c173707",
+    "localPath": "/media/28da754cfb320affe75f2a9d5fd27aab763a55383c0c5f526eac7ced1c173707.webp",
+    "mime": "image/webp",
+    "bytes": 222820,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666112459746-9K4VE1L5CNQB1XJS0DQD/3b85f3a7-394f-1967-7852-a34fdc92decf.jpg",
+    "sha256": "6e2d1aab21be43f94490884d483349d32b3ca37c7506e0911390c29be1c26d6e",
+    "localPath": "/media/6e2d1aab21be43f94490884d483349d32b3ca37c7506e0911390c29be1c26d6e.webp",
+    "mime": "image/webp",
+    "bytes": 161880,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1612218678393-O6CJGXBBUISMZAFN7337/CS_rm+ent.jpg",
+    "sha256": "539f90d22bea86efc9141c99e807185cb5e3fa246e008c528cfadcf8850ac513",
+    "localPath": "/media/539f90d22bea86efc9141c99e807185cb5e3fa246e008c528cfadcf8850ac513.webp",
+    "mime": "image/webp",
+    "bytes": 183796,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666289935436-9BBJMNTGMWAFLOIY3MIU/16350FD6-FF1E-465D-BB93-8E19D9321E24.jpeg",
+    "sha256": "5102d4c824396a7f32c12104bb58953bc51c57bb395e016db9cb4b92d28717ff",
+    "localPath": "/media/5102d4c824396a7f32c12104bb58953bc51c57bb395e016db9cb4b92d28717ff.webp",
+    "mime": "image/webp",
+    "bytes": 115168,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1587188327585-BVTAFW76ZB0Y6CD8OCR7/PCCC-About.jpg",
+    "sha256": "1ac57aaebdbd128d30e88a3ee174d47ff92c2a96389e4917dde1d7a1bd31772a",
+    "localPath": "/media/1ac57aaebdbd128d30e88a3ee174d47ff92c2a96389e4917dde1d7a1bd31772a.webp",
+    "mime": "image/webp",
+    "bytes": 69950,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666121883866-DQC0WXGHKWQ347VC1NPS/unsplash-image-g4I_Lq-p4o0.jpg",
+    "sha256": "62bffd529cdd6fc53f2650d73f3a4b25a9de752fdfea722d374a16ffb5affb92",
+    "localPath": "/media/62bffd529cdd6fc53f2650d73f3a4b25a9de752fdfea722d374a16ffb5affb92.webp",
+    "mime": "image/webp",
+    "bytes": 89942,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666122632614-VRSP9RD4V2JOZC35TDWF/unsplash-image-Zyx1bK9mqmA.jpg",
+    "sha256": "3916965dc4a76e077dd107947fe227ce5efd730c847ddd5068a1cc3153e89f29",
+    "localPath": "/media/3916965dc4a76e077dd107947fe227ce5efd730c847ddd5068a1cc3153e89f29.webp",
+    "mime": "image/webp",
+    "bytes": 171032,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1586573336925-AVSK5VLSAFAKUY3TLUEV/PCCC-pelican-sun.jpg",
+    "sha256": "ab90735d65439e631433920cf992e4469d3f95801dda9e46ad6774127ee14643",
+    "localPath": "/media/ab90735d65439e631433920cf992e4469d3f95801dda9e46ad6774127ee14643.webp",
+    "mime": "image/webp",
+    "bytes": 4246,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/b6dde94b-0876-4823-a1db-7a07e14962ec/image-asset.png",
+    "sha256": "dc4f3aa20888d0efb9fc79063f29a2559e7e4e1490895106a6511a5b7211a58c",
+    "localPath": "/media/dc4f3aa20888d0efb9fc79063f29a2559e7e4e1490895106a6511a5b7211a58c.webp",
+    "mime": "image/webp",
+    "bytes": 628948,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/e22f8ad7-f900-4f05-a2ac-cccfb21b6b36/image-asset.png",
+    "sha256": "a76c696e7ad6fb6c3aeeb7cf4993df22cda0b2c8473c6cdda069a00c00db0093",
+    "localPath": "/media/a76c696e7ad6fb6c3aeeb7cf4993df22cda0b2c8473c6cdda069a00c00db0093.webp",
+    "mime": "image/webp",
+    "bytes": 727068,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/40370b01-f2d9-4f3e-8041-222bb5ff68b5/new-year-graphic",
+    "sha256": "535b8a5de1e4f23b7afd7fa197307f0ef4df5f26d31de28d4b807ab3dfa679e0",
+    "localPath": "/media/535b8a5de1e4f23b7afd7fa197307f0ef4df5f26d31de28d4b807ab3dfa679e0.webp",
+    "mime": "image/webp",
+    "bytes": 176632,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/73a2127a-cbc0-46fd-b1a9-d5120bc8f961/coping-with-the-holidays-tips-graphic",
+    "sha256": "366e5728af481d06cdd01866ab7e44be4405ddabe5674ab3ab0cce1f47022208",
+    "localPath": "/media/366e5728af481d06cdd01866ab7e44be4405ddabe5674ab3ab0cce1f47022208.webp",
+    "mime": "image/webp",
+    "bytes": 90488,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/14bfaa3d-22cb-4870-aee5-2f48e1f05610/mental-health-graphic",
+    "sha256": "5d1e670b42d775846047c5ec128f498a3246de37d5ffd69079785835d7739221",
+    "localPath": "/media/5d1e670b42d775846047c5ec128f498a3246de37d5ffd69079785835d7739221.webp",
+    "mime": "image/webp",
+    "bytes": 127054,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/bc24cccd-59da-4788-b8b4-338396c9448c/thanksgiving-mental-health-graphic",
+    "sha256": "6a7482949835fc38f3945b2930992f8f18381edebea15e5ba7256e1da90d88e8",
+    "localPath": "/media/6a7482949835fc38f3945b2930992f8f18381edebea15e5ba7256e1da90d88e8.webp",
+    "mime": "image/webp",
+    "bytes": 167812,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/43291970-cdb6-4954-8d27-952af04bd58f/art-wine-music-event",
+    "sha256": "486a2a1bc807541a955a3893c1e553c7cebbd87a9c025d574ea2726c1fd9cb89",
+    "localPath": "/media/486a2a1bc807541a955a3893c1e553c7cebbd87a9c025d574ea2726c1fd9cb89.webp",
+    "mime": "image/webp",
+    "bytes": 257520,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/e025017c-d73d-4893-a52a-5bdf83a95ea8/coping-holiday-grief-graphic",
+    "sha256": "9e368b442d7e77ced7fbf02d1d00b131fe6d66512a31e5b0055e2ccfec5b1544",
+    "localPath": "/media/9e368b442d7e77ced7fbf02d1d00b131fe6d66512a31e5b0055e2ccfec5b1544.webp",
+    "mime": "image/webp",
+    "bytes": 237828,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/7344927d-6d06-4c63-a50c-f26ce0b44a1a/Therapist+Article+Headers+%283%29.png",
+    "sha256": "7ed0baf42a2b0f25ba4ca566fabc7171a173bfa495a8ab2910f0239c428e2f96",
+    "localPath": "/media/7ed0baf42a2b0f25ba4ca566fabc7171a173bfa495a8ab2910f0239c428e2f96.webp",
+    "mime": "image/webp",
+    "bytes": 222378,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/da638782-db80-4f4c-95d9-f0afbb41df18/Therapist+Article+Headers+%2817%29.png",
+    "sha256": "5f8745d981f9c54b623f4fed2f26522c841c9892ccbafce2b04979b83902c12b",
+    "localPath": "/media/5f8745d981f9c54b623f4fed2f26522c841c9892ccbafce2b04979b83902c12b.webp",
+    "mime": "image/webp",
+    "bytes": 190066,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/3b249034-5aa5-455e-a4f0-fccafddd6d6b/Therapist+Article+Headers+%2814%29.png",
+    "sha256": "272044f58d9a666cd3ad5a3203edeb0f2548d476286f1133d0bb29b2b754a067",
+    "localPath": "/media/272044f58d9a666cd3ad5a3203edeb0f2548d476286f1133d0bb29b2b754a067.webp",
+    "mime": "image/webp",
+    "bytes": 167672,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/098da25e-de8b-41e5-8d84-54297141a255/2a10cbd4-79bd-3336-c313-62ba3aa22315.png",
+    "sha256": "b939777700916ff18f6794b5dde9b93899946b8d5c9b4d863bf8616dca2711d4",
+    "localPath": "/media/b939777700916ff18f6794b5dde9b93899946b8d5c9b4d863bf8616dca2711d4.webp",
+    "mime": "image/webp",
+    "bytes": 199864,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/2e7c5db3-2e3a-49b7-999a-bd7213044aa4/3b43ddc0-cfcf-eb72-969e-3f3735372870.png",
+    "sha256": "47b2b1f53b51cf11e58c8b33e00c7478640d9d5442afccfdc2bdaff1e7f02a61",
+    "localPath": "/media/47b2b1f53b51cf11e58c8b33e00c7478640d9d5442afccfdc2bdaff1e7f02a61.webp",
+    "mime": "image/webp",
+    "bytes": 112706,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/f684c11e-d888-4a71-882c-a46afc5f7bc6/e6b207bd-13d9-083b-07fb-e8b4e516d535.png",
+    "sha256": "7342506f04ae16f86b5a6ca17a24c1175747074a790f6f15d3dfeb87c0011696",
+    "localPath": "/media/7342506f04ae16f86b5a6ca17a24c1175747074a790f6f15d3dfeb87c0011696.webp",
+    "mime": "image/webp",
+    "bytes": 180622,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/a626c58b-207c-452b-bded-d3a63260ba3a/Therapist%2BArticle%2BHeaders%2B%282%29+%281%29.png",
+    "sha256": "f063a80fa7380f7f06308d47cfc88f326b8117482a5f2a2374fc056c83d331bf",
+    "localPath": "/media/f063a80fa7380f7f06308d47cfc88f326b8117482a5f2a2374fc056c83d331bf.webp",
+    "mime": "image/webp",
+    "bytes": 218256,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/0fd8cbe5-d87e-4172-81d5-48a8a734c6cf/Therapist%2BArticle%2BHeaders.png",
+    "sha256": "25762a6a86141de12aadc6f27e55a7fd18adf75aa0ef42a16cbea52a9520cf22",
+    "localPath": "/media/25762a6a86141de12aadc6f27e55a7fd18adf75aa0ef42a16cbea52a9520cf22.webp",
+    "mime": "image/webp",
+    "bytes": 166060,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/0ac27d41-fcdb-43b5-81d5-0c25c0fa1bb6/Therapist%2BArticle%2BHeaders%2B%288%29.png",
+    "sha256": "535b8a5de1e4f23b7afd7fa197307f0ef4df5f26d31de28d4b807ab3dfa679e0",
+    "localPath": "/media/535b8a5de1e4f23b7afd7fa197307f0ef4df5f26d31de28d4b807ab3dfa679e0.webp",
+    "mime": "image/webp",
+    "bytes": 176632,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/88c080f1-06f7-4c31-8b03-7159f19df0eb/Therapist%2BArticle%2BHeaders%2B%283%29+%281%29.png",
+    "sha256": "5d1e670b42d775846047c5ec128f498a3246de37d5ffd69079785835d7739221",
+    "localPath": "/media/5d1e670b42d775846047c5ec128f498a3246de37d5ffd69079785835d7739221.webp",
+    "mime": "image/webp",
+    "bytes": 127054,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/da2e946f-ff00-4bb0-9a0c-554d50d8aa3a/Therapist%2BArticle%2BHeaders%2B%283%29.png",
+    "sha256": "9e368b442d7e77ced7fbf02d1d00b131fe6d66512a31e5b0055e2ccfec5b1544",
+    "localPath": "/media/9e368b442d7e77ced7fbf02d1d00b131fe6d66512a31e5b0055e2ccfec5b1544.webp",
+    "mime": "image/webp",
+    "bytes": 237828,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/a592ea54-2b43-475b-9731-58cb52216180/Therapist%2BArticle%2BHeaders%2B%282%29.png",
+    "sha256": "5389b8ad0e7cd862a3df4b5a7e1ef1a69e2950f55402f2b3f9e3272b6af88b4d",
+    "localPath": "/media/5389b8ad0e7cd862a3df4b5a7e1ef1a69e2950f55402f2b3f9e3272b6af88b4d.webp",
+    "mime": "image/webp",
+    "bytes": 224526,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/a7a6431c-1372-4e17-a657-0a73cca3c9ea/Therapist%2BArticle%2BHeaders%2B%284%29.png",
+    "sha256": "f5febe94e20c558e134f2d5fb9329869c92fa7e220970a2b2f1b6c0a13605e97",
+    "localPath": "/media/f5febe94e20c558e134f2d5fb9329869c92fa7e220970a2b2f1b6c0a13605e97.webp",
+    "mime": "image/webp",
+    "bytes": 169740,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/35728003-c253-4390-8be3-4e41f489ef86/Give+the+Gift+of+Therapy+%286%29.jpg",
+    "sha256": "453ff66c66dd6fe316839689a31b5f6fae2181da3c8d79a9adfb982fb09eb707",
+    "localPath": "/media/453ff66c66dd6fe316839689a31b5f6fae2181da3c8d79a9adfb982fb09eb707.webp",
+    "mime": "image/webp",
+    "bytes": 62846,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "http://www.cars2charities.org/banners/336x280.jpg",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "HTTP 404"
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1586551113919-KTYJIFN8D95KX31XR14V/PCCC-pelican-sun.jpg",
+    "sha256": "ab90735d65439e631433920cf992e4469d3f95801dda9e46ad6774127ee14643",
+    "localPath": "/media/ab90735d65439e631433920cf992e4469d3f95801dda9e46ad6774127ee14643.webp",
+    "mime": "image/webp",
+    "bytes": 4246,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/60f11ed9-12d0-4409-af66-95222c21364a/Alison+.jpg",
+    "sha256": "4a6a0e711ad7943f5387d28fb84f7f5995fd0820dea89cbb246358f27e5dde72",
+    "localPath": "/media/4a6a0e711ad7943f5387d28fb84f7f5995fd0820dea89cbb246358f27e5dde72.webp",
+    "mime": "image/webp",
+    "bytes": 112126,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/21b05980-4d52-412d-b52d-0eddfd66d9e4/Soni_pelicancove.jpg",
+    "sha256": "2eb38aa4bf796d958b55c83e696667c2bf8bed1e39ee9edfd122f0040b2c45b3",
+    "localPath": "/media/2eb38aa4bf796d958b55c83e696667c2bf8bed1e39ee9edfd122f0040b2c45b3.webp",
+    "mime": "image/webp",
+    "bytes": 36896,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/d1d79068-8569-4185-9ea9-cd321874a152/KL+headshot+copy.jpg",
+    "sha256": "dac0bfab3d084534407746687c8317df404843f3a87cc648096c63b0bd1b52cb",
+    "localPath": "/media/dac0bfab3d084534407746687c8317df404843f3a87cc648096c63b0bd1b52cb.webp",
+    "mime": "image/webp",
+    "bytes": 327630,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/99e23657-bafd-482f-9085-c0e9be4e5d40/senna_pelicancove.jpg",
+    "sha256": "16a7159928b4b3c24830de9f2a5585eef33162475507c01de332c3cd5c284dbe",
+    "localPath": "/media/16a7159928b4b3c24830de9f2a5585eef33162475507c01de332c3cd5c284dbe.webp",
+    "mime": "image/webp",
+    "bytes": 217390,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/37eacaac-3ed2-4c39-9cfb-736c84ec28a4/shalini_pelicancove.jpg",
+    "sha256": "82208c2e3125019748e08b9f329ac83dcc5ae2e87b8c33ff4122313eb0f64dc1",
+    "localPath": "/media/82208c2e3125019748e08b9f329ac83dcc5ae2e87b8c33ff4122313eb0f64dc1.webp",
+    "mime": "image/webp",
+    "bytes": 171270,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/653f617c-1202-4fff-8947-1ce31cf80c53/andrew_pelicancove.png",
+    "sha256": "ad8bd6779e15bf58472f908c2396988db6d9433a4b37b2e455e34518cf5033b7",
+    "localPath": "/media/ad8bd6779e15bf58472f908c2396988db6d9433a4b37b2e455e34518cf5033b7.webp",
+    "mime": "image/webp",
+    "bytes": 729836,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/d03a2436-ebc8-4cad-855b-7053c5b23d1d/maximus_pelicancove.JPG",
+    "sha256": "7a880b3dfc9cbcb118b4e1e8dc212de7b2f50cacb38e51bb73cb0cfabb7645e0",
+    "localPath": "/media/7a880b3dfc9cbcb118b4e1e8dc212de7b2f50cacb38e51bb73cb0cfabb7645e0.webp",
+    "mime": "image/webp",
+    "bytes": 353292,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/88ca1211-5209-4296-a193-b7bbab8ba889/minh_pelicancove.jpeg",
+    "sha256": "7d6aa3fc29c9fa1fda91b221167616211b3c21f6057c25ad7bb61b3d85f66a35",
+    "localPath": "/media/7d6aa3fc29c9fa1fda91b221167616211b3c21f6057c25ad7bb61b3d85f66a35.webp",
+    "mime": "image/webp",
+    "bytes": 723382,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/6efc15a9-c23c-44bc-85a6-238d036b4f7a/vanessa_pelicancove.JPG",
+    "sha256": "24e0e29db7fd3375fe6d45f7947a208c8e3e692b1ba8889924f89e636b0c45b5",
+    "localPath": "/media/24e0e29db7fd3375fe6d45f7947a208c8e3e692b1ba8889924f89e636b0c45b5.webp",
+    "mime": "image/webp",
+    "bytes": 243308,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/c699cd99-29c7-4de3-8647-9f313622cb33/Mindy_Headshot_2026.png",
+    "sha256": "15072559fe823d7fb720288d5f28a5cde8811ce23d9cf67b91250ea654bfc0d1",
+    "localPath": "/media/15072559fe823d7fb720288d5f28a5cde8811ce23d9cf67b91250ea654bfc0d1.webp",
+    "mime": "image/webp",
+    "bytes": 877616,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/9939c167-0955-4759-865d-8034eda73120/PC+Photo_Maris+Berzins.PNG",
+    "sha256": "9a4dd2b3c1cea1b831d40ea087afcbdc284aa40edba67aed08d5535d63b0ad07",
+    "localPath": "/media/9a4dd2b3c1cea1b831d40ea087afcbdc284aa40edba67aed08d5535d63b0ad07.webp",
+    "mime": "image/webp",
+    "bytes": 1867414,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/65e3a525-2d09-406f-8339-127cb553443d/zoe+pelican+cove.png",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/77949297-02d4-4e49-8ef4-3af7011233d5/liza_pelicancove.jpg",
+    "sha256": "1998044d3e4e13e35fa0e5a3b99c5478024f5eb3d80496f11e71e20c254e607e",
+    "localPath": "/media/1998044d3e4e13e35fa0e5a3b99c5478024f5eb3d80496f11e71e20c254e607e.webp",
+    "mime": "image/webp",
+    "bytes": 489860,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/5845e4e7-4147-4b3a-8f4a-06262216b7f1/bh_757.jpg",
+    "sha256": "97fb30b81aa4534b2958a15cbbe2b73437a2c0c827bfe8a1f0c21d067ebb5fab",
+    "localPath": "/media/97fb30b81aa4534b2958a15cbbe2b73437a2c0c827bfe8a1f0c21d067ebb5fab.webp",
+    "mime": "image/webp",
+    "bytes": 395352,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1605128426526-SYX9ICOGIEK97N5SCI1S/RV---room.jpg",
+    "sha256": "e46ac2a94ad5ce2dd4b2859b4abaa793a6368c6537893a0e0c858482f56e54b0",
+    "localPath": "/media/e46ac2a94ad5ce2dd4b2859b4abaa793a6368c6537893a0e0c858482f56e54b0.webp",
+    "mime": "image/webp",
+    "bytes": 21250,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1614710507449-1SWD0FXUISO3KWQSFZDT/WEllness-Day-Sponsorship.jpg",
+    "sha256": "f5949412ae92b508cbff4cfd1cb79737e7bfb2af68ad90e02245e3761d9ff72e",
+    "localPath": "/media/f5949412ae92b508cbff4cfd1cb79737e7bfb2af68ad90e02245e3761d9ff72e.webp",
+    "mime": "image/webp",
+    "bytes": 14152,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1614713938305-SJCYECA6YPTYOOOU228J/Wellness-products.jpg",
+    "sha256": "040127621d3f80bd00c173c97b5af077a32006b46bd2c92244a8f810c45b4342",
+    "localPath": "/media/040127621d3f80bd00c173c97b5af077a32006b46bd2c92244a8f810c45b4342.webp",
+    "mime": "image/webp",
+    "bytes": 14866,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/6223a2ba-0bdb-42c2-a434-249d77a799d6/Soni_pelicancove.jpg",
+    "sha256": "8dc15f35f26dc97f8858ed7b2b821d05b987a25084580245d8852fd4a9f873e3",
+    "localPath": "/media/8dc15f35f26dc97f8858ed7b2b821d05b987a25084580245d8852fd4a9f873e3.webp",
+    "mime": "image/webp",
+    "bytes": 33192,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/c5b4401b-24ee-46bc-9a53-b4d62723c1bc/Christina+Portrait.JPG",
+    "sha256": "3af325f8780b8f538722f0169c9d3ad66990309b951ede8c3549e5bd05702c9e",
+    "localPath": "/media/3af325f8780b8f538722f0169c9d3ad66990309b951ede8c3549e5bd05702c9e.webp",
+    "mime": "image/webp",
+    "bytes": 23160,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1615241993278-SYCZL3GFZE77S9CJMG2P/BI5I9688.jpg",
+    "sha256": "2be6d8461845a3b4f908d66ccd58610ef41c7b3dc0eead81de00581ac5de3d19",
+    "localPath": "/media/2be6d8461845a3b4f908d66ccd58610ef41c7b3dc0eead81de00581ac5de3d19.webp",
+    "mime": "image/webp",
+    "bytes": 260930,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/9f927eb9-6ddf-431e-86f9-ab6a46e6eaf0/1000009303.png",
+    "sha256": "dcd2ab008a4b9c5f23a7e4ab1dc3e3c1f030c1823ba4f04cb7f4e9b728403599",
+    "localPath": "/media/dcd2ab008a4b9c5f23a7e4ab1dc3e3c1f030c1823ba4f04cb7f4e9b728403599.webp",
+    "mime": "image/webp",
+    "bytes": 248958,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/49c50569-b265-4e05-b2e5-f29f25a9d879/pelican+cove+fall+fundraiser.png",
+    "sha256": "eabcf62f60b2331e69f60b0976b70e6908cead5a0cefe24a5bb2d00db43aec5c",
+    "localPath": "/media/eabcf62f60b2331e69f60b0976b70e6908cead5a0cefe24a5bb2d00db43aec5c.webp",
+    "mime": "image/webp",
+    "bytes": 595900,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/96f8e099-d036-47ed-8c0f-556eeace8f37/Marathon+in+May+Flyer.png",
+    "sha256": "6f2710f8deb2285e534e56ca9b4f6c8e526f6cb13c3ae131c95800df56d7ea7a",
+    "localPath": "/media/6f2710f8deb2285e534e56ca9b4f6c8e526f6cb13c3ae131c95800df56d7ea7a.webp",
+    "mime": "image/webp",
+    "bytes": 1240800,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/394840dc-4716-4b82-a6fb-d130be039c3c/HARMONY+%2B+VISION.jpg",
+    "sha256": "2fc5439f939140643f9666b21f21bb0b9ccd63e9c2c4a3c46a746d6ebe8c23fe",
+    "localPath": "/media/2fc5439f939140643f9666b21f21bb0b9ccd63e9c2c4a3c46a746d6ebe8c23fe.webp",
+    "mime": "image/webp",
+    "bytes": 367824,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/10307bfc-0631-4991-bd9f-7f5d1259b626/join+us+as+we+celebrate+%281%29.jpg",
+    "sha256": "f57c82e5dac3603260755d4dd163389c6ed2b821f95368b76bb15e16c5669d1e",
+    "localPath": "/media/f57c82e5dac3603260755d4dd163389c6ed2b821f95368b76bb15e16c5669d1e.webp",
+    "mime": "image/webp",
+    "bytes": 457730,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/7ec0660c-6d75-48ec-9a42-97ae5e81f9b8/MARATHON+IN+MAY+RECT+LOGO.png",
+    "sha256": "a3d7ce13aa7dbb4ad5af2220adf2403b1fcefdf365fb2ce1d6dae2e0a2383c9d",
+    "localPath": "/media/a3d7ce13aa7dbb4ad5af2220adf2403b1fcefdf365fb2ce1d6dae2e0a2383c9d.webp",
+    "mime": "image/webp",
+    "bytes": 26110,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755021730313-GOZBCGWPQQU1ZRNP1BFF/GGG+2+up+size.png",
+    "sha256": "0f7f0522011c71489040ddfafb11b242293e70d2a55279eac247aede9da6d602",
+    "localPath": "/media/0f7f0522011c71489040ddfafb11b242293e70d2a55279eac247aede9da6d602.webp",
+    "mime": "image/webp",
+    "bytes": 403994,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755022194856-UFUMVLMJVR6V2E0LOUTU/IMG_9386.jpg",
+    "sha256": "a6d2a3ed319df6bf944ea0962bcc04c165dac242f07d9abec9f0d0c47a15f2d8",
+    "localPath": "/media/a6d2a3ed319df6bf944ea0962bcc04c165dac242f07d9abec9f0d0c47a15f2d8.webp",
+    "mime": "image/webp",
+    "bytes": 42586,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755022229038-WQ7P6YIP8BI6GTHRMC5J/IMG_4714.jpg",
+    "sha256": "eb9297214f7753eadfb2b642e59fe29d00e851cf8a507b68486909f9756c09cd",
+    "localPath": "/media/eb9297214f7753eadfb2b642e59fe29d00e851cf8a507b68486909f9756c09cd.webp",
+    "mime": "image/webp",
+    "bytes": 75756,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755022229082-JESKBGTDY7GYKP0K56Z6/IMG_7695.jpg",
+    "sha256": "0a80e7d1c1197f2174f3139cd6955417abe3c94ed523711a2c0996fd3f7cdd0e",
+    "localPath": "/media/0a80e7d1c1197f2174f3139cd6955417abe3c94ed523711a2c0996fd3f7cdd0e.webp",
+    "mime": "image/webp",
+    "bytes": 23174,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755022254260-50E7JN6SBIMN8NSKKJZ9/IMG_2568.jpg",
+    "sha256": "1ea73e6a531fc27f0e4a7fb01156931383b4d6fcd396268ed6e662cd211a21a6",
+    "localPath": "/media/1ea73e6a531fc27f0e4a7fb01156931383b4d6fcd396268ed6e662cd211a21a6.webp",
+    "mime": "image/webp",
+    "bytes": 14034,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755022230132-R767O5JDU1FZQ7FHFSY8/IMG_9381.jpg",
+    "sha256": "9e76ef826c71018a7b00d932e726f19c78eec315e2784d75362788b427513081",
+    "localPath": "/media/9e76ef826c71018a7b00d932e726f19c78eec315e2784d75362788b427513081.webp",
+    "mime": "image/webp",
+    "bytes": 98632,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755022254393-XGZST0HDPUYC0J6A9C8I/IMG_4711.jpg",
+    "sha256": "dc6fbf8df467a216dd52f48beedee5036795abe1a29552ead0eec8b66d275260",
+    "localPath": "/media/dc6fbf8df467a216dd52f48beedee5036795abe1a29552ead0eec8b66d275260.webp",
+    "mime": "image/webp",
+    "bytes": 95146,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1755022428174-HIJ98VEH2334NNBJVACW/IMG_9375.jpg",
+    "sha256": "ddc69de6bf6bc0a7164a67a5a1423c9e0f1333f6e143ff02d30865edb13b52e6",
+    "localPath": "/media/ddc69de6bf6bc0a7164a67a5a1423c9e0f1333f6e143ff02d30865edb13b52e6.webp",
+    "mime": "image/webp",
+    "bytes": 147204,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/a1f015dd-16f8-42b1-a86f-7db20b8387c3/wELLNESS+dAY+HEADER+2.jpg",
+    "sha256": "86a00d30ad9182893fc1f0a4f70e88a89db12183d3b1c0e461b3d96cddb53e88",
+    "localPath": "/media/86a00d30ad9182893fc1f0a4f70e88a89db12183d3b1c0e461b3d96cddb53e88.webp",
+    "mime": "image/webp",
+    "bytes": 63446,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575524619-WBLDOVXLWCJCF6QHIUXK/image13.jpeg",
+    "sha256": "f403a002fec7afc91e5f94f7fed92046f3b47887db6ec6d883bf4bb900df6881",
+    "localPath": "/media/f403a002fec7afc91e5f94f7fed92046f3b47887db6ec6d883bf4bb900df6881.webp",
+    "mime": "image/webp",
+    "bytes": 428250,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575137329-LH7VVW1NYRPPKV4HD412/Sound+Bath+Meditation.jpg",
+    "sha256": "d3ae86bd7cfead288f886f42b2447c4897e16ff06f386de8d9724cff9df6ef99",
+    "localPath": "/media/d3ae86bd7cfead288f886f42b2447c4897e16ff06f386de8d9724cff9df6ef99.webp",
+    "mime": "image/webp",
+    "bytes": 91356,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575499525-351NWKX99IC4NVIUCF13/image1.jpeg",
+    "sha256": "bcc121732426329de724c4e5452f08c127c84dc960dc07c594f4de5cc458053d",
+    "localPath": "/media/bcc121732426329de724c4e5452f08c127c84dc960dc07c594f4de5cc458053d.webp",
+    "mime": "image/webp",
+    "bytes": 306892,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575544656-JLDWT4SI04LU8P9987OT/image12.jpeg",
+    "sha256": "6e06d8d16bbe99c2c18ab07988eb2bc634c0670055033fb437fab356fbaf6e5b",
+    "localPath": "/media/6e06d8d16bbe99c2c18ab07988eb2bc634c0670055033fb437fab356fbaf6e5b.webp",
+    "mime": "image/webp",
+    "bytes": 653074,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575565264-A613V6N6LSFUHICIODNH/image11.jpeg",
+    "sha256": "ffb942abf9d861e9c367bfb50a914691e890c5af32bbff514b15e4508867e628",
+    "localPath": "/media/ffb942abf9d861e9c367bfb50a914691e890c5af32bbff514b15e4508867e628.webp",
+    "mime": "image/webp",
+    "bytes": 641406,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575581661-RH7UPCAD8WGVLY0Q3YL7/image9.jpeg",
+    "sha256": "e11378e8a73a31b870f92aaaf78bc1479ab24c311273880c72f97f6ac4e6cbf9",
+    "localPath": "/media/e11378e8a73a31b870f92aaaf78bc1479ab24c311273880c72f97f6ac4e6cbf9.webp",
+    "mime": "image/webp",
+    "bytes": 530986,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575597891-Z0SDOFMVEJUD2FMER6E9/image8.jpeg",
+    "sha256": "5be8e69547e44bc45c1e59be049634a8e87e00ecfc20877c7065d065b516ffe2",
+    "localPath": "/media/5be8e69547e44bc45c1e59be049634a8e87e00ecfc20877c7065d065b516ffe2.webp",
+    "mime": "image/webp",
+    "bytes": 617818,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575617664-EBF6VC5IVI2G7R7EC0PD/image7.jpeg",
+    "sha256": "baf4d336982d8e512468de8bc6ceb77f2238465e52f991ca25d4fa09d5dc34b1",
+    "localPath": "/media/baf4d336982d8e512468de8bc6ceb77f2238465e52f991ca25d4fa09d5dc34b1.webp",
+    "mime": "image/webp",
+    "bytes": 898724,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575635030-ILIU59GQKPVGFOUWG2O3/image6.jpeg",
+    "sha256": "7696f88ceaebf197d388d06f92e0546d2d69fe4ee98e73ccdc98d44b80537d67",
+    "localPath": "/media/7696f88ceaebf197d388d06f92e0546d2d69fe4ee98e73ccdc98d44b80537d67.webp",
+    "mime": "image/webp",
+    "bytes": 501632,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575652262-60L1NAKKVGDE2VZWMPY9/image5.jpeg",
+    "sha256": "31b063a2068de83931d4e99747d1196c55886e8e647701f28c0e0b8eb78c40c0",
+    "localPath": "/media/31b063a2068de83931d4e99747d1196c55886e8e647701f28c0e0b8eb78c40c0.webp",
+    "mime": "image/webp",
+    "bytes": 636076,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575674445-EJPQO8VUJVG0SFBVLF2I/image4.jpeg",
+    "sha256": "3c1b16ecc31cf468296de4c5a625c56a93ba598ab603b456319c28212a1e3bd5",
+    "localPath": "/media/3c1b16ecc31cf468296de4c5a625c56a93ba598ab603b456319c28212a1e3bd5.webp",
+    "mime": "image/webp",
+    "bytes": 527124,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723575861408-2JM0OWY0VNU7541KG03R/image0+%283%29.jpeg",
+    "sha256": "6bf5daef0013d626be282e53aea988d24b08ed6221ae616af01f2787ef63558e",
+    "localPath": "/media/6bf5daef0013d626be282e53aea988d24b08ed6221ae616af01f2787ef63558e.webp",
+    "mime": "image/webp",
+    "bytes": 442996,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/d9fcdeb5-abce-4968-aec1-95a08d1688f1/Marathon+Banner+2+%283%29.png",
+    "sha256": "ded25a5d5b890f8e876b5b4d575f9eb0aaae4b3fefce1fdedbea929ba19a3182",
+    "localPath": "/media/ded25a5d5b890f8e876b5b4d575f9eb0aaae4b3fefce1fdedbea929ba19a3182.webp",
+    "mime": "image/webp",
+    "bytes": 103642,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/4f302478-acf3-428a-b092-688c44a2242d/Glen+Go-Getters+group.jpg",
+    "sha256": "2c26b11c8ba5ca91cb0884c63ee855af64abdc1a949f25ad6875e996821c858b",
+    "localPath": "/media/2c26b11c8ba5ca91cb0884c63ee855af64abdc1a949f25ad6875e996821c858b.webp",
+    "mime": "image/webp",
+    "bytes": 379418,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/9b046493-94a6-44d7-82a2-f67b328c91eb/LC+Hikers+walking.jpg",
+    "sha256": "534dd67a26492cd703a825d2c2f620698f388a59ace9c1a8b9c13e674d8497bc",
+    "localPath": "/media/534dd67a26492cd703a825d2c2f620698f388a59ace9c1a8b9c13e674d8497bc.webp",
+    "mime": "image/webp",
+    "bytes": 380954,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/4ed73035-f901-4bec-b9dd-8ad69980cbcd/Let%27s+bake+bread+together+header.png",
+    "sha256": "fbca75a759f3dfc668aa26b2f0381b395351c33488ee61a7b9055df1eef5fc35",
+    "localPath": "/media/fbca75a759f3dfc668aa26b2f0381b395351c33488ee61a7b9055df1eef5fc35.webp",
+    "mime": "image/webp",
+    "bytes": 419958,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723577140972-9JFGF4K84O626SU01ES2/IMG_2231.jpg",
+    "sha256": "f5d55d5b14ebe3544698b0b9a3e5478f8824a331f392a7a1f68aba3d3b507c06",
+    "localPath": "/media/f5d55d5b14ebe3544698b0b9a3e5478f8824a331f392a7a1f68aba3d3b507c06.webp",
+    "mime": "image/webp",
+    "bytes": 501266,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723577137431-JHOTVU6WADRH5BNZYGDQ/image000002.JPG",
+    "sha256": "ac548000129e774a1ed3170bc5206d02f1fe318025da2524ab233821d3d75592",
+    "localPath": "/media/ac548000129e774a1ed3170bc5206d02f1fe318025da2524ab233821d3d75592.webp",
+    "mime": "image/webp",
+    "bytes": 169158,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723577139114-9KT2DRR8O1LQNYK9GB8U/IMG_2219.jpg",
+    "sha256": "0b6b7d1cfdf6d190ac23b3dcdf5d150c19a24b2c0a6e61a113986f42eeb5ff10",
+    "localPath": "/media/0b6b7d1cfdf6d190ac23b3dcdf5d150c19a24b2c0a6e61a113986f42eeb5ff10.webp",
+    "mime": "image/webp",
+    "bytes": 561332,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1723577136332-S0I3G6AZERUOR4JRNR5O/image000000.JPG",
+    "sha256": "6987dc2d8108b6e58357225c803446a91c75dca9b3a3814e50def628b6aa3148",
+    "localPath": "/media/6987dc2d8108b6e58357225c803446a91c75dca9b3a3814e50def628b6aa3148.webp",
+    "mime": "image/webp",
+    "bytes": 82712,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/7dc95f80-204b-4e83-88b7-a99316ba522e/Therapist+Article+Headers+%284%29.png",
+    "sha256": "e78ff634bb6bbf36da53e683af9ac2d7442b059e2274d9485e90a766c2637388",
+    "localPath": "/media/e78ff634bb6bbf36da53e683af9ac2d7442b059e2274d9485e90a766c2637388.webp",
+    "mime": "image/webp",
+    "bytes": 110080,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178974560-1Y6W103H1FON6WRAFPQB/IMG_6167.jpg",
+    "sha256": "cd062bf60865cc166ad07c0e3b1bf113948fa6555b89db9e9f225f59ab2c2216",
+    "localPath": "/media/cd062bf60865cc166ad07c0e3b1bf113948fa6555b89db9e9f225f59ab2c2216.webp",
+    "mime": "image/webp",
+    "bytes": 670656,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178975624-VMADARMB96624NMJI91Q/IMG_6169.jpg",
+    "sha256": "b5d2516367c84e0f3d60306c73e3c80e521bcf09d74c63b8e45f87318bc5d7f2",
+    "localPath": "/media/b5d2516367c84e0f3d60306c73e3c80e521bcf09d74c63b8e45f87318bc5d7f2.webp",
+    "mime": "image/webp",
+    "bytes": 817038,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178977791-YXLAB0A0U0K68V2SVVFW/IMG_6201.JPG",
+    "sha256": "2522f02b98eef11022238a1aaab0373cab0608254504ad32222be103c1d09d43",
+    "localPath": "/media/2522f02b98eef11022238a1aaab0373cab0608254504ad32222be103c1d09d43.webp",
+    "mime": "image/webp",
+    "bytes": 173974,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178975693-EVB0LA7YCH1XSSAPB8EI/IMG_6205.JPG",
+    "sha256": "d3a7be80fbc3125e9949e43f7ce57716c13a95d8f40027886de5896e51060524",
+    "localPath": "/media/d3a7be80fbc3125e9949e43f7ce57716c13a95d8f40027886de5896e51060524.webp",
+    "mime": "image/webp",
+    "bytes": 218832,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178976690-G0YBSEI3C7IGRNO10S5H/IMG_6204.JPG",
+    "sha256": "ef4dbc95873986ba15a7faf972b3c7b670fca0d3362efb629bb3a23ac9da9075",
+    "localPath": "/media/ef4dbc95873986ba15a7faf972b3c7b670fca0d3362efb629bb3a23ac9da9075.webp",
+    "mime": "image/webp",
+    "bytes": 175920,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178976815-DA4F5605ITDGO8KY3CZM/IMG_6203.JPG",
+    "sha256": "676229dd60152a711bb02cae706e6768add6d3da3ba86fdb84d5c7c2d5757c5b",
+    "localPath": "/media/676229dd60152a711bb02cae706e6768add6d3da3ba86fdb84d5c7c2d5757c5b.webp",
+    "mime": "image/webp",
+    "bytes": 226662,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178977717-8P6PTDR3KX6SAVMNKOAR/IMG_6202.JPG",
+    "sha256": "92e5a501563d3f388ea4bac87c1698e47c4bc121b012a21c4ef7068d44d3fb70",
+    "localPath": "/media/92e5a501563d3f388ea4bac87c1698e47c4bc121b012a21c4ef7068d44d3fb70.webp",
+    "mime": "image/webp",
+    "bytes": 166626,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1700178978648-Z2ESU9JWYDVILM064YXX/IMG_6200.JPG",
+    "sha256": "d5fc9ece451a1c8713aee3bf9df4e0669fa243e7e4914d68e57ee0b2bfec5aa4",
+    "localPath": "/media/d5fc9ece451a1c8713aee3bf9df4e0669fa243e7e4914d68e57ee0b2bfec5aa4.webp",
+    "mime": "image/webp",
+    "bytes": 137008,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/7b246ee6-ea4a-4e23-8dca-d26e5876f6c2/Wellness+Day+2023.jpg",
+    "sha256": "4c0b59b3a2ea790e82f7d77b419a6b7b02095d8d744077de6797f1d9a28483e0",
+    "localPath": "/media/4c0b59b3a2ea790e82f7d77b419a6b7b02095d8d744077de6797f1d9a28483e0.webp",
+    "mime": "image/webp",
+    "bytes": 192140,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/9b4c3f94-c384-4ae9-8f07-c6f85e7b5964/Therapist+Article+Headers+%2813%29.png",
+    "sha256": "15199e3a1331b65360cdd75c847089c27473e4ea8d17f7211260ac37bccbb135",
+    "localPath": "/media/15199e3a1331b65360cdd75c847089c27473e4ea8d17f7211260ac37bccbb135.webp",
+    "mime": "image/webp",
+    "bytes": 427166,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104939057-IXPF22VLSWU71Q3GYZLN/IMG_4018.jpg",
+    "sha256": "b10ac61c383dadb0ef42e1878a93cf2dbf30a66098f6b9571f9a46a430b775ee",
+    "localPath": "/media/b10ac61c383dadb0ef42e1878a93cf2dbf30a66098f6b9571f9a46a430b775ee.webp",
+    "mime": "image/webp",
+    "bytes": 848346,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104754171-5J6IDYX4WC2Q549DYPCO/IMG_0713.jpg",
+    "sha256": "c8b64914f8dce604ff28b253c62adb904ff62697646e17aace30c728fe411e37",
+    "localPath": "/media/c8b64914f8dce604ff28b253c62adb904ff62697646e17aace30c728fe411e37.webp",
+    "mime": "image/webp",
+    "bytes": 608678,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104756418-ZONR9Q0ACXOIKA74T86N/IMG_5525.jpg",
+    "sha256": "f305a73ec1ab5e073560c81adffd6b7b62a4c6887e13bbf6cf870a6f1ad723e9",
+    "localPath": "/media/f305a73ec1ab5e073560c81adffd6b7b62a4c6887e13bbf6cf870a6f1ad723e9.webp",
+    "mime": "image/webp",
+    "bytes": 127220,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104755895-L489GKPIOEOOB6UM0H96/IMG_8088.jpg",
+    "sha256": "d328703e7880c8e5bb1b96c8eafb52ad50226b318889c8f67f6ce53ed1dbffd1",
+    "localPath": "/media/d328703e7880c8e5bb1b96c8eafb52ad50226b318889c8f67f6ce53ed1dbffd1.webp",
+    "mime": "image/webp",
+    "bytes": 385042,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104943086-DYCKKA1H09LVY5YSACKL/IMG_6341.jpg",
+    "sha256": "fff322c79154fe4ef87635ebf5015f106297ca0e99d13c2731ee885d6a04afe8",
+    "localPath": "/media/fff322c79154fe4ef87635ebf5015f106297ca0e99d13c2731ee885d6a04afe8.webp",
+    "mime": "image/webp",
+    "bytes": 615852,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104946217-GOADPVLXXQVC2O0CHGBE/IMG_8184.jpg",
+    "sha256": "ea7f51e2e73c423a7249c71b53c483508b8f15725ba84ac45e05dcf57d3ea46f",
+    "localPath": "/media/ea7f51e2e73c423a7249c71b53c483508b8f15725ba84ac45e05dcf57d3ea46f.webp",
+    "mime": "image/webp",
+    "bytes": 682548,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104753426-R6I4G6TDBZ4IXWE5GQ2F/IMG_6339.jpg",
+    "sha256": "7fc053ea5019ae92a58b1099e659e81cd47ebff8b8837da14352a6b9aa5f790e",
+    "localPath": "/media/7fc053ea5019ae92a58b1099e659e81cd47ebff8b8837da14352a6b9aa5f790e.webp",
+    "mime": "image/webp",
+    "bytes": 521722,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689104938249-D8248LMWQ1KOZ0YCMMSU/IMG_6340.jpg",
+    "sha256": "ffb3e5f5c5e49be56ae588ae03e182592b2dc9d3533c34d7a9619b883a4fce87",
+    "localPath": "/media/ffb3e5f5c5e49be56ae588ae03e182592b2dc9d3533c34d7a9619b883a4fce87.webp",
+    "mime": "image/webp",
+    "bytes": 710868,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/2339fb6c-e508-4225-89fb-a6f6ac941392/Together+We+Heal+Flyer.png",
+    "sha256": "90bf8eec64275756f4e4a656eaa8540b92c269649d5ea2133f10997f3882b00f",
+    "localPath": "/media/90bf8eec64275756f4e4a656eaa8540b92c269649d5ea2133f10997f3882b00f.webp",
+    "mime": "image/webp",
+    "bytes": 1299322,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/9aebe5c0-1d8b-4b98-ac2a-1a5bd441226a/Newsletter+header+%281%29.jpg",
+    "sha256": "59fea0442c787c15a840bf36b1b46fdd5090f5bc32b9e473878344643266cc30",
+    "localPath": "/media/59fea0442c787c15a840bf36b1b46fdd5090f5bc32b9e473878344643266cc30.webp",
+    "mime": "image/webp",
+    "bytes": 31330,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/90a913cc-9507-41ff-8927-f9fa6ddb8c74/Beige+Modern+Mother+Photo+Collage+%285%29.png",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483520629-QUCVFF7JHTNDQ6A0WNCO/Beige+Modern+Mother+Photo+Collage.png",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483509306-QN5LW8SVP18EJ8R3DVNL/Beige+Modern+Mother+Photo+Collage+%283%29.png",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483520629-PI3T8FI4GVTANDCH7HVZ/Beige+Modern+Mother+Photo+Collage+%281%29.png",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483495807-GQ9P9K3NR393WXIPQ4S1/Beige+Modern+Mother+Photo+Collage+%284%29.png",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1664483411622-8VF4YB2FEB7EAGY6WN9R/Beige+Modern+Mother+Photo+Collage+%282%29.png",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Not retained; editor review required.",
+    "status": "excluded",
+    "reason": "Read-only retry of Squarespace ?format=1500w returned image/webp exceeding 2 MB. Excluded from page under migration size policy; human approval required, not granted."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/6cb40369-a21e-46b2-a577-9224b463a9da/RHT+newsletter+image.JPG",
+    "sha256": "fdc5c11be24bcf6d12bb056b57bf7fd8d04f08914f63a893a8906306cb259a5c",
+    "localPath": "/media/fdc5c11be24bcf6d12bb056b57bf7fd8d04f08914f63a893a8906306cb259a5c.webp",
+    "mime": "image/webp",
+    "bytes": 52046,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/5cf23952-37ff-41d2-ae4c-222ff36e4a53/garvey+USD.png",
+    "sha256": "b47db77c5db86e168e12e129bac810cde26571a35d109c9317a0032677d46ae3",
+    "localPath": "/media/b47db77c5db86e168e12e129bac810cde26571a35d109c9317a0032677d46ae3.webp",
+    "mime": "image/webp",
+    "bytes": 59934,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/719880f9-839b-4ceb-9954-0a40f9d2c2c4/pcc-logo-dark-125.png",
+    "sha256": "567cf56f73b34c0730059c2a5053a7295ce1288494762b5ad341e6b1405a49f8",
+    "localPath": "/media/567cf56f73b34c0730059c2a5053a7295ce1288494762b5ad341e6b1405a49f8.webp",
+    "mime": "image/webp",
+    "bytes": 7534,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/c61dd1a4-fcd8-48f6-aef8-aa4d1042b381/cropped-yes-2+%281%29.png",
+    "sha256": "20ca2f8f73ce7a3ca1b3d27a8a202b5b55e561aa14dba435be2c80cb05a7784b",
+    "localPath": "/media/20ca2f8f73ce7a3ca1b3d27a8a202b5b55e561aa14dba435be2c80cb05a7784b.webp",
+    "mime": "image/webp",
+    "bytes": 4578,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/33593ed6-3d82-414e-92cf-ebe0520a844c/Therapist+Article+Headers+%282%29.png",
+    "sha256": "f063a80fa7380f7f06308d47cfc88f326b8117482a5f2a2374fc056c83d331bf",
+    "localPath": "/media/f063a80fa7380f7f06308d47cfc88f326b8117482a5f2a2374fc056c83d331bf.webp",
+    "mime": "image/webp",
+    "bytes": 218256,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/22f70039-62cd-4dd6-b754-23577ba3d6cd/Therapist+Article+Headers.png",
+    "sha256": "25762a6a86141de12aadc6f27e55a7fd18adf75aa0ef42a16cbea52a9520cf22",
+    "localPath": "/media/25762a6a86141de12aadc6f27e55a7fd18adf75aa0ef42a16cbea52a9520cf22.webp",
+    "mime": "image/webp",
+    "bytes": 166060,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/cf70a104-ad87-4768-8e39-f7445e257377/Therapist+Article+Headers+%288%29.png",
+    "sha256": "535b8a5de1e4f23b7afd7fa197307f0ef4df5f26d31de28d4b807ab3dfa679e0",
+    "localPath": "/media/535b8a5de1e4f23b7afd7fa197307f0ef4df5f26d31de28d4b807ab3dfa679e0.webp",
+    "mime": "image/webp",
+    "bytes": 176632,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/efd4466a-94d5-472d-a00a-499e497602df/Therapist+Article+Headers+%283%29.png",
+    "sha256": "5d1e670b42d775846047c5ec128f498a3246de37d5ffd69079785835d7739221",
+    "localPath": "/media/5d1e670b42d775846047c5ec128f498a3246de37d5ffd69079785835d7739221.webp",
+    "mime": "image/webp",
+    "bytes": 127054,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/408cffeb-9ae3-465f-a723-3fffe166ea8a/Therapist+Article+Headers+%283%29.png",
+    "sha256": "9e368b442d7e77ced7fbf02d1d00b131fe6d66512a31e5b0055e2ccfec5b1544",
+    "localPath": "/media/9e368b442d7e77ced7fbf02d1d00b131fe6d66512a31e5b0055e2ccfec5b1544.webp",
+    "mime": "image/webp",
+    "bytes": 237828,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/f8f81e01-2f4d-4862-8805-c21d5273896e/Therapist+Article+Headers+%282%29.png",
+    "sha256": "5389b8ad0e7cd862a3df4b5a7e1ef1a69e2950f55402f2b3f9e3272b6af88b4d",
+    "localPath": "/media/5389b8ad0e7cd862a3df4b5a7e1ef1a69e2950f55402f2b3f9e3272b6af88b4d.webp",
+    "mime": "image/webp",
+    "bytes": 224526,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/e3991ee8-8d8b-4ecd-8055-d3d47b25d3ee/Therapist+Article+Headers+%284%29.png",
+    "sha256": "f5febe94e20c558e134f2d5fb9329869c92fa7e220970a2b2f1b6c0a13605e97",
+    "localPath": "/media/f5febe94e20c558e134f2d5fb9329869c92fa7e220970a2b2f1b6c0a13605e97.webp",
+    "mime": "image/webp",
+    "bytes": 169740,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/919acc81-ffaa-4a21-8dd8-f591535b16a9/Therapist+Article+Headers+%281%29.png",
+    "sha256": "162189a9cc4584ebf1e7d561ef650d6d6a437d614c08f6ea0d84211307dca8a8",
+    "localPath": "/media/162189a9cc4584ebf1e7d561ef650d6d6a437d614c08f6ea0d84211307dca8a8.webp",
+    "mime": "image/webp",
+    "bytes": 160328,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1666112459388-DUNALM5JDHWMH7N8YRGK/f1f014e1-bed8-c23f-1d39-11deaef3c0ed.png",
+    "sha256": "b75dc40311b1255f0706319d87bca5a8ff9d10dafcf8b3755b833339e6a7b793",
+    "localPath": "/media/b75dc40311b1255f0706319d87bca5a8ff9d10dafcf8b3755b833339e6a7b793.webp",
+    "mime": "image/webp",
+    "bytes": 137266,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1586550707093-H4LXJ6XRQ6C78KL784F9/PCCC-pelican-sun.jpg",
+    "sha256": "ab90735d65439e631433920cf992e4469d3f95801dda9e46ad6774127ee14643",
+    "localPath": "/media/ab90735d65439e631433920cf992e4469d3f95801dda9e46ad6774127ee14643.webp",
+    "mime": "image/webp",
+    "bytes": 4246,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "deduped",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/a218ea49-07e2-4618-ab4d-ed5b126946b7/Open+ended+treatment%2C+without+time+limitations+%281%29.jpg",
+    "sha256": "fd6e2b96a69214ae0c2102b42c758eaaa9cfdd13d71cc493e48850e0354884e6",
+    "localPath": "/media/fd6e2b96a69214ae0c2102b42c758eaaa9cfdd13d71cc493e48850e0354884e6.webp",
+    "mime": "image/webp",
+    "bytes": 77706,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/cb319a0a-75b0-4b6b-b449-45a62669b445/Open+ended+treatment%2C+without+time+limitations.jpg",
+    "sha256": "61ebf81080e18bb707a5007867d16f7f73e4d2a5a1e8206da381989110937f6f",
+    "localPath": "/media/61ebf81080e18bb707a5007867d16f7f73e4d2a5a1e8206da381989110937f6f.webp",
+    "mime": "image/webp",
+    "bytes": 155054,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/7c91d79e-ee4a-4813-b727-1be66facee1b/721D746B-4268-45BB-AD88-A604C922B024.jpg",
+    "sha256": "7898701cf3207d46a07855c14ca43e3e0e0fdbdc7c3fbe536e45d2827c31be3e",
+    "localPath": "/media/7898701cf3207d46a07855c14ca43e3e0e0fdbdc7c3fbe536e45d2827c31be3e.webp",
+    "mime": "image/webp",
+    "bytes": 362640,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1643233069050-GJVQXL35IPQK5WOVIQ0K/unsplash-image-cW4lLTavU80.jpg",
+    "sha256": "7d8372416e98a352bf51b89aebf7973638a93192c88eca4b8b6dba0da2f6d4cf",
+    "localPath": "/media/7d8372416e98a352bf51b89aebf7973638a93192c88eca4b8b6dba0da2f6d4cf.webp",
+    "mime": "image/webp",
+    "bytes": 188634,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1643234187961-LILGQZ3UR61RG7XMI3JN/unsplash-image-a-niLBbZF4o.jpg",
+    "sha256": "087fb3b953050800a6240e163f0a1edd3e209f322c465196cd310178b702d0c6",
+    "localPath": "/media/087fb3b953050800a6240e163f0a1edd3e209f322c465196cd310178b702d0c6.webp",
+    "mime": "image/webp",
+    "bytes": 133266,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/e30eb6b3-c426-4241-b60e-92463dba0b55/320x400.jpeg",
+    "sha256": "e94173f7146f89f3681bb8ee8313049b778fbbe57eafbd50dbe797a5c692b339",
+    "localPath": "/media/e94173f7146f89f3681bb8ee8313049b778fbbe57eafbd50dbe797a5c692b339.webp",
+    "mime": "image/webp",
+    "bytes": 20644,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/f246399e-30ea-4955-82ce-f5e76f5cd4db/Screenshot+2026-07-29+at+11.53.18%E2%80%AFAM.png",
+    "sha256": "0aec5fdb3db25ac425c9ae04dce7b2e0b228562deacea3db7aab4662ff3f2c28",
+    "localPath": "/media/0aec5fdb3db25ac425c9ae04dce7b2e0b228562deacea3db7aab4662ff3f2c28.webp",
+    "mime": "image/webp",
+    "bytes": 65166,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689093185565-H4VL2WN941WOIZCYZQLD/blackout.jpg",
+    "sha256": "1f1fc5550b8e8c59945449b0acc828326a11a39abc7236a75bde98ea92095a40",
+    "localPath": "/media/1f1fc5550b8e8c59945449b0acc828326a11a39abc7236a75bde98ea92095a40.webp",
+    "mime": "image/webp",
+    "bytes": 479596,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1688676738421-AH9OM6PIPM9SXQYNHHNB/Workshop_6_24.jpg",
+    "sha256": "df297cd9b6eefbb33d0a88f85a66b3d9e3d636f0ba21e8f224f4660a377038a1",
+    "localPath": "/media/df297cd9b6eefbb33d0a88f85a66b3d9e3d636f0ba21e8f224f4660a377038a1.webp",
+    "mime": "image/webp",
+    "bytes": 174582,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689093182656-NBUCKH8OKZBAJE3HO283/yoga+1.jpg",
+    "sha256": "ce6296e5af9eb92786582116d6d8ab9a7ab995f062aeb8e51c0ff7c3d0fc69ab",
+    "localPath": "/media/ce6296e5af9eb92786582116d6d8ab9a7ab995f062aeb8e51c0ff7c3d0fc69ab.webp",
+    "mime": "image/webp",
+    "bytes": 79416,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1688676752775-V12I0VP8FXBGHX9GLP64/sketchbook+1.JPG",
+    "sha256": "77ebaf2224cbf4ce314a19a8761548c3f0b209129baadec63a316b9dfead1dc7",
+    "localPath": "/media/77ebaf2224cbf4ce314a19a8761548c3f0b209129baadec63a316b9dfead1dc7.webp",
+    "mime": "image/webp",
+    "bytes": 230490,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1688676753634-FTAXWRP4I9S5AF8LR1VW/heart+hands.JPG",
+    "sha256": "305422134ce9afa2f22cda7fdf1feee971c2090766894c5596457e888618f9e5",
+    "localPath": "/media/305422134ce9afa2f22cda7fdf1feee971c2090766894c5596457e888618f9e5.webp",
+    "mime": "image/webp",
+    "bytes": 55226,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1688676755157-2EKZMGXZTED5KXTFNI0H/Creative+writing+workshop+6_24.jpg",
+    "sha256": "355e7aeaded39456817b48bd876b7274378564e624cfab79bd21294647935705",
+    "localPath": "/media/355e7aeaded39456817b48bd876b7274378564e624cfab79bd21294647935705.webp",
+    "mime": "image/webp",
+    "bytes": 81220,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1688676754401-L1BX1W53EEZHP2C2Z686/blackout+poetry.jpg",
+    "sha256": "19e93d6c664f50717e5306cb688858fdecfdfe30e36aa3a154bb7ab2415c9511",
+    "localPath": "/media/19e93d6c664f50717e5306cb688858fdecfdfe30e36aa3a154bb7ab2415c9511.webp",
+    "mime": "image/webp",
+    "bytes": 30086,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1689093182519-3MZC6CJ5E8ZE9PZSWDD7/yoga+2.jpg",
+    "sha256": "e8880a38e67ceb36e841284e218c088559ebe6dda6c1dea49c271773b3fa8720",
+    "localPath": "/media/e8880a38e67ceb36e841284e218c088559ebe6dda6c1dea49c271773b3fa8720.webp",
+    "mime": "image/webp",
+    "bytes": 53642,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/52a74d9ae4b0253945d2aee9/1390500612440-PGQSIY8KL9F7T5VIXQLO/chambers-2.jpg",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Template imagery not retained.",
+    "status": "excluded",
+    "reason": "Used only by retired template or empty pages."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/52a74d9ae4b0253945d2aee9/1390500503574-5BAPXZO9U06UV61P49UO/chambers1.jpg",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Template imagery not retained.",
+    "status": "excluded",
+    "reason": "Used only by retired template or empty pages."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/52a74d9ae4b0253945d2aee9/1390500933384-LII4SRIPHFYOUFX0UCXC/chambers-4.jpg",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Template imagery not retained.",
+    "status": "excluded",
+    "reason": "Used only by retired template or empty pages."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/52a74d9ae4b0253945d2aee9/1390504287124-HQ8GNX1JCE22V047MSQ9/chambers-8.jpg",
+    "sha256": null,
+    "localPath": null,
+    "mime": null,
+    "bytes": 0,
+    "rightsNote": "Template imagery not retained.",
+    "status": "excluded",
+    "reason": "Used only by retired template or empty pages."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/20f95343-6cbc-4088-924e-6f59f58a58b5/Screenshot+2025-08-28+at+2.51.49%E2%80%AFPM.png",
+    "sha256": "68f94b607bbb48bddf21e85b3c786e69ac29299bd786e217a2ada012c93e8bad",
+    "localPath": "/media/68f94b607bbb48bddf21e85b3c786e69ac29299bd786e217a2ada012c93e8bad.webp",
+    "mime": "image/webp",
+    "bytes": 54476,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  },
+  {
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d608a7d6a77900001dcbcf6/1665599850067-JYRO3OXC3RKMFGKT55T9/talk.+heal.+thrive.+%282%29.png",
+    "sha256": "c4b23822cd0c20d27740b4b7b042eef4a5e2f2de15ad086fd9b5fac2f9a94102",
+    "localPath": "/media/c4b23822cd0c20d27740b4b7b042eef4a5e2f2de15ad086fd9b5fac2f9a94102.webp",
+    "mime": "image/webp",
+    "bytes": 741496,
+    "rightsNote": "Public Pelican Cove source asset; editor must confirm redistribution rights before release.",
+    "status": "downloaded",
+    "reason": "Public source image downloaded as 1500w variant; identical bytes share local file."
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/articles-1/prioritizing-self-care-as-seasons-change",
+  "sourceHash": "da4164c7f20b45ee764412bcd2f1ecfda018fcbd245ec5e5ffbccb32bc4779e7",
+  "entityKey": "articles/prioritizing-self-care-as-seasons-change",
+  "payload": {
+    "kind": "post",
+    "title": "Prioritizing Self-Care as Seasons Change",
+    "slug": "articles/prioritizing-self-care-as-seasons-change",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "5f8745d9-81f9-454b-a23f-4fed2f26522c",
+        "alt": "Prioritizing Self-Care as Seasons Change article banner with therapist portrait."
+      },
+      {
+        "type": "paragraph",
+        "text": "As summer starts dwindling to an end, it can be normal to experience an array of mixed emotions with the busy season of autumn approaching. Feelings of excitement and anxiety often co-exist as school or work obligations increase, leaving many individuals overwhelmed and fatigued. Mental health and self-care can start to take lower priority when our schedules fill up, so it is important to check-in with ourselves and set-boundaries to maintain our physical and emotional well-being. If you notice you are feeling burnt-out or distressed, it may be helpful to:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Rest your mind and body",
+          "Spend quality time with loved ones",
+          "Write a gratitude list",
+          "Enjoy time outside in fresh air",
+          "Participate in body movement",
+          "Make time for hobbies"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Lastly, it is important to remember that your worth as a human being is much more than a letter on a report card or a job title on a resume. Trying your best is good enough, and it is okay to make mistakes even when society promotes perfection."
+      },
+      {
+        "type": "link",
+        "label": "Paula Cook",
+        "href": "/en/articles"
+      },
+      {
+        "type": "link",
+        "label": "August 29, 2023",
+        "href": "/en/articles/prioritizing-self-care-as-seasons-change"
+      },
+      {
+        "type": "link",
+        "label": "Prioritizing Self-Care as Seasons Change",
+        "href": "/en/articles/prioritizing-self-care-as-seasons-change"
+      }
+    ]
+  },
+  "subtype": "article",
+  "originalPublishedAt": "2023-08-29T12:00:00.000Z",
+  "originalDateText": "August 29, 2023"
+}

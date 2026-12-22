@@ -1,0 +1,429 @@
+[
+  {
+    "sourcePath": "/",
+    "status": 301,
+    "targetPath": "/en",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/"
+  },
+  {
+    "sourcePath": "/news",
+    "status": 301,
+    "targetPath": "/en/news",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/news"
+  },
+  {
+    "sourcePath": "/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+    "status": 301,
+    "targetPath": "/en/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress"
+  },
+  {
+    "sourcePath": "/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic",
+    "status": 301,
+    "targetPath": "/en/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic"
+  },
+  {
+    "sourcePath": "/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+    "status": 301,
+    "targetPath": "/en/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care"
+  },
+  {
+    "sourcePath": "/newsletters",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters"
+  },
+  {
+    "sourcePath": "/newsletters/preparing-for-the-new-year",
+    "status": 301,
+    "targetPath": "/en/newsletters/preparing-for-the-new-year",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/preparing-for-the-new-year"
+  },
+  {
+    "sourcePath": "/newsletters/destigmatize-mental-health",
+    "status": 301,
+    "targetPath": "/en/newsletters/destigmatize-mental-health",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/destigmatize-mental-health"
+  },
+  {
+    "sourcePath": "/newsletters/coping-with-grief-during-the-holidays",
+    "status": 301,
+    "targetPath": "/en/newsletters/coping-with-grief-during-the-holidays",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/coping-with-grief-during-the-holidays"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Newsletter",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Newsletter"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Destigmatize",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Destigmatize"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Holidays",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Holidays"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Grief",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Grief"
+  },
+  {
+    "sourcePath": "/newsletters/tag/October",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/October"
+  },
+  {
+    "sourcePath": "/newsletters/tag/December",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/December"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Fund",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Fund"
+  },
+  {
+    "sourcePath": "/newsletters/tag/2022",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/2022"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Mental+Health",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Mental+Health"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Thanksgiving",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Thanksgiving"
+  },
+  {
+    "sourcePath": "/newsletters/tag/Scholarship",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/Scholarship"
+  },
+  {
+    "sourcePath": "/newsletters/tag/November",
+    "status": 301,
+    "targetPath": "/en/newsletters",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/newsletters/tag/November"
+  },
+  {
+    "sourcePath": "/articles-1",
+    "status": 301,
+    "targetPath": "/en/articles",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1"
+  },
+  {
+    "sourcePath": "/articles-1/resilience",
+    "status": 301,
+    "targetPath": "/en/articles/resilience",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/resilience"
+  },
+  {
+    "sourcePath": "/articles-1/prioritizing-self-care-as-seasons-change",
+    "status": 301,
+    "targetPath": "/en/articles/prioritizing-self-care-as-seasons-change",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/prioritizing-self-care-as-seasons-change"
+  },
+  {
+    "sourcePath": "/articles-1/shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche",
+    "status": 301,
+    "targetPath": "/en/articles/shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche"
+  },
+  {
+    "sourcePath": "/articles-1/nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times",
+    "status": 301,
+    "targetPath": "/en/articles/nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times"
+  },
+  {
+    "sourcePath": "/articles-1/the-ups-and-downs-of-accessing-awareness",
+    "status": 301,
+    "targetPath": "/en/articles/the-ups-and-downs-of-accessing-awareness",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/the-ups-and-downs-of-accessing-awareness"
+  },
+  {
+    "sourcePath": "/articles-1/tips-to-build-resilience-in-the-aftermath",
+    "status": 301,
+    "targetPath": "/en/articles/tips-to-build-resilience-in-the-aftermath",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/tips-to-build-resilience-in-the-aftermath"
+  },
+  {
+    "sourcePath": "/articles-1/how-to-cope-with-valentines-day-blues",
+    "status": 301,
+    "targetPath": "/en/articles/how-to-cope-with-valentines-day-blues",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/how-to-cope-with-valentines-day-blues"
+  },
+  {
+    "sourcePath": "/articles-1/l73i1qsipbx5e9bkixwytj8dkpvxes",
+    "status": 301,
+    "targetPath": "/en/articles/how-pelican-cove-makes-me-a-better-therapist",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/l73i1qsipbx5e9bkixwytj8dkpvxes"
+  },
+  {
+    "sourcePath": "/articles-1/preparing-for-the-new-year",
+    "status": 301,
+    "targetPath": "/en/articles/preparing-for-the-new-year",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/preparing-for-the-new-year"
+  },
+  {
+    "sourcePath": "/articles-1/destigmatize-mental-health-giving-tuesday",
+    "status": 301,
+    "targetPath": "/en/articles/destigmatize-mental-health-giving-tuesday",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/destigmatize-mental-health-giving-tuesday"
+  },
+  {
+    "sourcePath": "/articles-1/coping-with-grief-during-the-holidays",
+    "status": 301,
+    "targetPath": "/en/articles/coping-with-grief-during-the-holidays",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/coping-with-grief-during-the-holidays"
+  },
+  {
+    "sourcePath": "/articles-1/back-to-school",
+    "status": 301,
+    "targetPath": "/en/articles/back-to-school",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/back-to-school"
+  },
+  {
+    "sourcePath": "/articles-1/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+    "status": 301,
+    "targetPath": "/en/articles/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/articles-1/what-is-play-therapy-and-how-is-that-different-from-just-playing"
+  },
+  {
+    "sourcePath": "/donate",
+    "status": 301,
+    "targetPath": "/en/donate",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/donate"
+  },
+  {
+    "sourcePath": "/contact",
+    "status": 301,
+    "targetPath": "/en/contact",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/contact"
+  },
+  {
+    "sourcePath": "/our-team",
+    "status": 301,
+    "targetPath": "/en/team",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/our-team"
+  },
+  {
+    "sourcePath": "/foundermessage",
+    "status": 301,
+    "targetPath": "/en/founder-message",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/foundermessage"
+  },
+  {
+    "sourcePath": "/room-dedications",
+    "status": 301,
+    "targetPath": "/en/room-dedications",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/room-dedications"
+  },
+  {
+    "sourcePath": "/sponsors",
+    "status": 301,
+    "targetPath": "/en/events/sponsorship-history",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/sponsors"
+  },
+  {
+    "sourcePath": "/board-of-directors-1",
+    "status": 301,
+    "targetPath": "/en/board",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/board-of-directors-1"
+  },
+  {
+    "sourcePath": "/events",
+    "status": 301,
+    "targetPath": "/en/events",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/events"
+  },
+  {
+    "sourcePath": "/our-partners",
+    "status": 301,
+    "targetPath": "/en/partners",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/our-partners"
+  },
+  {
+    "sourcePath": "/therapist-articles",
+    "status": 301,
+    "targetPath": "/en/articles",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/therapist-articles"
+  },
+  {
+    "sourcePath": "/crisis-resources",
+    "status": 301,
+    "targetPath": "/en/crisis-resources",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/crisis-resources"
+  },
+  {
+    "sourcePath": "/home-1",
+    "status": 301,
+    "targetPath": "/en",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/home-1"
+  },
+  {
+    "sourcePath": "/about-1",
+    "status": 301,
+    "targetPath": "/en/about",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/about-1"
+  },
+  {
+    "sourcePath": "/get-involved-1",
+    "status": 301,
+    "targetPath": "/en/get-involved",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/get-involved-1"
+  },
+  {
+    "sourcePath": "/scholarships",
+    "status": 410,
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate.",
+    "sourceUrl": "https://www.pelicancove.org/scholarships"
+  },
+  {
+    "sourcePath": "/richard-labrie-together-we-heal",
+    "status": 301,
+    "targetPath": "/en/together-we-heal",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/richard-labrie-together-we-heal"
+  },
+  {
+    "sourcePath": "/workshops",
+    "status": 301,
+    "targetPath": "/en/workshops",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/workshops"
+  },
+  {
+    "sourcePath": "/mental-health-msg-miss-utah",
+    "status": 301,
+    "targetPath": "/en/miss-utah-usa",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/mental-health-msg-miss-utah"
+  },
+  {
+    "sourcePath": "/home-alt-bedford",
+    "status": 410,
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate.",
+    "sourceUrl": "https://www.pelicancove.org/home-alt-bedford"
+  },
+  {
+    "sourcePath": "/5-year-event-payment",
+    "status": 301,
+    "targetPath": "/en/events/five-year-celebration",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/5-year-event-payment"
+  },
+  {
+    "sourcePath": "/5-year-event-sponsorship",
+    "status": 301,
+    "targetPath": "/en/events/five-year-sponsorship",
+    "reason": "Preserve substantive public source content; expired controls removed.",
+    "sourceUrl": "https://www.pelicancove.org/5-year-event-sponsorship"
+  },
+  {
+    "sourcePath": "/home-copy",
+    "status": 301,
+    "targetPath": "/en",
+    "reason": "Merge duplicate page or thin tag archive into canonical equivalent.",
+    "sourceUrl": "https://www.pelicancove.org/home-copy"
+  },
+  {
+    "sourcePath": "/artwine",
+    "status": 410,
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate.",
+    "sourceUrl": "https://www.pelicancove.org/artwine"
+  },
+  {
+    "sourcePath": "/new-products-1",
+    "status": 410,
+    "targetPath": null,
+    "reason": "Retire empty or template shell; scholarship explanation retained in donate.",
+    "sourceUrl": "https://www.pelicancove.org/new-products-1"
+  },
+  {
+    "sourcePath": "/hear-from-our-therapists",
+    "status": 301,
+    "targetPath": "/en/team",
+    "reason": "Repair observed broken internal link; not a sitemap entry.",
+    "sourceUrl": "https://www.pelicancove.org/hear-from-our-therapists"
+  },
+  {
+    "sourcePath": "/take-action",
+    "status": 301,
+    "targetPath": "/en/get-involved",
+    "reason": "Repair observed broken internal link; not a sitemap entry.",
+    "sourceUrl": "https://www.pelicancove.org/take-action"
+  }
+]

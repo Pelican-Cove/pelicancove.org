@@ -1,0 +1,43 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/contact",
+  "sourceHash": "a57e1e411c475c2d266a4d6ecd793e8302462a6f237fb14f90417c331342e25d",
+  "entityKey": "contact",
+  "payload": {
+    "kind": "page",
+    "title": "Contact",
+    "slug": "contact",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "We’re Here For You"
+      },
+      {
+        "type": "paragraph",
+        "text": "We invite you to contact us for an initial session."
+      },
+      {
+        "type": "paragraph",
+        "text": "Please be advised that email is not a secure form of communication.  We gently discourage you from including any clinical or confidential information, such as your social security number, in your emails to us.  Once we receive your email, we will call you, unless you specifically request that we email you back or if we cannot reach you by phone.  Email is also not a way for you to communicate any emergent information.  If you have a clinical emergency, please proceed to the nearest emergency room or call 911."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pelican Cove Counseling Centers"
+      },
+      {
+        "type": "paragraph",
+        "text": "240 S. Garfield Ave #201Alhambra, CA 91801(626)-214-8590"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Email"
+      },
+      {
+        "type": "paragraph",
+        "text": "Therapy Informationcontact@pelicancove.org"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+  "sourceHash": "30c06583ae1bab465799bbcb3d27c8d07cbbb739146ee5e13c287c06325fe2f0",
+  "entityKey": "news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+  "payload": {
+    "kind": "post",
+    "title": "Meaningful Mindfulness - Local non-profit Pelican Cove Counseling Center seeks to provide personal, accessible and affordable mental health care",
+    "slug": "news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Created with the importance of mental health awareness in mind, Pelican Cove Counseling Center (PCCC) is a locally founded non-profit that seeks to provide accessible and meaningful counseling and therapy, without the limitations of financial restrictions. Inspired by a passion for helping others, as well as the memory of Monroe’s beloved husband and colleague, PCCC was founded."
+      },
+      {
+        "type": "paragraph",
+        "text": "READ MORE"
+      },
+      {
+        "type": "paragraph",
+        "text": "Source:https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/"
+      },
+      {
+        "type": "link",
+        "label": "Guest User",
+        "href": "/en/news"
+      },
+      {
+        "type": "link",
+        "label": "January 9, 2020",
+        "href": "/en/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care"
+      },
+      {
+        "type": "link",
+        "label": "Meaningful Mindfulness - Local non-profit Pelican Cove Counseling Center seeks to provide personal, accessible and affordable mental health care",
+        "href": "/en/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care"
+      },
+      {
+        "type": "link",
+        "label": "READ MORE",
+        "href": "https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/"
+      },
+      {
+        "type": "link",
+        "label": "https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/",
+        "href": "https://terranealife.com/local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care/"
+      }
+    ]
+  },
+  "subtype": "news",
+  "originalPublishedAt": "2020-01-09T12:00:00.000Z",
+  "originalDateText": "January 9, 2020"
+}

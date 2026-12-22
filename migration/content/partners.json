@@ -1,0 +1,91 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/our-partners",
+  "sourceHash": "1d5b96557531eba613253b227469911a10550111be070f247570a96081c01e57",
+  "entityKey": "partners",
+  "payload": {
+    "kind": "page",
+    "title": "Our Partners",
+    "slug": "partners",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "image",
+        "mediaId": "b47db77c-5db8-4e16-ae12-e129bac810cd",
+        "alt": "Garvey School District logo with horse-and-rider emblem."
+      },
+      {
+        "type": "paragraph",
+        "text": "GARVEY SCHOOL DISTRICT"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mission: “The students of the Garvey School District will learn academic skills, moral and ethical values and a respect for diversity that will enable them to be life-long learners and productive members of a global society.”"
+      },
+      {
+        "type": "paragraph",
+        "text": "Garvey School District plans events for parents to help them gain new skills, tools, and resources to help their children thrive in school and beyond. They host a Parent Symposium and other workshops every year for parents, offering psychodynamic approaches to guide them in helping their child(ren) succeed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Learn more: Garvey School District"
+      },
+      {
+        "type": "image",
+        "mediaId": "567cf56f-73b3-4c07-a005-9c2a5053a729",
+        "alt": "Pasadena City College logo with a red building icon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pasadena City College"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mission: “Pasadena City College is an equity-minded learning community dedicated to enriching students’ academic, personal, and professional lives through an array of degree and certificate programs, campus engagement, and customized student support.”"
+      },
+      {
+        "type": "paragraph",
+        "text": "PCC was founded in 1924 as one of the earliest junior colleges in the Southwest United States. Academic programs that encompass degrees, transfer programs, and certificates are offered to 20,000+ students each semester."
+      },
+      {
+        "type": "paragraph",
+        "text": "Learn more: Pasadena City College"
+      },
+      {
+        "type": "image",
+        "mediaId": "20ca2f8f-73ce-4a3c-a1b3-d27a8a202b5b",
+        "alt": "Young Eisner Scholars logo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Young Eisner Scholars"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mission: “YES identifies promising students from underserved communities and equips them with the resources, support, and academic skills required for success through high school, college, and career.”"
+      },
+      {
+        "type": "paragraph",
+        "text": "Young Eisner Scholars began in 1998 and became a stand-alone non-profit organization in 2010. YES has expanded nationwide, providing financial and social assistance to youth scholars around the country, in addition to educational enrichment."
+      },
+      {
+        "type": "paragraph",
+        "text": "Learn more: Young Eisner Scholars"
+      },
+      {
+        "type": "link",
+        "label": "Garvey School District",
+        "href": "https://www.garvey.k12.ca.us/80326_1"
+      },
+      {
+        "type": "link",
+        "label": "Pasadena City College",
+        "href": "https://pasadena.edu/"
+      },
+      {
+        "type": "link",
+        "label": "Young Eisner Scholars",
+        "href": "https://www.yesscholars.org/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "sourceUrl": "https://www.pelicancove.org/about-1",
+    "record": "about.json",
+    "textBlockCount": 21,
+    "textSha256": "cb735154300407c5e9ac87a025184a461726d478ffefc3a8820496a410cb5bc5",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/back-to-school",
+    "record": "articles--back-to-school.json",
+    "textBlockCount": 11,
+    "textSha256": "81ae34af9b496f539c46a80041567b140300e59a1c50ef652c25c149f9fced5e",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/coping-with-grief-during-the-holidays",
+    "record": "articles--coping-with-grief-during-the-holidays.json",
+    "textBlockCount": 7,
+    "textSha256": "76e10bd21059f9d5001e755b01d98d9e1b43907e107e0190b91e78a2fbda0197",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/destigmatize-mental-health-giving-tuesday",
+    "record": "articles--destigmatize-mental-health-giving-tuesday.json",
+    "textBlockCount": 10,
+    "textSha256": "80f38e126276d99871f524a9b53d2b6c2382fc9c427446ce62f4c134f33bd520",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/l73i1qsipbx5e9bkixwytj8dkpvxes",
+    "record": "articles--how-pelican-cove-makes-me-a-better-therapist.json",
+    "textBlockCount": 17,
+    "textSha256": "6dafb74983f66c2699d232a1dc973d0e729154bd9a82e9c97e39bd618a80a4c4",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/how-to-cope-with-valentines-day-blues",
+    "record": "articles--how-to-cope-with-valentines-day-blues.json",
+    "textBlockCount": 6,
+    "textSha256": "2a582c189f658f7f1112fa1ad303c3ce33fb8fd097d905cda9bd02b0cc17db92",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times",
+    "record": "articles--nurturing-personal-harmony-and-empowering-lgbtq-individuals-in-challenging-times.json",
+    "textBlockCount": 13,
+    "textSha256": "08d1918078d406c71b957f6d5e2566615b9cbb495bd97050d6fbbc429830a557",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/preparing-for-the-new-year",
+    "record": "articles--preparing-for-the-new-year.json",
+    "textBlockCount": 7,
+    "textSha256": "ebfc017ae23c6c08aa26be0dbc22f1e1b76f80e155254c5bd4ac1cb1727f14fe",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/prioritizing-self-care-as-seasons-change",
+    "record": "articles--prioritizing-self-care-as-seasons-change.json",
+    "textBlockCount": 8,
+    "textSha256": "32ca8b0345c9c4f8ad5cccbcaa557dc0f533e1bfc07e95f5109ac2436785540d",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/resilience",
+    "record": "articles--resilience.json",
+    "textBlockCount": 2,
+    "textSha256": "058c6aa298ecbf23951bfb270381ff8c40a8c331df14e156f50252c08073ac5a",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche",
+    "record": "articles--shame-everyone-needs-to-feel-a-sense-of-shame-but-no-one-needs-to-feel-ashamed-nietzche.json",
+    "textBlockCount": 5,
+    "textSha256": "61da3c220deab2b3a02812e72f9ed6d88252442683921ccdcba57e19df96a553",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/the-ups-and-downs-of-accessing-awareness",
+    "record": "articles--the-ups-and-downs-of-accessing-awareness.json",
+    "textBlockCount": 11,
+    "textSha256": "2cde2c128bc19ca093d5db2c864a467341dc4fc46a7e7fed4a64d8a2a77cbc41",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/tips-to-build-resilience-in-the-aftermath",
+    "record": "articles--tips-to-build-resilience-in-the-aftermath.json",
+    "textBlockCount": 7,
+    "textSha256": "1be035142341e87570fc547d9ee5a1787dd094594b41a82b6e6ee6390336579d",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1/what-is-play-therapy-and-how-is-that-different-from-just-playing",
+    "record": "articles--what-is-play-therapy-and-how-is-that-different-from-just-playing.json",
+    "textBlockCount": 4,
+    "textSha256": "b8c776a4e55fcdd2cb269b797c565a6e6a8a29ca1a832a2b6ca19bd4da15cdc8",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/articles-1",
+    "record": "articles.json",
+    "textBlockCount": 44,
+    "textSha256": "fec32b1a2d8e01bc91effcc10a66fb39abf4b088282b9f8239d79e02103954f2",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/board-of-directors-1",
+    "record": "board.json",
+    "textBlockCount": 11,
+    "textSha256": "af15c9c70ebe8b7edf353352bda4d78c104285259d0c60ee49e6dc46c29c036d",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/contact",
+    "record": "contact.json",
+    "textBlockCount": 7,
+    "textSha256": "125254496291ae5d13230875159568de8cb1a37e176bf22e5eb184d1de765c57",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/crisis-resources",
+    "record": "crisis-resources.json",
+    "textBlockCount": 9,
+    "textSha256": "9863e172a3602243b9775dfbecbac69f249945ed5052efc6c6dfaced9a8c1ea7",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/donate",
+    "record": "donate.json",
+    "textBlockCount": 7,
+    "textSha256": "1bb676ae534ce9fb7861d0588b563ad989d0c7a31522ee00d9914ec43365e7c1",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/5-year-event-payment",
+    "record": "events--five-year-celebration.json",
+    "textBlockCount": 12,
+    "textSha256": "4cad836c1158e2a931b778e9d0aa5d52045d9860d06ab9f2a5b2d654da3cbd58",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/5-year-event-sponsorship",
+    "record": "events--five-year-sponsorship.json",
+    "textBlockCount": 13,
+    "textSha256": "0c35c8d358fc817614e89217f4e1d7336083193494596acf29850f36582e83e6",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/sponsors",
+    "record": "events--sponsorship-history.json",
+    "textBlockCount": 15,
+    "textSha256": "f438dc354da4c4606d3f26e58c83285b990d1e4583ca0b0b0eec5e64da4a24b9",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/events",
+    "record": "events.json",
+    "textBlockCount": 52,
+    "textSha256": "c252fa5b2fed32a6a8aa0da50dedc51df51f8b64e5500057cc544a72479ab14a",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/foundermessage",
+    "record": "founder-message.json",
+    "textBlockCount": 8,
+    "textSha256": "f35ec9f6acd1e1351afe6b987dc3e13228a44d47ee4061cda6d26971305b51af",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/get-involved-1",
+    "record": "get-involved.json",
+    "textBlockCount": 7,
+    "textSha256": "cae72a1304a54dd88ae2a8d5144247bff57d6f62b7056bcb37e5b45ac91beeeb",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/",
+    "record": "home.json",
+    "textBlockCount": 19,
+    "textSha256": "542713e23dc7b72b5c5d721c946efd9db6736a9020aec388eb75abdcb3e95718",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/mental-health-msg-miss-utah",
+    "record": "miss-utah-usa.json",
+    "textBlockCount": 2,
+    "textSha256": "33eb3d652d42ac70c2e62652cda75f5731982f8c75c1879fd4325633bbc915cc",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news/alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress",
+    "record": "news--alhambra-nonprofit-counseling-center-focuses-on-coronavirus-stress.json",
+    "textBlockCount": 3,
+    "textSha256": "decd8ed1411cccb9665c6a6205f1ce7080d213269686dd784f722cdd283fb215",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news/local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic",
+    "record": "news--local-low-cost-resources-mental-health-services-and-free-virtual-employment-rights-clinic.json",
+    "textBlockCount": 4,
+    "textSha256": "9f8fa0c2f63c024809c744b6f116233b925a15e199f3d88b0d2091e1fa9361da",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news/meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care",
+    "record": "news--meaningful-mindfulness-local-non-profit-pelican-cove-counseling-center-seeks-to-provide-personal-accessible-and-affordable-mental-health-care.json",
+    "textBlockCount": 3,
+    "textSha256": "d1323ff4b2cf905c7949a40c57afbed387b573cd755d3dbc69b3ca8cf5baba57",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/news",
+    "record": "news.json",
+    "textBlockCount": 13,
+    "textSha256": "8b389668f005b10e382363bf3c38f53042f39ae3184117090bcd24290208bb90",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/coping-with-grief-during-the-holidays",
+    "record": "newsletters--coping-with-grief-during-the-holidays.json",
+    "textBlockCount": 12,
+    "textSha256": "0312449e698116cba273bd4fe77c077dbacc86519acc8397d3a1f5ba60930eeb",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/destigmatize-mental-health",
+    "record": "newsletters--destigmatize-mental-health.json",
+    "textBlockCount": 11,
+    "textSha256": "81738749eeecde9123fa65d84287a0a4e36b44ff27eb31a760ce36dccac036b2",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters/preparing-for-the-new-year",
+    "record": "newsletters--preparing-for-the-new-year.json",
+    "textBlockCount": 13,
+    "textSha256": "cf20bcb1f50a79d44c05290bd45824c35c0c9f590bf93bc3078de1eba1c9b524",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/newsletters",
+    "record": "newsletters.json",
+    "textBlockCount": 14,
+    "textSha256": "cd9a169fee0cc86752ae24d1a007cb6f2a1b09e5c45cbdb4a370b6652bc2db64",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/our-partners",
+    "record": "partners.json",
+    "textBlockCount": 12,
+    "textSha256": "f50655b108eac8d647fbbd469f6f9aacda204f28a80dd799e42260bb3c2c31f3",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/room-dedications",
+    "record": "room-dedications.json",
+    "textBlockCount": 7,
+    "textSha256": "4f5c4f5fb52ae47f770f99bf399b35ea517c57a3e4c477f429395273b3557a53",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/our-team",
+    "record": "team.json",
+    "textBlockCount": 62,
+    "textSha256": "4ba12786e686570b6080d4a0e5f86ad04e26ae4e48177d1562f3accef68bcda7",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/richard-labrie-together-we-heal",
+    "record": "together-we-heal.json",
+    "textBlockCount": 44,
+    "textSha256": "fbf57d0346b7853bf73e518e58e4756bcb8d9853276f37bf5ac564f5a0609342",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  },
+  {
+    "sourceUrl": "https://www.pelicancove.org/workshops",
+    "record": "workshops.json",
+    "textBlockCount": 28,
+    "textSha256": "2d2472d597bc1cacaee6944c76799f8c9e37a1c9fa68c6c82dfc86e688711cf8",
+    "review": "Source HTML read-only reconciliation; whitespace within original paragraphs preserved. Navigation/forms excluded; source link labels retained separately."
+  }
+]

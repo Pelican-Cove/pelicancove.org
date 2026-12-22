@@ -1,0 +1,171 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/workshops",
+  "sourceHash": "208f492f276305455cf14a3d92c6b6121a2a5a60ddf0373dcba424edd7bb5f40",
+  "entityKey": "workshops",
+  "payload": {
+    "kind": "page",
+    "title": "Workshops",
+    "slug": "workshops",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "WORKSHOPS"
+      },
+      {
+        "type": "image",
+        "mediaId": "0aec5fdb-3db2-4ac4-a5c9-ae04dce7b2e0",
+        "alt": "Three columns of workshop information on a white background."
+      },
+      {
+        "type": "paragraph",
+        "text": "PARENTING WORKSHOPS"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Inner Life of Parenting"
+      },
+      {
+        "type": "paragraph",
+        "text": "You'll leave with a mindfulness practice you can return to daily and a new lens for understanding your emotional responses as a parent not as flaws, but as information."
+      },
+      {
+        "type": "paragraph",
+        "text": "Parenting from the Inside Out"
+      },
+      {
+        "type": "paragraph",
+        "text": "You'll gain clarity on the unspoken stories from your own upbringing that may be running your reactions, and take home a reflection practice to keep that awareness alive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Breaking Cycles, Building Connection"
+      },
+      {
+        "type": "paragraph",
+        "text": "You'll leave with a mindfulness-based tool for catching your triggers before they escalate, and a clearer sense of the family culture you actually want to build."
+      },
+      {
+        "type": "paragraph",
+        "text": "MINDFULNESS & WELLNESS"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mindfulness & Cultivating Self-Compassion"
+      },
+      {
+        "type": "paragraph",
+        "text": "You'll leave with a set of guided practices you can use on your own and a deeper understanding of why self-compassion is not self-indulgence,  it's the foundation of resilience."
+      },
+      {
+        "type": "paragraph",
+        "text": "Own It! Yoga & Mindfulness"
+      },
+      {
+        "type": "paragraph",
+        "text": "You'll reconnect your body and mind through movement and breathwork, leaving with simple practices you can integrate into even the busiest days."
+      },
+      {
+        "type": "paragraph",
+        "text": "PERSONAL GROWTH & IDENTITY"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nonviolent Communication (NVC)"
+      },
+      {
+        "type": "paragraph",
+        "text": "You'll practice the four-step NVC process and leave with language you can use immediately at home, at work, and anywhere conflict or disconnection shows up."
+      },
+      {
+        "type": "paragraph",
+        "text": "Self-Identity, Multiple Intelligences & Goal Setting"
+      },
+      {
+        "type": "paragraph",
+        "text": "You'll walk away with a clearer picture of your own strengths and a personally meaningful goal, one anchored to who you actually are, not who you think you should be."
+      },
+      {
+        "type": "paragraph",
+        "text": "Life Tradeoff Game (Values Clarification)"
+      },
+      {
+        "type": "paragraph",
+        "text": "This interactive exercise surfaces what you actually value versus what you think you should value giving you something concrete to think about when making decisions that matter."
+      },
+      {
+        "type": "paragraph",
+        "text": "WAYS TO ENGAGE"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lunch & Learn"
+      },
+      {
+        "type": "paragraph",
+        "text": "A free, low-commitment intro session. A great way to experience our approach and a chance for your team to learn about the broader support resources we offer."
+      },
+      {
+        "type": "paragraph",
+        "text": "Single Workshop"
+      },
+      {
+        "type": "paragraph",
+        "text": "A structured, skill-focused session from our workshop menu, tailored to your audience and goals."
+      },
+      {
+        "type": "paragraph",
+        "text": "Series / Partnership"
+      },
+      {
+        "type": "paragraph",
+        "text": "Multi-session programming or an ongoing community partnership. Custom topics available. We can build workshops around your specific needs."
+      },
+      {
+        "type": "paragraph",
+        "text": "Interested in booking a workshop? Contact our Executive Director, Alison Eder, at aeder@pelicancove.org for further details."
+      },
+      {
+        "type": "image",
+        "mediaId": "1f1fc555-0b8e-4c59-a454-49b0acc82832",
+        "alt": "Wall display of colorful children's drawings and paintings."
+      },
+      {
+        "type": "image",
+        "mediaId": "df297cd9-b6ee-4bb3-ad0a-88f85a66b3d9",
+        "alt": "People seated around a conference table in a bright room."
+      },
+      {
+        "type": "image",
+        "mediaId": "ce6296e5-af9e-4927-a658-2116d6d8ab9a",
+        "alt": "People stretching forward on yoga mats on a wooden floor."
+      },
+      {
+        "type": "image",
+        "mediaId": "77ebaf22-24cb-44ce-a14a-19a8761548c3",
+        "alt": "Open sketchbook with colorful patterns and markers."
+      },
+      {
+        "type": "image",
+        "mediaId": "30542213-4ce9-4fa2-a22c-da7fdf1feee9",
+        "alt": "Hands threading blue yarn through a cardboard heart."
+      },
+      {
+        "type": "image",
+        "mediaId": "355e7aea-ded3-4456-a17b-48bd876b7274",
+        "alt": "Open blank notebook with a pen on a table."
+      },
+      {
+        "type": "image",
+        "mediaId": "19e93d6c-664f-4071-ae53-06cb688858fd",
+        "alt": "Geometric paper collage with red shapes and text scraps."
+      },
+      {
+        "type": "image",
+        "mediaId": "e8880a38-e67c-4b36-a841-284e218c0885",
+        "alt": "Man holding a plank position on a yoga mat."
+      }
+    ]
+  }
+}

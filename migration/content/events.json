@@ -1,0 +1,558 @@
+{
+  "sourceUrl": "https://www.pelicancove.org/events",
+  "sourceHash": "202d050dc48db390a273ff7b659e1399b62955fe75cb93de7645cfc4825aeefb",
+  "entityKey": "events",
+  "payload": {
+    "kind": "page",
+    "title": "EVENTS",
+    "slug": "events",
+    "visibility": "public",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2026 EVENTS"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "eabcf62f-60b2-431e-a9f6-0b0976b70e69",
+            "alt": "A Night in the Secret Garden event flyer for September 26, 2026."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A Night in the secret garden: pelican cove fall fundraiser"
+      },
+      {
+        "type": "paragraph",
+        "text": "An evening of beauty, celebration, and community in support of Pelican Cove Counseling Center."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "6f2710f8-deb2-485e-a34e-56ca9b4f6c8e",
+            "alt": "Marathon in May for Mental Health flyer with a beach runner."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Marathon in May for Mental Health"
+      },
+      {
+        "type": "paragraph",
+        "text": "Run, walk, hike a Marathon in May (26.2 miles) for Mental Health."
+      },
+      {
+        "type": "paragraph",
+        "text": "May  is Mental Health Month—a perfect time to show your support for mental  health for all. Get outside, get moving, and help raise awareness and  funding for accessible therapy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pelican Cove Counseling Center invites you to participate in our annual Marathon in May for Mental Health. This unique event challenges participants to complete 26.2 miles over 31 days, promoting physical wellness while supporting vital mental health services in our community."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our goal is to raise $10,000 to  support Pelican Cove Counseling Centers’ mission of providing low-cost,  high-quality mental health care and training the next generation of  therapists."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2025 EVENTS"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "2fc5439f-9391-4064-af96-66b21f21bb0b",
+            "alt": "Community event flyer with circular photographs and Join Us text."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Collage Art • Sound Bath • Light Immersion"
+      },
+      {
+        "type": "paragraph",
+        "text": "A guided sound meditation and intuitive art experience designed to quiet the mind, awaken creativity and deepen connection."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "f57c82e5-dac3-4032-a075-5d4dd163389c",
+            "alt": "Five Years of Healing event flyer dated October 11, 2025."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Join us for an evening of gratitude, reflection, and hope along with a dose of FUN!"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pelican Cove Counseling Center has been honored to walk alongside individuals on their journeys toward healing and wholeness. As a nonprofit, we are dedicated to making therapy accessible to those who need it most—especially low-income individuals seeking quality, long-term care."
+      },
+      {
+        "type": "paragraph",
+        "text": "Yummy bites, craft cocktails & mocktails."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "a3d7ce13-aa7d-4b4a-a5af-2220adf2403b",
+            "alt": "Run, Heal, Thrive; Walk, Heal, Thrive; Hike, Heal, Thrive graphic."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Marathon in May for Mental Health"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2024 EVENTS"
+      },
+      {
+        "type": "paragraph",
+        "text": "Proceeds from the events will go towards funding Pelican Cove’s broader mission of making long term"
+      },
+      {
+        "type": "paragraph",
+        "text": "psychological therapy financially accessible to all."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "0f7f0522-011c-4148-a040-ddfafb11b242",
+            "alt": "Games, Glitz and Giving Back event flyer."
+          },
+          {
+            "mediaId": "a6d2a3ed-319d-46bf-a44e-a0962bcc04c1",
+            "alt": "White and pink flowers in a glass vase on an outdoor table."
+          },
+          {
+            "mediaId": "eb929721-4f77-43ea-afb2-b642e59fe29d",
+            "alt": "Evening gathering on a lawn under string lights."
+          },
+          {
+            "mediaId": "0a80e7d1-c119-4f21-a4f3-139cd6955417",
+            "alt": "Three people standing together outdoors."
+          },
+          {
+            "mediaId": "1ea73e6a-531f-427f-ae4a-7fb011569313",
+            "alt": "Eight people in evening attire standing on a lawn at night."
+          },
+          {
+            "mediaId": "9e76ef82-6c71-418a-ab00-d932e726f19c",
+            "alt": "Champagne glasses on a pink patterned table."
+          },
+          {
+            "mediaId": "dc6fbf8d-f467-4216-ad52-f48beedee503",
+            "alt": "Three people near a balloon arch, one holding a microphone."
+          },
+          {
+            "mediaId": "ddc69de6-bf6b-40a7-a64a-67a5a1423c9e",
+            "alt": "Metal bucket with chilled beverage cans and wine bottles."
+          },
+          {
+            "mediaId": "86a00d30-ad91-4289-afc1-f0a4f70e88a8",
+            "alt": "Free Community Wellness Day flyer for August 10 at 240 S. Garfield Avenue."
+          },
+          {
+            "mediaId": "f403a002-fec7-4fc9-ae5f-94f7fed92046",
+            "alt": "Apples and oranges beside a printed flyer."
+          },
+          {
+            "mediaId": "d3ae86bd-7cfe-4d28-af88-6f42b2447c48",
+            "alt": "Sound Bath and Meditation graphic with a singing bowl."
+          },
+          {
+            "mediaId": "bcc12173-2426-429d-a724-c4e5452f08c1",
+            "alt": "People sitting on yoga mats in a room with a colorful wall mural."
+          },
+          {
+            "mediaId": "6e06d8d1-6bbe-49c2-a18a-b07988eb2bc6",
+            "alt": "Outdoor community information booth under a dark canopy."
+          },
+          {
+            "mediaId": "ffb942ab-f9d8-41e9-a367-bfb50a914691",
+            "alt": "Right at Home booth with a prize wheel."
+          },
+          {
+            "mediaId": "e11378e8-a73a-41b8-a0f9-2aaaf78bc147",
+            "alt": "WelbeHealth booth staffed by two people in purple shirts."
+          },
+          {
+            "mediaId": "5be8e695-47e4-4bc4-ac1e-59be049634a8",
+            "alt": "Community information booth with flyers on a white table."
+          },
+          {
+            "mediaId": "baf4d336-982d-4e51-a468-de8bc6ceb77f",
+            "alt": "Two people talking at a booth under a blue tent."
+          },
+          {
+            "mediaId": "7696f88c-eaeb-4197-a388-d06f92e0546d",
+            "alt": "Two people at a purple-draped booth with a prize wheel."
+          },
+          {
+            "mediaId": "31b063a2-068d-4839-a1d4-e99747d1196c",
+            "alt": "Person staffing an information booth under a blue tent."
+          },
+          {
+            "mediaId": "3c1b16ec-c31c-4468-a96d-e4c5a625c56a",
+            "alt": "People gathered at an Options for Learning booth."
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "6bf5daef-0013-4626-ae28-2e53aea988d2",
+            "alt": "Group seated on yoga mats and cushions indoors."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Great day filled with community and wellness!  Thank you to all our vendors for making the first Wellness Day a success!"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "ded25a5d-5b89-4f8e-a76b-5b4d575f9eb0",
+            "alt": "Marathon in May for Mental Health banner with a runner silhouette."
+          },
+          {
+            "mediaId": "2c26b11c-8ba5-4a91-ab08-84c63ee855af",
+            "alt": "Large group in white shirts posing outdoors."
+          },
+          {
+            "mediaId": "534dd67a-2649-4cd7-a3a8-25d2c2f62069",
+            "alt": "Collage of outdoor walking groups and participants."
+          },
+          {
+            "mediaId": "fbca75a7-59f3-4fc6-a8aa-26b2f0381b39",
+            "alt": "Let's Bake Bread Together banner."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Saturday, April 6th, we gathered at Fiore Market Cafe in South Pasadena."
+      },
+      {
+        "type": "paragraph",
+        "text": "The evening was a unique experience, combining the art of bread baking and sampling of delicious wines & creations from the Fiore Market Cafe kitchen. The goal is to bring our community together, have fun, and contribute to the wellbeing of those in need…mission accomplished! A portion of the ticket sales along with any additional donations directly benefit our local mental health nonprofit, Pelican Cove Counseling Center."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "f5d55d5b-14eb-4354-a698-b0b9a3e5478f",
+            "alt": "People shaping bread dough on an outdoor table."
+          },
+          {
+            "mediaId": "ac548000-129e-474a-aed3-170bc5206d02",
+            "alt": "Outdoor table with snacks and drinks on a red patterned cloth."
+          },
+          {
+            "mediaId": "0b6b7d1c-fdf6-4190-ac23-b3dcdf5d150c",
+            "alt": "Ribbon-wrapped gift boxes beside a bread-making flyer."
+          },
+          {
+            "mediaId": "6987dc2d-8108-46e5-a357-225c803446a9",
+            "alt": "Three people smiling outdoors under string lights."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2023 EVENTS"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "e78ff634-bb6b-4f36-aa53-e683af9ac2d7",
+            "alt": "Alter-Ego Party banner with colorful geometric shapes."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "What a wonderful evening! Our Alter-Ego Party was full of creativity, community and cheer. On behalf of our clients and therapist trainees, we thank our wonderful community of supporters. We couldn’t do this without you."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "cd062bf6-0865-4c16-aad0-7c0e3b1bf113",
+            "alt": "Two people in costumes on a lawn at night."
+          },
+          {
+            "mediaId": "b5d25163-67c8-4e0f-ad60-306c73e3c80e",
+            "alt": "Instant photographs scattered on a patterned tablecloth."
+          },
+          {
+            "mediaId": "2522f02b-98ee-4110-a223-8a1aaab0373c",
+            "alt": "Seven women posing together indoors."
+          },
+          {
+            "mediaId": "d3a7be80-fbc3-425e-a949-e43f7ce57716",
+            "alt": "Charcuterie board with meats, cheeses, grapes and crackers."
+          },
+          {
+            "mediaId": "ef4dbc95-8739-46ba-a5a7-faf972b3c7b6",
+            "alt": "Nighttime gathering with round tables and string lights."
+          },
+          {
+            "mediaId": "676229dd-6015-4a71-abb0-2cae706e6768",
+            "alt": "Outdoor table with food platters and a floral vase."
+          },
+          {
+            "mediaId": "92e5a501-563d-4f38-aea4-bac87c1698e4",
+            "alt": "Tiered tray of cookies beside wine bottles."
+          },
+          {
+            "mediaId": "d5fc9ece-451a-4c87-a3ae-e3bf9df4e066",
+            "alt": "Three people in costumes indoors, including a lab coat and blue wig."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Virtual Wellness Workshop"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "4c0b59b3-a2ea-490e-a2f7-d77b419a6b7b",
+            "alt": "Wellness flyer with two portraits and biography text."
+          },
+          {
+            "mediaId": "15199e3a-1331-4653-a0cd-d75c847089c2",
+            "alt": "Thank You for Your Support and Hike-Heal-Thrive banner."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Hike . Heal . Thrive was a success with 90 participants! Thank you to everyone who supported and joined us. It was a morning filled with joy, connection, and a shared commitment to promoting well-being. A special thank you to Crossroads Institute for sponsoring the event."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Together, we raised $16,962!"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "b10ac61c-383d-4db0-af42-e1878a93cf2d",
+            "alt": "Seven people behind an orange Pelican Cove table outdoors."
+          },
+          {
+            "mediaId": "c8b64914-f8dc-4604-af28-b253c62adb90",
+            "alt": "Group of people and dogs on grass beside a white fence."
+          },
+          {
+            "mediaId": "f305a73e-c1ab-4e07-a560-c81adffd6b7b",
+            "alt": "Five people smiling on an outdoor trail with hills behind."
+          },
+          {
+            "mediaId": "d328703e-7880-48e5-ab1b-96c8eafb52ad",
+            "alt": "Two dogs sitting inside an open pet carrier."
+          },
+          {
+            "mediaId": "fff322c7-9154-4e4e-a876-35ebf5015f10",
+            "alt": "Two people standing on grass, one holding a colorful kite or bag."
+          },
+          {
+            "mediaId": "ea7f51e2-e73c-423a-a249-c71b53c48350",
+            "alt": "Five people standing near outdoor picnic tables and balloons."
+          },
+          {
+            "mediaId": "7fc053ea-5019-4e92-a58b-1099e659e81c",
+            "alt": "People around an orange table with green and orange balloons in a park."
+          },
+          {
+            "mediaId": "ffb3e5f5-c5e4-4be5-aae5-88ae03e18259",
+            "alt": "Two people behind a Pelican Cove table outdoors."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Together We Heal"
+      },
+      {
+        "type": "paragraph",
+        "text": "When: Saturday, March 25th, 10am - 12pm"
+      },
+      {
+        "type": "paragraph",
+        "text": "Where: Pelican Cove Counseling Center - Parking Lot and Community Room"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pelican Cove Counseling Center and LACPA Disaster Response Committee are hosting an event to offer support to the victims, their families and friends, and the community at large in response to the recent Monterey Park shooting."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hear from our guest speaker Richard LaBrie, PsyD, and participate in a community healing art project lead by Paula Cook, PCCC Executive Director. We will have tents, tables and chairs. LACPA will provide drinks and snacks. Mandarin and Cantonese translators will be on hand."
+      },
+      {
+        "type": "paragraph",
+        "text": "Learn more about LACPA."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "90bf8eec-6427-4756-a4e4-a656eaa8540b",
+            "alt": "Together We Heal event flyer with Pelican Cove and LACPA logos."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2022 EVENTS"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "59fea044-2c78-4c15-a840-bf36b1b46fdd",
+            "alt": "Art, Wine and Music banner on a blue and purple background."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Oh what a night!  The food, the music, the art, the drinks, but most of all, you made our 3rd annual ART+WINE+MUSIC event an unforgettable night.  On behalf of our clients and therapist trainees, we thank our wonderful community of supporters and volunteers.   I can’t say it enough but we really would not exist without you."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Together, we raised $45,615!"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "fdc5c11b-e24b-4f6d-a2bb-056b57bf7fd8",
+            "alt": "Person tying running shoes with Run, Heal, Thrive logo."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "we raised over"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "$13,500 for mental health in May!"
+      },
+      {
+        "type": "paragraph",
+        "text": "Thank you to all teams and participants!"
+      },
+      {
+        "type": "paragraph",
+        "text": "TEAMS:"
+      },
+      {
+        "type": "paragraph",
+        "text": "The GLEN GO GETTERS"
+      },
+      {
+        "type": "paragraph",
+        "text": "LC Hikers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Raegan’s Runners"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shin Splint Sorensons"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hair Bears!"
+      },
+      {
+        "type": "paragraph",
+        "text": "——————————————————————————-"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The GLEN GO GETTERS did it again!"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "They had the largest team (18), logged the most miles (1,414.78),"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "and raised the most money!!"
+      },
+      {
+        "type": "paragraph",
+        "text": "A special thank you to Bink Cook for being team captain of The Glen Go Getters"
+      },
+      {
+        "type": "paragraph",
+        "text": "and a shout out to Marjorie Seybold for completing the most individual miles, 252.65!"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "mediaId": "c0bce890-3355-4244-ab8e-073ceab8b428",
+            "alt": "Metal Pelican Cove Counseling Centers wall sign."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "open house"
+      },
+      {
+        "type": "paragraph",
+        "text": "Take a peak at our offices designed with the help and vision of southern California artists. Meet our founder and therapists and have a bite and beverage.  Email us at info@pelicancove.org to be added to the list."
+      },
+      {
+        "type": "link",
+        "label": "Fiore Market Cafe",
+        "href": "https://www.fiorecafe.com/"
+      },
+      {
+        "type": "link",
+        "label": "Learn more about LACPA",
+        "href": "https://www.lacpa.org/"
+      }
+    ]
+  }
+}
