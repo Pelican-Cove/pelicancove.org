@@ -33,6 +33,7 @@ export function verifyMigration(data = loadMigration()) {
  }
  for (const row of redirects) { if (row.status === 301) assert.ok(paths.has(row.targetPath)); else assert.equal(row.status, 410); }
  for (const record of records) {
+  assert.ok(!/recipient_id/i.test(JSON.stringify(record)), 'Personalised newsletter link must be cleaned before import');
   contentSchema.parse(record.payload);
   assert.ok(manifest.some(r => r.sourceUrl === record.sourceUrl && r.sourceHash === record.sourceHash));
   const visit = value => {
