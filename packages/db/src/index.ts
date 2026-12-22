@@ -1,3 +1,4 @@
+export { UsageRepository } from './usage/repository.js';
 export { createClient } from './client.js';
 export { ContentRepository } from './content/repository.js';
 export type * from './content/types.js';

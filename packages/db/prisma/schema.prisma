@@ -291,9 +291,28 @@ model AiUsage {
   currency                  String            @db.Char(3)
   pricingVersion            String            @map("pricing_version")
   reportedProviderCostMinor Int?              @map("reported_provider_cost_minor")
+  reservationKey            String?           @unique @map("reservation_key")
+  estimatedMicroUsd         BigInt            @default(0) @map("estimated_micro_usd")
+  reportedProviderMicroUsd  BigInt?           @map("reported_provider_micro_usd")
+  cacheWriteTokens          Int               @default(0) @map("cache_write_tokens")
+  cacheReadTokens           Int               @default(0) @map("cache_read_tokens")
+  createdAt                 DateTime          @default(now()) @map("created_at") @db.Timestamptz
   conversation              AdminConversation @relation(fields: [conversationId], references: [id])
 
   @@map("ai_usage")
+}
+
+model AiReservation {
+  key String @id
+  conversationId String @map("conversation_id") @db.Uuid
+  model String
+  pricingVersion String @map("pricing_version")
+  maximumMicroUsd BigInt @map("maximum_micro_usd")
+  chargeMicroUsd BigInt @map("charge_micro_usd")
+  state String @default("reserved")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz
+  expiresAt DateTime @map("expires_at") @db.Timestamptz
+  @@map("ai_reservations")
 }
 
 model Outbox {

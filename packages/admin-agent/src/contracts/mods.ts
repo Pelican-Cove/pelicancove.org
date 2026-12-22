@@ -34,4 +34,4 @@ export type ToolServices = {
  resolve(input: Target | { versionId: string } | { draftId: string }, actor: EditorActor): Promise<Resource | null>;
  mediaExists(mediaId: string, actor: EditorActor): Promise<boolean>;
  referenceExists(entityId: string, kind: 'team' | 'event', actor: EditorActor): Promise<boolean>;
-} & { [K in ToolName]: (input: ToolInputs[K], actor: EditorActor) => Promise<ToolOutputs[K]> };
+} & { [K in ToolName]: (input: ToolInputs[K], actor: EditorActor, context?: { operationKey: string }) => Promise<ToolOutputs[K]> };

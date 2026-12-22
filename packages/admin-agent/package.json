@@ -15,6 +15,8 @@
     "zod": "4.6.7"
   },
   "exports": {
+    "./server": { "types": "./dist/provider/anthropic.d.ts", "import": "./dist/provider/anthropic.js" },
+    "./pricing": { "types": "./dist/provider/pricing.d.ts", "import": "./dist/provider/pricing.js" },
     "./contracts": { "types": "./dist/contracts/content.d.ts", "import": "./dist/contracts/content.js" },
     ".": {
       "types": "./dist/index.d.ts",
