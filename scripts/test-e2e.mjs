@@ -9,5 +9,5 @@ await withTestDatabase(env => {
 });
 await withTestDatabase(async env => {
  await importContent(env.DATABASE_URL);
- command(['--filter', '@pelicancove/e2e', 'exec', 'playwright', 'test', '--grep', 'all 61 legacy|axe'], env);
+ command(['--filter', '@pelicancove/e2e', 'exec', 'playwright', 'test', '--grep', 'all 61 legacy|axe', '--workers', '1'], env);
 });

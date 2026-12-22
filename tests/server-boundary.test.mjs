@@ -9,3 +9,9 @@ test('client database imports are rejected', () => {
  assert.throws(() => assertServerBoundary(`'use client';\nimport { createClient } from '@pelicancove/db';`));
  for (const file of [...sources('apps/web/src'), ...sources('packages/ui/src')]) assert.doesNotThrow(() => assertServerBoundary(readFileSync(file, 'utf8')), file);
 });
+test('client components cannot import model runtime or server configuration', () => {
+ for (const file of [...sources('apps/web/src'), ...sources('packages/ui/src')]) {
+  const text = readFileSync(file, 'utf8');
+  if (/^\s*['"]use client['"]/m.test(text)) assert.doesNotMatch(text, /@anthropic-ai\/sdk|@pelicancove\/admin-agent(?:['"]|\/server)|server\/providers|ANTHROPIC_API_KEY|ADMIN_AI_/);
+ }
+});
