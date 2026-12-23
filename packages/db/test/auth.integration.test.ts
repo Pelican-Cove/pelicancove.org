@@ -31,6 +31,43 @@ it('operator CLI invites first administrator, revokes sessions and disables with
     expect(() => command(['invite', email])).toThrow(/use enable/);
     expect(await client.adminAuditLog.count({ where: { OR: [{ actorId: editor.id }, { targetId: editor.id }] } })).toBeGreaterThanOrEqual(6);
 });
+it.each(['reset', 'revoke'])('atomic signin cannot escape ordered operator %s', async (operation) => {
+    const editor = await invite();
+    const subject = randomUUID();
+    let release!: () => void;
+    let reached!: () => void;
+    const paused = new Promise<void>(resolve => { reached = resolve; });
+    const resume = new Promise<void>(resolve => { release = resolve; });
+    const gated = client.$extends({ query: { editorUser: { async update({ args, query }) {
+        const result = await query(args);
+        if (args.data.authSubject === subject) { reached(); await resume; }
+        return result;
+    } } } });
+    const signin = new AuthRepository(gated as unknown as typeof client).signIn({ email: editor.email, subject }, undefined, 'atomic', id => hashToken('atomic:' + id));
+    await paused;
+    let started!: () => void;
+    const queued = new Promise<void>(resolve => { started = resolve; });
+    const operatorClient = other.$extends({ query: { $allOperations({ args, query }) {
+        started();
+        return query(args);
+    } } });
+    const operator = new AuthRepository(operatorClient as unknown as typeof client);
+    const mutation = operation === 'reset' ? operator.resetIdentity(editor.email, 'atomic-reset') : operator.revoke(editor.id, 'atomic-revoke');
+    await queued;
+    release();
+    const session = await signin;
+    await mutation;
+    if (operation === 'reset') await auth.acceptIdentity({ email: editor.email, subject: randomUUID() }, 'replacement');
+    expect(await auth.session(session.token)).toBeNull();
+});
+it('atomic signin keeps per-editor rate limit and rolls back denied sessions', async () => {
+    const editor = await invite();
+    const identity = {email: editor.email, subject: randomUUID()};
+    const key = hashToken(randomUUID());
+    for (let index = 0; index < 20; index++) await auth.signIn(identity, undefined, 'limited', () => key);
+    await expect(auth.signIn(identity, undefined, 'limited', () => key)).rejects.toMatchObject({code: 'RATE_LIMITED'});
+    expect(await client.adminSession.count({where: {editorId: editor.id}})).toBe(20);
+});
 it('DB rejects new non-normalized invited emails', async () => {
     await expect(client.editorUser.create({ data: { email: randomUUID().toUpperCase() + '@PELICANCOVE.ORG', displayName: 'Editor', enabled: true, role: 'editor', invitedAt: new Date() } })).rejects.toThrow();
 });

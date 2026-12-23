@@ -12,6 +12,12 @@ it.each(['garbage', '203.0.113.8:80', 'unknown', ''])('rejects malformed client 
 it('rejects too few trusted hops', () => {
     expect(() => clientAddress(addressRequest('203.0.113.9'), 2)).toThrow();
 });
+it('normalizes dotted and hex IPv4-mapped clients without sharing buckets', () => {
+    const address = (value: string) => clientAddress(addressRequest(value), 1);
+    expect(address('::ffff:1.2.3.4')).toBe(address('1.2.3.4'));
+    expect(address('::ffff:102:304')).toBe(address('1.2.3.4'));
+    expect(address('::ffff:1.2.3.4')).not.toBe(address('::ffff:5.6.7.8'));
+});
 it('groups equivalent IPv6 addresses by /64', () => {
     expect(clientAddress(addressRequest('2001:db8:1234:5678::1'), 1)).toBe(clientAddress(addressRequest('2001:0db8:1234:5678:ffff::2'), 1));
 });

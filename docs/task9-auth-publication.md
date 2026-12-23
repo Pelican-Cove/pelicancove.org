@@ -194,3 +194,30 @@ import repeat-apply and standalone smoke passed. Supplemental browser and signed
 flow tests validate existing assembled behavior, not independent red-first changes.
 Owner decisions: choose audit retention; verify trusted proxy chain; schedule bounded
 cleanup; verify Google credentials before enabling production admin.
+
+## Final parent-review corrections
+
+IPv4-mapped IPv6 (both dotted and hexadecimal spelling) normalizes to plain IPv4
+before rate bucketing; ordinary IPv6 still groups by /64. Regression initially
+returned the shared zero-prefix /64 instead of 1.2.3.4, then passed.
+
+The callback now calls `AuthRepository.signIn`: identity acceptance, per-editor
+20/minute limit, old-session rotation and new-session creation share one DB
+transaction under the editor row lock. Revoke acquires the same lock; reset
+already did. Operator mutation ordered after a sign-in revokes that sign-in's
+session, including after a replacement account subsequently binds. PostgreSQL
+tests use awaited query barriers, not sleeps, to pause identity update while
+reset/revoke begin. The two tests initially failed because atomic signIn was
+absent. Supplemental limit test proves denied sign-in creates no extra session.
+
+Typed invalid_client/unauthorized_client responses map to unavailable, not expired,
+with fixed `provider_configuration` audit reason. No provider body is retained.
+Both regressions initially received UNAUTHENTICATED/invalid_claims. CLI validation
+paths share one complete usage string, including enable, reset-identity and purge.
+
+Final follow-up gates: frozen install, build4, typecheck9, lint5, tests305
+(root25 agent85 web127 UI3 DBunit1 PostgreSQL64), separate PostgreSQL64, e2e30,
+audit with no known vulnerabilities, Prisma validate, standalone6 and browser6
+passed. Previous299 increased6; no drop. No migration/schema change in this
+follow-up; fresh migration still exercised by DB runners. No new dependencies.
+Real Google acceptance and full browser OIDC redirect remain unverified.

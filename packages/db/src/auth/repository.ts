@@ -1,5 +1,5 @@
 import { createHash, randomBytes } from 'node:crypto';
-import type { PrismaClient } from '../../generated/prisma/client.js';
+import type { Prisma, PrismaClient } from '../../generated/prisma/client.js';
 export const hashToken = (token: string) => createHash('sha256').update(token).digest('hex');
 export function normalizeEditorEmail(value: string): string {
     const email = value.trim().toLowerCase();
@@ -17,7 +17,7 @@ export class AuthRepository {
     async audit(action: string, outcome: string, requestId: string, actorId?: string) { if (!actorId && action === 'auth.signin.start')
         return; await this.client.adminAuditLog.create({ data: { action, outcome, requestId, actorId, actorType: actorId ? 'human' : 'system' } }); }
     async denial(action: string, reason: string, requestId: string, actorId?: string, bucket?: string) {
-        const reasons = ['uninvited', 'disabled', 'subject_mismatch', 'invalid_claims', 'expired_login', 'csrf', 'origin', 'rate_limited', 'provider_unavailable', 'invalid_request', 'unauthenticated', 'forbidden'];
+        const reasons = ['uninvited', 'disabled', 'subject_mismatch', 'invalid_claims', 'expired_login', 'csrf', 'origin', 'rate_limited', 'provider_unavailable', 'provider_configuration', 'invalid_request', 'unauthenticated', 'forbidden'];
         const redactedReason = reasons.includes(reason) ? reason : 'invalid_request';
         if (!actorId && !bucket)
             return;
@@ -43,7 +43,9 @@ export class AuthRepository {
         email: string;
         subject: string;
     }, requestId: string) {
-        return this.client.$transaction(async (tx) => {
+        return this.client.$transaction(tx => this.acceptIdentityIn(tx, identity, requestId));
+    }
+    private async acceptIdentityIn(tx: Prisma.TransactionClient, identity: {email: string; subject: string}, requestId: string) {
             await tx.$queryRaw `SELECT pg_advisory_xact_lock(hashtextextended(${identity.subject}, 0))::text`;
             const bound = await tx.editorUser.findUnique({ where: { authSubject: identity.subject } });
             await tx.$queryRaw `SELECT id FROM editor_users WHERE email = ${identity.email} OR auth_subject = ${identity.subject} ORDER BY id FOR UPDATE`;
@@ -59,11 +61,20 @@ export class AuthRepository {
             const result = await tx.editorUser.update({ where: { id: editor.id }, data: { authSubject: identity.subject, status: 'active' } });
             await tx.adminAuditLog.create({ data: { actorId: editor.id, actorType: 'human', action: 'auth.signin', outcome: 'success', requestId } });
             return result;
+    }
+    async signIn(identity: {email: string; subject: string}, oldToken: string | undefined, requestId: string, editorRateKey: (editorId: string) => string) {
+        return this.client.$transaction(async tx => {
+            const editor = await this.acceptIdentityIn(tx, identity, requestId);
+            const rows = await tx.$queryRaw<Array<{count: number}>>`INSERT INTO admin_rate_limits(key,count,expires_at) VALUES (${editorRateKey(editor.id)},1,now()+interval '1 minute') ON CONFLICT(key) DO UPDATE SET count=CASE WHEN admin_rate_limits.expires_at<=now() THEN 1 ELSE LEAST(admin_rate_limits.count,2147483646)+1 END, expires_at=CASE WHEN admin_rate_limits.expires_at<=now() THEN EXCLUDED.expires_at ELSE admin_rate_limits.expires_at END RETURNING count`;
+            if (rows[0]!.count > 20) throw new AuthError('RATE_LIMITED');
+            return this.createSessionIn(tx, editor.id, oldToken, requestId);
         });
     }
     async createSession(editorId: string, oldToken: string | undefined, requestId: string) {
+        return this.client.$transaction(tx => this.createSessionIn(tx, editorId, oldToken, requestId));
+    }
+    private async createSessionIn(tx: Prisma.TransactionClient, editorId: string, oldToken: string | undefined, requestId: string) {
         const token = randomToken(), csrf = randomToken();
-        await this.client.$transaction(async (tx) => {
             await tx.$queryRaw `SELECT id FROM editor_users WHERE id=${editorId}::uuid FOR UPDATE`;
             const editor = await tx.editorUser.findUnique({ where: { id: editorId } });
             if (!editor?.enabled || editor.status !== 'active')
@@ -72,7 +83,6 @@ export class AuthRepository {
                 await tx.$executeRaw `UPDATE admin_sessions SET revoked_at=now() WHERE token_hash=${hashToken(oldToken)}`;
             await tx.$executeRaw `INSERT INTO admin_sessions(token_hash,editor_id,csrf_hash,idle_expires_at,expires_at) VALUES (${hashToken(token)},${editorId}::uuid,${hashToken(csrf)},now()+interval '30 minutes',now()+interval '12 hours')`;
             await tx.adminAuditLog.create({ data: { actorId: editorId, actorType: 'human', action: 'auth.session.create', outcome: 'success', requestId } });
-        });
         return { token, csrf };
     }
     async session(token: string) {
@@ -86,7 +96,7 @@ export class AuthRepository {
         const row = rows[0];
         return row ? { ...row, capabilities: capabilities(row.role) } : null;
     }
-    async revoke(editorId: string, requestId: string) { await this.client.$transaction(async (tx) => { await tx.$executeRaw `UPDATE admin_sessions SET revoked_at=now() WHERE editor_id=${editorId}::uuid AND revoked_at IS NULL`; await tx.adminAuditLog.create({ data: { targetId: editorId, actorType: 'operator', action: 'auth.sessions.revoke', outcome: 'success', requestId } }); }); }
+    async revoke(editorId: string, requestId: string) { await this.client.$transaction(async (tx) => { await tx.$queryRaw`SELECT id FROM editor_users WHERE id=${editorId}::uuid FOR UPDATE`; await tx.$executeRaw `UPDATE admin_sessions SET revoked_at=now() WHERE editor_id=${editorId}::uuid AND revoked_at IS NULL`; await tx.adminAuditLog.create({ data: { targetId: editorId, actorType: 'operator', action: 'auth.sessions.revoke', outcome: 'success', requestId } }); }); }
     async signOut(token: string, requestId: string) { await this.client.$transaction(async (tx) => { const session = await tx.adminSession.findUnique({ where: { tokenHash: hashToken(token) } }); await tx.$executeRaw `UPDATE admin_sessions SET revoked_at=now() WHERE token_hash=${hashToken(token)}`; await tx.adminAuditLog.create({ data: { actorId: session?.editorId, actorType: 'human', action: 'auth.signout', outcome: 'success', requestId } }); }); }
     async disable(email: string, requestId: string) { email = normalizeEditorEmail(email); await this.client.$transaction(async (tx) => { const editor = await tx.editorUser.update({ where: { email }, data: { enabled: false, status: 'disabled' } }); await tx.$executeRaw `UPDATE admin_sessions SET revoked_at=now() WHERE editor_id=${editor.id}::uuid`; await tx.adminAuditLog.create({ data: { targetId: editor.id, actorType: 'operator', action: 'auth.editor.disable', outcome: 'success', requestId } }); }); }
     async invite(email: string, role: string, requestId: string) {

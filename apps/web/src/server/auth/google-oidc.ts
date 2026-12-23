@@ -3,6 +3,8 @@ import { validateWorkspaceClaims } from './port';
 import type { AuthConfig } from './port';
 import { GuardError } from '../admin/guards';
 function providerError(error: unknown): never {
+    if (error instanceof oidc.ResponseBodyError && ['invalid_client', 'unauthorized_client'].includes(error.error))
+        throw new GuardError('PROVIDER_UNAVAILABLE', 'provider_configuration');
     if (error instanceof TypeError || (error instanceof DOMException && ['AbortError', 'TimeoutError'].includes(error.name)) || (error instanceof oidc.ClientError && error.code === 'OAUTH_TIMEOUT'))
         throw new GuardError('PROVIDER_UNAVAILABLE');
     if (error instanceof oidc.ResponseBodyError && ['server_error', 'temporarily_unavailable'].includes(error.error))

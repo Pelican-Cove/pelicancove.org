@@ -33,6 +33,12 @@ function reset() { claims = { iss: issuer, aud: config.clientId, sub: 'subject',
 it.each([new TypeError('fetch failed'), new DOMException('timeout', 'TimeoutError')])('classifies transport failure as provider unavailable', async (error) => {
     await expect(new GoogleOidc(config, async () => { throw error; }).callback(new URL(config.origin + '/api/admin/auth/callback?code=code&state=state'), { state: 'state', nonce: 'nonce', verifier: 'verifier' })).rejects.toMatchObject({ code: 'PROVIDER_UNAVAILABLE' });
 });
+it.each(['invalid_client', 'unauthorized_client'])('classifies token configuration error %s without provider body', async (error) => {
+    const mocked: typeof fetch = async (input, init) => String(input).endsWith('/token')
+        ? Response.json({ error, error_description: 'private-provider-detail' }, { status: 401 })
+        : transport(input, init);
+    await expect(new GoogleOidc(config, mocked).callback(new URL(config.origin + '/api/admin/auth/callback?code=code&state=state'), { state: 'state', nonce: 'nonce', verifier: 'verifier' })).rejects.toMatchObject({ code: 'PROVIDER_UNAVAILABLE', reason: 'provider_configuration', message: 'PROVIDER_UNAVAILABLE' });
+});
 it('verifies signed ID token and PKCE through pinned library on Node 22', async () => { reset(); const oidc = new GoogleOidc(config, transport); const identity = await oidc.callback(new URL(config.origin + '/api/admin/auth/callback?code=code&state=state'), { state: 'state', nonce: 'nonce', verifier: 'verifier' }); expect(identity.subject).toBe('subject'); expect(calls.some(url => url.endsWith('/keys'))).toBe(true); });
 it.each([{ iss: 'https://evil.example' }, { aud: 'wrong' }, { exp: 1 }, { exp: undefined }, { nonce: 'wrong' }, { nonce: undefined }, { email_verified: false }, { hd: 'evil.org' }, { hd: undefined }, { sub: undefined }])('rejects signed claim failure %j', async (change) => { reset(); claims = { ...claims, ...change }; await expect(new GoogleOidc(config, transport).callback(new URL(config.origin + '/api/admin/auth/callback?code=code&state=state'), { state: 'state', nonce: 'nonce', verifier: 'verifier' })).rejects.toThrow(); });
 it('rejects invalid signature', async () => { reset(); badSignature = true; await expect(new GoogleOidc(config, transport).callback(new URL(config.origin + '/api/admin/auth/callback?code=code&state=state'), { state: 'state', nonce: 'nonce', verifier: 'verifier' })).rejects.toThrow(); });

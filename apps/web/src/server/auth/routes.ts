@@ -38,9 +38,7 @@ export async function authRoute(action: 'signin' | 'callback' | 'signout', reque
             const callback = new URL('/api/admin/auth/callback', config.origin);
             callback.search = input.search;
             const identity = await (dependencies.oidc ?? new GoogleOidc(config)).callback(callback, { state, ...login });
-            const editor = await repository.acceptIdentity(identity, requestId);
-            await repository.rateLimit(ipHash(config.ipKey, 'editor:' + editor.id), 20, 60);
-            const session = await repository.createSession(editor.id, cookie(request, '__Host-admin-session') || undefined, requestId);
+            const session = await repository.signIn(identity, cookie(request, '__Host-admin-session') || undefined, requestId, editorId => ipHash(config.ipKey, 'editor:' + editorId));
             const response = new Response(null, { status: 303, headers: { ...adminHeaders, 'x-request-id': requestId, location: config.origin + returnPath(login.returnPath) } });
             response.headers.append('set-cookie', secureCookie('__Host-admin-session', session.token, 43200));
             response.headers.append('set-cookie', secureCookie('__Host-admin-csrf', session.csrf, 43200));

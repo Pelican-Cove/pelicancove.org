@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+const usage = 'Usage: admin-editor.mjs invite|disable|enable|reset-identity|revoke-sessions account@pelicancove.org [editor|administrator]; admin-editor.mjs purge';
 export async function runEditorCommand(args, env = process.env, output = console.log) {
     const [action, input, role = 'editor'] = args;
     if (action === 'purge' && args.length === 1) {
@@ -22,10 +23,10 @@ export async function runEditorCommand(args, env = process.env, output = console
         email = typeof input === 'string' ? normalizeEditorEmail(input) : input;
     }
     catch {
-        throw new Error('Usage: admin-editor.mjs invite|disable|enable|reset-identity|revoke-sessions account@pelicancove.org [editor|administrator]');
+        throw new Error(usage);
     }
     if (args.length > 3 || !['invite', 'disable', 'revoke-sessions', 'enable', 'reset-identity'].includes(action) || typeof email !== 'string' || !/^[^\s@]+@pelicancove\.org$/.test(email) || !['editor', 'administrator'].includes(role))
-        throw new Error('Usage: admin-editor.mjs invite|disable|revoke-sessions account@pelicancove.org [editor|administrator]');
+        throw new Error(usage);
     if (!env.DATABASE_URL)
         throw new Error('DATABASE_URL required');
     const { createClient, AuthRepository } = await import('../packages/db/dist/src/index.js');

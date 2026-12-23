@@ -25,6 +25,10 @@ export function clientAddress(request: Request, trustedHops: number): string {
     const left = halves[0] ? halves[0].split(':') : [];
     const right = halves[1] ? halves[1].split(':') : [];
     const groups = halves.length === 2 ? [...left, ...Array<string>(8 - left.length - right.length).fill('0'), ...right] : left;
+    const words = groups.map(value => Number.parseInt(value, 16));
+    if (words.slice(0, 5).every(value => value === 0) && words[5] === 0xffff) {
+        return [words[6]! >>> 8, words[6]! & 255, words[7]! >>> 8, words[7]! & 255].join('.');
+    }
     return groups.slice(0, 4).map(value => value.padStart(4, '0')).join(':') + '::/64';
 }
 export const ipHash = (key: string, ip: string) => createHmac('sha256', key).update(ip).digest('hex');
