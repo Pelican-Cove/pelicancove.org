@@ -1,5 +1,10 @@
 -- Additive authentication foundation. Existing editor and confirmation rows retained.
+ALTER TABLE admin_audit_log DROP CONSTRAINT admin_audit_log_actor_type_check;
+ALTER TABLE admin_audit_log ADD CONSTRAINT admin_audit_log_actor_type_check CHECK (actor_type IN ('human','model','system','operator'));
+ALTER TABLE admin_audit_log ADD COLUMN target_id uuid;
 ALTER TABLE editor_users ADD COLUMN invited_at timestamptz;
+-- NOT VALID preserves legacy rows; PostgreSQL enforces new inserts and updates.
+ALTER TABLE editor_users ADD CONSTRAINT editor_email_normalized CHECK (email=lower(btrim(email))) NOT VALID;
 ALTER TABLE admin_confirmations ADD COLUMN created_at timestamptz NOT NULL DEFAULT now();
 CREATE INDEX admin_confirmations_expires_at_idx ON admin_confirmations(expires_at);
 CREATE TABLE admin_sessions (

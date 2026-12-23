@@ -5,7 +5,7 @@ import { GoogleOidc } from '../src/server/auth/google-oidc';
 const issuer='https://accounts.google.com';
 const { privateKey, publicKey }=generateKeyPairSync('rsa',{modulusLength:2048});
 const other=generateKeyPairSync('rsa',{modulusLength:2048});
-const config={origin:'https://www.pelicancove.org',clientId:'test-client',clientSecret:'fake-secret',ipKey:'a'.repeat(64)};
+const config={origin:'https://www.pelicancove.org',clientId:'test-client',clientSecret:'fake-secret',ipKey:'a'.repeat(64),trustedHops:1};
 let claims:Record<string,unknown>;let badSignature=false;let wrongVerifier=false;let calls:string[]=[];
 const transport:typeof fetch=async (input,init)=>{
  const url=String(input);calls.push(url);
@@ -23,6 +23,9 @@ const transport:typeof fetch=async (input,init)=>{
 };
 beforeAll(()=>{expect(process.versions.node).toMatch(/^22\./);});
 function reset(){claims={iss:issuer,aud:config.clientId,sub:'subject',iat:Math.floor(Date.now()/1000),exp:Math.floor(Date.now()/1000)+300,nonce:'nonce',email:'editor@pelicancove.org',email_verified:true,hd:'pelicancove.org'};badSignature=false;wrongVerifier=false;calls=[];}
+it.each([new TypeError('fetch failed'), new DOMException('timeout','TimeoutError')])('classifies transport failure as provider unavailable', async error => {
+ await expect(new GoogleOidc(config,async()=>{throw error;}).callback(new URL(config.origin+'/api/admin/auth/callback?code=code&state=state'),{state:'state',nonce:'nonce',verifier:'verifier'})).rejects.toMatchObject({code:'PROVIDER_UNAVAILABLE'});
+});
 it('verifies signed ID token and PKCE through pinned library on Node 22',async()=>{reset();const oidc=new GoogleOidc(config,transport);const identity=await oidc.callback(new URL(config.origin+'/api/admin/auth/callback?code=code&state=state'),{state:'state',nonce:'nonce',verifier:'verifier'});expect(identity.subject).toBe('subject');expect(calls.some(url=>url.endsWith('/keys'))).toBe(true);});
 it.each([{iss:'https://evil.example'},{aud:'wrong'},{exp:1},{exp:undefined},{nonce:'wrong'},{nonce:undefined},{email_verified:false},{hd:'evil.org'},{hd:undefined},{sub:undefined}])('rejects signed claim failure %j',async change=>{reset();claims={...claims,...change};await expect(new GoogleOidc(config,transport).callback(new URL(config.origin+'/api/admin/auth/callback?code=code&state=state'),{state:'state',nonce:'nonce',verifier:'verifier'})).rejects.toThrow();});
 it('rejects invalid signature',async()=>{reset();badSignature=true;await expect(new GoogleOidc(config,transport).callback(new URL(config.origin+'/api/admin/auth/callback?code=code&state=state'),{state:'state',nonce:'nonce',verifier:'verifier'})).rejects.toThrow();});

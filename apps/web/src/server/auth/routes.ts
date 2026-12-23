@@ -3,15 +3,21 @@ import { AuthRepository, hashToken } from '@pelicancove/db';
 import { authConfig, returnPath } from './port';
 import { GoogleOidc } from './google-oidc';
 import { authDatabase } from './session';
-import { adminHeaders, checkCsrf, checkOrigin, cookie, GuardError, ipHash, readBody, safeError, secureCookie } from '../admin/guards';
+import { adminHeaders, checkCsrf, checkOrigin, clientAddress, cookie, GuardError, ipHash, readBody, safeError, secureCookie } from '../admin/guards';
 export async function authRoute(action:'signin'|'callback'|'signout',request:Request,env:Record<string,string|undefined>=process.env,dependencies:{oidc?:GoogleOidc}={}){
  const requestId=randomUUID();let repository:AuthRepository|undefined;
+ let actorId:string|undefined;
+ let bucket:string|undefined;
  try{
   const config=authConfig(env);if(!config)throw new GuardError('PROVIDER_UNAVAILABLE');
   repository=new AuthRepository(authDatabase());
-  // No proxy trust by default. A configured, trusted ingress must overwrite this header.
-  const ip=env.ADMIN_TRUST_PROXY==='true'?request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()??'unknown':'unknown';
-  await repository.rateLimit(ipHash(config.ipKey,'auth:'+ip),30,60);
+  const knownSession=await repository.session(cookie(request,'__Host-admin-session'));
+  actorId=knownSession?.editorId;
+  if (action !== 'signout') {
+   const address = clientAddress(request, config.trustedHops);
+   bucket=ipHash(config.ipKey, 'auth:' + address);
+   await repository.rateLimit(bucket, 30, 60);
+  }
   if(action==='callback'){
    if(request.method!=='GET')throw new GuardError('VALIDATION');
    const input=new URL(request.url);if(input.search.length>4096)throw new GuardError('VALIDATION');
@@ -20,8 +26,7 @@ export async function authRoute(action:'signin'|'callback'|'signout',request:Req
    const login=await repository.consumeLogin(state,browser);
    // Canonical URL never uses request Host or forwarded proto/host.
    const callback=new URL('/api/admin/auth/callback',config.origin);callback.search=input.search;
-   let identity:{email:string;subject:string};
-   try { identity=await (dependencies.oidc??new GoogleOidc(config)).callback(callback,{state,...login}); } catch { throw new GuardError('UNAUTHENTICATED'); }
+   const identity=await (dependencies.oidc??new GoogleOidc(config)).callback(callback,{state,...login});
    const editor=await repository.acceptIdentity(identity,requestId);
    await repository.rateLimit(ipHash(config.ipKey,'editor:'+editor.id),20,60);
    const session=await repository.createSession(editor.id,cookie(request,'__Host-admin-session')||undefined,requestId);
@@ -46,13 +51,31 @@ export async function authRoute(action:'signin'|'callback'|'signout',request:Req
   await repository.signOut(token,requestId);
   const response=Response.json({ok:true},{headers:{...adminHeaders,'x-request-id':requestId}});
   for(const name of ['__Host-admin-session','__Host-admin-csrf','__Host-admin-login'])response.headers.append('set-cookie',secureCookie(name,'',0));return response;
- }catch(error){if(repository){try{await repository.audit('auth.'+action,'denied',requestId);}catch{/* DB outage remains unavailable; no raw errors logged. */}}return safeError(error,requestId);}
+ }catch(error){
+  if(repository) {
+   const reason=error && typeof error==='object' && 'reason' in error ? String(error.reason) : 'provider_unavailable';
+   try { await repository.denial('auth.'+action,reason,requestId,actorId,bucket); } catch { /* Fail safely without raw errors. */ }
+  }
+  if(action==='callback' && authConfig(env)) {
+   const config=authConfig(env)!;
+   const safe=safeError(error,requestId);
+   const code=safe.status===503?'unavailable':safe.status===403?'access':'expired';
+   return new Response(null,{status:303,headers:{...adminHeaders,'x-request-id':requestId,location:config.origin+'/admin?error='+code,'set-cookie':secureCookie('__Host-admin-login','',0)}});
+  }
+  const response=safeError(error,requestId);
+  if(action==='callback')response.headers.append('set-cookie',secureCookie('__Host-admin-login','',0));
+  return response;
+ }
 }
 export async function signInPage(request:Request){
  const requestId=randomUUID();if(!authConfig())return safeError(null,requestId);
  const existing=cookie(request,'__Host-admin-csrf');
  const csrf=/^[A-Za-z0-9_-]{43}$/.test(existing)?existing:randomBytes(32).toString('base64url');
- const html=`<!doctype html><html lang="en"><head><meta name="robots" content="noindex"><title>Staff sign-in</title></head><body><h1>Staff sign-in</h1><p>Administration remains disabled pending acceptance. No publishing or chat available.</p><button id="signin">Sign in with Google Workspace</button><script>document.getElementById('signin').onclick=async()=>{const r=await fetch('/api/admin/auth/signin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({csrfToken:'${csrf}'})});const d=await r.json();if(r.ok)location.assign(d.authorizationUrl);else document.getElementById('signin').textContent='Sign-in unavailable';};</script></body></html>`;
+ const nonce=randomBytes(24).toString('base64');
+ const messages: Record<string,string> = {access:'Not invited or access disabled.',expired:'Sign-in expired. Please try again.',unavailable:'Sign-in temporarily unavailable. Please try again later.'};
+ const errorCode=new URL(request.url).searchParams.get('error')??'';
+ const message=Object.hasOwn(messages,errorCode)?messages[errorCode]:'';
+ const html=`<!doctype html><html lang="en"><head><meta name="robots" content="noindex"><title>Staff sign-in</title></head><body><h1>Staff sign-in</h1><p>Administration remains disabled pending acceptance. No publishing or chat available.</p><button id="signin">Sign in with Google Workspace</button><p id="error" role="alert">${message}</p><script nonce="${nonce}">document.getElementById('signin').onclick=async()=>{const r=await fetch('/api/admin/auth/signin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({csrfToken:'${csrf}'})});const d=await r.json();if(r.ok)location.assign(d.authorizationUrl);else document.getElementById('error').textContent='Sign-in unavailable';};</script></body></html>`;
  void request;
- return new Response(html,{headers:{...adminHeaders,'content-type':'text/html; charset=utf-8','set-cookie':secureCookie('__Host-admin-csrf',csrf,existing?43200:300),'x-request-id':requestId}});
+ return new Response(html,{headers:{...adminHeaders,'content-type':'text/html; charset=utf-8','content-security-policy':`default-src 'none'; script-src 'nonce-${nonce}'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'`,'set-cookie':secureCookie('__Host-admin-csrf',csrf,43200),'x-request-id':requestId}});
 }

@@ -17,8 +17,97 @@ it('operator CLI invites first administrator, revokes sessions and disables with
  await auth.acceptIdentity({email,subject:randomUUID()},'operator-test');
  const first=await auth.createSession(editor.id,undefined,'operator-test');
  const output=command(['revoke-sessions',email]);expect(output).not.toContain(first.token);expect(output).not.toContain(email);expect(await auth.session(first.token)).toBeNull();
- const second=await auth.createSession(editor.id,undefined,'operator-test');command(['disable',email]);expect(await auth.session(second.token)).toBeNull();
- expect(await client.adminAuditLog.count({where:{actorId:editor.id}})).toBeGreaterThanOrEqual(6);
+ const second=await auth.createSession(editor.id,undefined,'operator-test');command(['disable',' '+email.toUpperCase()+' ']);expect(await auth.session(second.token)).toBeNull();
+ expect(command(['purge'])).toContain('Authentication cleanup batch completed.');
+ expect(command(['enable',email])).toContain('Editor operation completed');
+ const restored=await auth.createSession(editor.id,undefined,'operator-test');
+ expect(command(['reset-identity',email])).toContain('Editor operation completed');
+ expect(await auth.session(restored.token)).toBeNull();
+ expect(()=>command(['invite',email])).toThrow(/use enable/);
+ expect(await client.adminAuditLog.count({where:{OR:[{actorId:editor.id},{targetId:editor.id}]}})).toBeGreaterThanOrEqual(6);
+});
+it('DB rejects new non-normalized invited emails', async () => {
+ await expect(client.editorUser.create({data:{email:randomUUID().toUpperCase()+'@PELICANCOVE.ORG',displayName:'Editor',enabled:true,role:'editor',invitedAt:new Date()}})).rejects.toThrow();
+});
+it('normalizes operator email for invite and disable', async () => {
+ const local = randomUUID();
+ await auth.invite('  '+local.toUpperCase()+'@PELICANCOVE.ORG  ', 'editor', 'normalize');
+ const email = local+'@pelicancove.org';
+ const editor = await client.editorUser.findUniqueOrThrow({where:{email}});
+ await auth.acceptIdentity({email,subject:randomUUID()}, 'normalize');
+ await auth.disable('  '+email.toUpperCase()+'  ', 'normalize');
+ expect((await client.editorUser.findUniqueOrThrow({where:{id:editor.id}})).enabled).toBe(false);
+});
+it('enable preserves subject without sessions; reset identity revokes sessions', async () => {
+ const editor = await invite();
+ const subject = randomUUID();
+ await auth.acceptIdentity({email:editor.email,subject}, 'restore');
+ await auth.disable(editor.email, 'restore');
+ await auth.enable(editor.email, 'restore');
+ expect((await client.editorUser.findUniqueOrThrow({where:{id:editor.id}})).authSubject).toBe(subject);
+ expect(await client.adminSession.count({where:{editorId:editor.id}})).toBe(0);
+ const session = await auth.createSession(editor.id, undefined, 'restore');
+ await auth.resetIdentity(editor.email, 'restore');
+ expect(await auth.session(session.token)).toBeNull();
+ expect((await client.editorUser.findUniqueOrThrow({where:{id:editor.id}})).authSubject).toBeNull();
+ await auth.acceptIdentity({email:editor.email,subject:randomUUID()}, 'restore');
+ await expect(auth.invite(editor.email,'editor','restore')).rejects.toThrow('Editor already exists; use enable.');
+});
+it('operator audit identifies operator and target separately', async () => {
+ const email=randomUUID()+'@pelicancove.org';
+ await auth.invite(email,'editor','operator-audit');
+ const editor=await client.editorUser.findUniqueOrThrow({where:{email}});
+ await auth.disable(email,'operator-audit');
+ const rows=await client.adminAuditLog.findMany({where:{requestId:'operator-audit'}});
+ expect(rows).toHaveLength(2);
+ for(const row of rows) expect(row).toMatchObject({actorId:null,actorType:'operator',targetId:editor.id});
+});
+it('expired bucket resets atomically under concurrent requests without deleting unrelated rows', async () => {
+ const key=hashToken(randomUUID());
+ await auth.rateLimit(key,1,60);
+ await client.adminRateLimit.update({where:{key},data:{expiresAt:new Date(0)}});
+ const unrelated=hashToken(randomUUID());
+ await auth.rateLimit(unrelated,1,60);
+ await client.adminRateLimit.update({where:{key:unrelated},data:{expiresAt:new Date(0)}});
+ const results=await Promise.allSettled(Array.from({length:8},(_,index)=>(index%2?auth:new AuthRepository(other)).rateLimit(key,3,60)));
+ expect(results.filter(result=>result.status==='fulfilled')).toHaveLength(3);
+ expect((await client.adminRateLimit.findUniqueOrThrow({where:{key}})).count).toBe(8);
+ expect(await client.adminRateLimit.findUnique({where:{key:unrelated}})).not.toBeNull();
+});
+it('housekeeping purges bounded old sessions and rates but retains confirmation binding', async () => {
+ const editor=await invite();
+ await auth.acceptIdentity({email:editor.email,subject:randomUUID()},'purge');
+ const session=await auth.createSession(editor.id,undefined,'purge');
+ await client.adminSession.update({where:{tokenHash:hashToken(session.token)},data:{revokedAt:new Date(0)}});
+ const recent=await auth.createSession(editor.id,undefined,'purge');
+ await auth.purge();
+ expect(await client.adminSession.findUnique({where:{tokenHash:hashToken(session.token)}})).toBeNull();
+ expect(await client.adminSession.findUnique({where:{tokenHash:hashToken(recent.token)}})).not.toBeNull();
+ const binding=await auth.createSession(editor.id,undefined,'purge');
+ const entity=await client.contentEntity.create({data:{kind:'page'}});
+ const draft=await client.contentVersion.create({data:{entityId:entity.id,locale:'en',baseRevision:0,payloadJson:{},proposedByEditorId:editor.id,rationale:'Confirmation retention fixture'}});
+ await client.adminSession.update({where:{tokenHash:hashToken(binding.token)},data:{revokedAt:new Date(0)}});
+ await client.adminConfirmation.create({data:{tokenHash:hashToken(randomUUID()),editorId:editor.id,sessionBindingHash:hashToken(binding.token),draftId:draft.id,previewDigest:'digest',baseRevision:0,expiresAt:new Date(0)}});
+ await auth.purge();
+ expect(await client.adminSession.findUnique({where:{tokenHash:hashToken(binding.token)}})).not.toBeNull();
+});
+it('denial audits are bounded per anonymous bucket window and contain safe reasons', async () => {
+ const bucket=hashToken(randomUUID());
+ for(let index=0;index<20;index++) await auth.denial('auth.signin','rate_limited','denial',undefined,bucket);
+ const rows=await client.adminAuditLog.findMany({where:{requestId:'denial'}});
+ expect(rows).toHaveLength(1);
+ expect(rows[0]).toMatchObject({actorId:null,redactedReason:'rate_limited'});
+});
+it('identity denials carry fixed reasons without identity input', async () => {
+ await expect(auth.acceptIdentity({email:randomUUID()+'@pelicancove.org',subject:randomUUID()},'reason')).rejects.toMatchObject({reason:'uninvited'});
+ const editor=await invite();
+ await auth.disable(editor.email,'reason');
+ await expect(auth.acceptIdentity({email:editor.email,subject:randomUUID()},'reason')).rejects.toMatchObject({reason:'disabled'});
+});
+it('anonymous signin starts cannot create unbounded permanent audit rows', async () => {
+ const id=randomUUID();
+ for(let index=0;index<110;index++) await auth.audit('auth.signin.start','success',id);
+ expect(await client.adminAuditLog.count({where:{requestId:id}})).toBeLessThanOrEqual(1);
 });
 it('requires enabled invitation and never rebinds an email', async () => {
  const editor = await invite();
@@ -71,6 +160,6 @@ it('rate limits shared between two clients and purges old rows', async () => {
  expect(results.filter(x => x.status === 'fulfilled')).toHaveLength(1);
  expect(results.filter(x => x.status === 'rejected')).toHaveLength(1);
  await client.adminRateLimit.updateMany({ where: { key }, data: { expiresAt: new Date(0) } });
- await auth.rateLimit(hashToken(randomUUID()), 1, 60);
- expect(await client.adminRateLimit.count({ where: { key } })).toBe(0);
+ await auth.rateLimit(key, 1, 60);
+ expect((await client.adminRateLimit.findUniqueOrThrow({ where: { key } })).count).toBe(1);
 });

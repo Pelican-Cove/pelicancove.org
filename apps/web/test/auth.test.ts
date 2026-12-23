@@ -1,7 +1,8 @@
 // @vitest-environment node
 import { expect, it } from 'vitest';
 import { authConfig, returnPath, validateWorkspaceClaims } from '../src/server/auth/port';
-const valid = { ADMIN_AUTH_ENABLED: 'true', ADMIN_AUTH_ORIGIN: 'https://www.pelicancove.org', GOOGLE_CLIENT_ID: 'test.apps.googleusercontent.com', GOOGLE_CLIENT_SECRET: 'test-secret', ADMIN_IP_HASH_KEY: 'a'.repeat(64) };
+const valid = { ADMIN_AUTH_ENABLED: 'true', ADMIN_TRUSTED_PROXY_HOPS: '1', ADMIN_AUTH_ORIGIN: 'https://www.pelicancove.org', GOOGLE_CLIENT_ID: 'test.apps.googleusercontent.com', GOOGLE_CLIENT_SECRET: 'test-secret', ADMIN_IP_HASH_KEY: 'a'.repeat(64) };
+it.each([undefined, '0', '-1', '1.5', '11', 'garbage'])('requires explicit trusted hop configuration %s', value => expect(authConfig({ ...valid, ADMIN_TRUSTED_PROXY_HOPS: value })).toBeNull());
 it('fails closed with missing configuration', () => expect(authConfig({})).toBeNull());
 it.each(Object.keys(valid))('fails closed when %s missing', key => expect(authConfig({ ...valid, [key]: undefined })).toBeNull());
 it.each(['http://www.pelicancove.org', 'https://www.pelicancove.org/path', 'https://user:pass@www.pelicancove.org', 'https://www.pelicancove.org?x=1'])('rejects invalid canonical origin %s', origin => expect(authConfig({ ...valid, ADMIN_AUTH_ORIGIN: origin })).toBeNull());

@@ -1,7 +1,23 @@
 // @vitest-environment node
 import { expect, it } from 'vitest';
-import { checkOrigin, readBody, ipHash, safeError, checkCsrf } from '../src/server/admin/guards';
+import { checkOrigin, readBody, ipHash, safeError, checkCsrf, clientAddress } from '../src/server/admin/guards';
 const origin='https://www.pelicancove.org';
+const addressRequest = (value: string) => new Request(origin, { headers: { 'x-forwarded-for': value } });
+it('ignores spoofed left entries and counts trusted hops from right', () => {
+ expect(clientAddress(addressRequest('198.51.100.8, 203.0.113.9, 203.0.113.10'), 2)).toBe('203.0.113.9');
+});
+it.each(['garbage', '203.0.113.8:80', 'unknown', ''])('rejects malformed client address %s', value => {
+ expect(() => clientAddress(addressRequest(value), 1)).toThrow();
+});
+it('rejects too few trusted hops', () => {
+ expect(() => clientAddress(addressRequest('203.0.113.9'), 2)).toThrow();
+});
+it('groups equivalent IPv6 addresses by /64', () => {
+ expect(clientAddress(addressRequest('2001:db8:1234:5678::1'), 1)).toBe(clientAddress(addressRequest('2001:0db8:1234:5678:ffff::2'), 1));
+});
+it('keeps separate clients in separate buckets', () => {
+ expect(clientAddress(addressRequest('203.0.113.1'), 1)).not.toBe(clientAddress(addressRequest('203.0.113.2'), 1));
+});
 it.each([undefined,'https://evil.example','null'])('rejects missing or wrong origin %s', value=>expect(()=>checkOrigin(new Request(origin,{headers:value?{origin:value}:{}}),origin)).toThrow());
 it('rejects mismatched CSRF',()=>expect(()=>checkCsrf('wrong','0'.repeat(64))).toThrow());
 it('rejects oversized streamed bodies',async()=>{ const request=new Request(origin,{method:'POST',body:'x'.repeat(101)}); await expect(readBody(request,100)).rejects.toThrow(); });

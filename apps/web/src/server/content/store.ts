@@ -6,7 +6,7 @@ export async function readMedia(): Promise<Media> {
  return Object.fromEntries(rows.map(row => [row.id, { src: row.localPath }]));
 }
 let client: ReturnType<typeof createClient> | undefined;
-function database() { return client ??= createClient(process.env.DATABASE_URL ?? ''); }
+export function database() { return client ??= createClient(process.env.DATABASE_URL ?? ''); }
 const queries = createPublicQueries({
  async route(locale, path) { return (await database().contentRoute.findUnique({ where: { locale_path: { locale, path } } }))?.entityId ?? null; },
  async read(entityId, locale) { return new ContentRepository(database()).readPublished({ entityId, locale }); }

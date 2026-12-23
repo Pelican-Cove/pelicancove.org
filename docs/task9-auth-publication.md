@@ -59,13 +59,30 @@ transaction. Audits contain action/outcome/IDs only, not emails, request input,
 OAuth codes/tokens, CSRF, nonce, PKCE verifier or provider payloads.
 
 Rate limits are PostgreSQL-backed atomic counters: 30 auth requests/minute per
-keyed IP bucket and 20 authenticated operations/minute per editor. Expired
-buckets are purged on subsequent requests. Raw IPs never persist. With proxy
-trust disabled, clients share a conservative unknown-IP bucket. Set
-`ADMIN_TRUST_PROXY=true` only when direct app access is blocked and a trusted
-proxy overwrites `x-forwarded-for`; never enable it on an untrusted public socket.
-Forwarded host and proto are always ignored. Old login transactions are purged
-on new sign-in. Session expiry is authorization, independent of physical cleanup.
+keyed IP bucket and 20 authenticated operations/minute per editor. Sign-out uses
+only the editor bucket, so anonymous traffic cannot exhaust staff sign-out limits.
+`ADMIN_TRUSTED_PROXY_HOPS` is required (1–10): select the address that many entries
+from the right of `x-forwarded-for`. Configure the actual trusted proxy chain and
+block direct access; each trusted hop must append the peer address or overwrite
+with its verified address. Reject missing, malformed or short chains with 503;
+there is no shared unknown-client bucket. IPv6 addresses share their /64 bucket.
+Forwarded host/proto remain ignored. No raw addresses persist.
+
+Expired buckets reset atomically within upsert. `AuthRepository.purge()` deletes
+at most 100 rows per table using SKIP LOCKED: rate rows one day after expiry,
+expired logins, sessions seven days after revocation/expiry. Sessions referenced
+by any confirmation are retained for stage 2. Run this bounded maintenance method
+periodically outside request transactions via `node scripts/admin-editor.mjs purge`. Session expiry is authorization,
+independent of physical cleanup. Public content and auth share one lazy DB client.
+
+Anonymous denials are sampled at most once per bucket/category/minute, including
+one rate-limited event per bucket/minute, with a global ceiling of 100 anonymous
+audit writes/minute. Anonymous sign-in starts are not permanent audit events;
+accepted identities and sessions are. Denials use fixed safe reasons and known
+session actor IDs. CLI mutations use operator actor type, null actor ID and a
+separate target ID. Audit retention period remains an owner decision; no permanent
+audit history is deleted automatically. Rate/audit sampling never changes access
+or sign-out authorization.
 
 `GET /api/health/live` probes process only. `GET /api/health/ready` performs
 `SELECT 1` only; neither reveals configuration. Missing/invalid auth configuration
@@ -80,7 +97,8 @@ identity-header fallback is shipped.
 - `ADMIN_AUTH_ORIGIN`: exact HTTPS origin, without path/query/trailing slash.
 - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: server-only web OAuth client.
 - `ADMIN_IP_HASH_KEY`: independent random 32-byte key encoded as 64 lowercase hex.
-- `ADMIN_TRUST_PROXY`: false unless trusted-proxy conditions above are met.
+- `ADMIN_TRUSTED_PROXY_HOPS`: required integer 1–10; trusted-chain conditions above.
+  Legacy `ADMIN_TRUST_PROXY` does not select addresses.
 - Existing `ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL`,
   `ADMIN_AI_DAILY_BUDGET_MICRO_USD`, `ADMIN_AI_MONTHLY_BUDGET_MICRO_USD` are not
   required for sign-in. Budget values remain owner decisions.
@@ -113,7 +131,23 @@ node scripts/admin-editor.mjs invite account@pelicancove.org administrator
 node scripts/admin-editor.mjs invite account@pelicancove.org editor
 node scripts/admin-editor.mjs revoke-sessions account@pelicancove.org
 node scripts/admin-editor.mjs disable account@pelicancove.org
+node scripts/admin-editor.mjs enable account@pelicancove.org
+node scripts/admin-editor.mjs reset-identity account@pelicancove.org
 ```
+
+Enable preserves the bound Google subject and creates no session. Reset identity
+is an explicit operator decision for a recreated Google account: it clears the
+subject and revokes all sessions; it never enables a disabled editor. Verify
+account ownership externally before running it. Emails normalize with trim and
+lowercase. New DB inserts/updates enforce normalized emails through a NOT VALID
+constraint that leaves legacy rows untouched; legacy mixed-case rows need an
+operator-reviewed normalization before their next update.
+
+Callback failures clear the login cookie and redirect to fixed `/admin` message
+codes. Page input is never reflected. CSRF cookie lasts twelve hours, not five
+minutes. Admin HTML has nonce-only script CSP, same-origin fetch, default-src
+none, base-uri/form-action/frame-ancestors none and X-Frame-Options DENY. API
+responses disallow framing too. Public CSP remains Task 11 scope.
 
 Addresses above are placeholders, not staff identities. Domain and role validated;
 invite creates a new enabled invited row and never overwrites a bound identity.
@@ -134,3 +168,29 @@ publication receipt idempotency must not turn confirmation replay into success.
 Stage 3 must reuse `createAdminModel`, usage repository and tool registry, load
 fresh capabilities before each tool, and use durable DB turns rather than long
 HTTP requests. Human confirmation material must never reach those model tools.
+
+## Parent-review verification
+
+Unmerged auth migration edited in place; no deployed migration history rewritten.
+Real OIDC route integration uses PostgreSQL, local RSA signatures, mocked discovery,
+token and key transport, real Set-Cookie propagation, requireEditor and sign-out.
+Browser probe `node scripts/test-admin-browser.mjs` exercises packaged admin CSP,
+button fetch and accessible failure without a production bypass. Full Google
+browser redirect is not exercised: browser transport interception does not replace
+server-side issuer transport. Real provider acceptance remains an operator gate.
+
+Review tests cover trusted-hop spoofing/malformed chains/IPv6 grouping; noisy client
+isolation and authenticated sign-out; normalized invitation; enable/reset; separate
+operator target; sampled denials; typed transport failures; safe callback messages;
+nonce headers; signed cookie flow; retention and concurrent bucket reset. Session
+binding and CSRF verifier returned by requireEditor are non-enumerable server-only
+properties, omitted from JSON. Do not explicitly copy them into model input.
+
+Verification totals: 299 tests (root 25, agent 85, web 124, UI 3, DB unit 1,
+PostgreSQL 61), plus 30 e2e and browser CSP 6 assertions. Previous 265 increased
+by 34; no test removed. Frozen install, build, typecheck, lint, audit, Prisma
+validate/generate, fresh migration, current-main upgrade, existing usage upgrade,
+import repeat-apply and standalone smoke passed. Supplemental browser and signed
+flow tests validate existing assembled behavior, not independent red-first changes.
+Owner decisions: choose audit retention; verify trusted proxy chain; schedule bounded
+cleanup; verify Google credentials before enabling production admin.
