@@ -216,6 +216,7 @@ enum EditorStatus {
 
 model EditorUser {
   id            String              @id @default(uuid()) @db.Uuid
+  invitedAt DateTime? @map("invited_at") @db.Timestamptz
   authSubject   String?             @unique @map("auth_subject")
   email         String              @unique
   status        EditorStatus        @default(invited)
@@ -245,6 +246,7 @@ model AdminConversation {
 }
 
 model AdminConfirmation {
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz
   id                 String         @id @default(uuid()) @db.Uuid
   tokenHash          String         @unique @map("token_hash")
   editorId           String         @map("editor_id") @db.Uuid
@@ -257,6 +259,7 @@ model AdminConfirmation {
   editor             EditorUser     @relation(fields: [editorId], references: [id])
   draft              ContentVersion @relation(fields: [draftId], references: [id])
 
+  @@index([expiresAt])
   @@map("admin_confirmations")
 }
 
@@ -264,6 +267,7 @@ model AdminAuditLog {
   id             String          @id @default(uuid()) @db.Uuid
   actorId        String?         @map("actor_id") @db.Uuid
   actorType      String          @map("actor_type")
+  targetId       String?         @map("target_id") @db.Uuid
   action         String
   entityId       String?         @map("entity_id") @db.Uuid
   versionId      String?         @map("version_id") @db.Uuid
@@ -327,4 +331,37 @@ model Outbox {
   redactedErrorCode String?   @map("redacted_error_code")
 
   @@map("outbox")
+}
+
+model AdminSession {
+ tokenHash String @id @map("token_hash") @db.Char(64)
+ editorId String @map("editor_id") @db.Uuid
+ csrfHash String @map("csrf_hash") @db.Char(64)
+ createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz
+ idleExpiresAt DateTime @map("idle_expires_at") @db.Timestamptz
+ expiresAt DateTime @map("expires_at") @db.Timestamptz
+ revokedAt DateTime? @map("revoked_at") @db.Timestamptz
+ @@index([editorId])
+ @@index([expiresAt])
+ @@map("admin_sessions")
+}
+
+model AdminLogin {
+ stateHash String @id @map("state_hash") @db.Char(64)
+ browserHash String @map("browser_hash") @db.Char(64)
+ nonce String
+ verifier String
+ returnPath String @map("return_path")
+ expiresAt DateTime @map("expires_at") @db.Timestamptz
+ consumedAt DateTime? @map("consumed_at") @db.Timestamptz
+ @@index([expiresAt])
+ @@map("admin_logins")
+}
+
+model AdminRateLimit {
+ key String @id @db.Char(64)
+ count Int
+ expiresAt DateTime @map("expires_at") @db.Timestamptz
+ @@index([expiresAt])
+ @@map("admin_rate_limits")
 }

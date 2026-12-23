@@ -1,3 +1,4 @@
+export { AuthRepository, AuthError, capabilities, hashToken, normalizeEditorEmail } from './auth/repository.js';
 export { UsageRepository } from './usage/repository.js';
 export { createClient } from './client.js';
 export { ContentRepository } from './content/repository.js';

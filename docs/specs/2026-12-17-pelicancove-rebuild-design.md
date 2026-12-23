@@ -165,7 +165,7 @@ publishDraft(input: { draftId: UUID; expectedRevision: number;
 
 ### Anthropic adapter and cost
 
-Server-only `ANTHROPIC_API_KEY` belongs to Pelican Cove. Use official `@anthropic-ai/sdk` pinned `1.22.0`; `ANTHROPIC_MODEL` defaults to `claude-sonnet-4-5-20250929`. Paid model allowlist and explicit budgets required. Provider adapter is injected and mocked in tests; tests never call real API.
+Server-only `ANTHROPIC_API_KEY` belongs to Pelican Cove. Use official `@anthropic-ai/sdk` pinned `1.22.0`; `ANTHROPIC_MODEL` defaults to owner-approved `claude-sonnet-5-6` (2026-12-22); retired `claude-sonnet-4-5-20250929` remains refused. Paid model allowlist and explicit budgets required. Provider adapter is injected and mocked in tests; tests never call real API.
 
 `AdminModel.complete(request, { signal }): Promise<ModelReply>` takes validated messages/tool schemas/model limits and returns text/tool calls plus model/usage/request IDs. Inject deterministic fake in tests; fail if tests accidentally call network. Read SDK `usage.input_tokens`, `usage.output_tokens`, `usage.cache_creation_input_tokens` and `usage.cache_read_input_tokens`; apply versioned per-model rates for estimates and enforce preflight and actual-use daily/monthly budgets. Save `ai_usage` for each request, separate provider-reported and estimated cost, reconcile discrepancies, and display usage to administrators. Do not claim exact billed totals when provider omits usage/pricing. Stream only safe text/status; tool arguments and hidden reasoning never become public HTML. Reject incomplete streamed JSON and require validation before every mod.
 
